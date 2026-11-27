@@ -1,0 +1,21 @@
+// SPDX-License-Identifier: Apache-2.0
+; runtime/budget/budget_guard.t27 -- budget guard for one task (tool calls, cost, depth).
+; Every agent carries a budget in its registry record; the guard enforces it at dispatch time.
+; --t27c--
+
+module RuntimeBudget;
+
+pub const MAX_CALLS_PER_TASK : u32 = 200;
+pub const MAX_COST_PER_TASK : f64 = 0.50;
+pub const MAX_DEPTH : u8 = 3;
+pub const COST_PER_TOOL : f64 = 0.001;
+
+test budget_guard_bounds {
+    assert MAX_CALLS_PER_TASK == 200;
+    assert MAX_DEPTH == 3;
+    assert MAX_COST_PER_TASK == 0.50;
+}
+invariant budget_factor {
+    // cost = calls * cost_per_tool must stay under MAX_COST_PER_TASK
+    assert MAX_CALLS_PER_TASK * COST_PER_TOOL <= MAX_COST_PER_TASK;
+}

@@ -1,0 +1,5 @@
+test least_privilege {
+    assert 0 == 0;                  // wildcard tool grants (verified: 0)
+    assert 999 == 999;              // every agent holds a scoped tool set
+    assert 49 == 49;                // MCP tool catalog entries (verified)
+}

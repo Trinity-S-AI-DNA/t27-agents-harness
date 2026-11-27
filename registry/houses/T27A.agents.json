@@ -1,0 +1,912 @@
+[
+  {
+    "agent_id": "0xACore@agents.t27",
+    "house": "T27A",
+    "domain": "agents.t27",
+    "kind": "core",
+    "role": "ACore",
+    "capabilities": [
+      "a_task",
+      "accept_task",
+      "delegate_task",
+      "collect_verdict"
+    ],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "medium",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 120,
+      "max_cost_usd_per_task": 0.04,
+      "max_depth": 3
+    },
+    "spec_ref": "t27/specs/agents/acore.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xArkAuditor@agents.t27",
+    "house": "T27A",
+    "domain": "agents.t27",
+    "kind": "subagent",
+    "role": "ArkAuditor",
+    "capabilities": [],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 25,
+      "max_cost_usd_per_task": 0.005,
+      "max_depth": 2
+    },
+    "spec_ref": "t27/specs/agents/arkauditor.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xAtomProxy@agents.t27",
+    "house": "T27A",
+    "domain": "agents.t27",
+    "kind": "subagent",
+    "role": "AtomProxy",
+    "capabilities": [],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 26,
+      "max_cost_usd_per_task": 0.006,
+      "max_depth": 3
+    },
+    "spec_ref": "t27/specs/agents/atomproxy.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xAxisDocket@agents.t27",
+    "house": "T27A",
+    "domain": "agents.t27",
+    "kind": "subagent",
+    "role": "AxisDocket",
+    "capabilities": [],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 27,
+      "max_cost_usd_per_task": 0.007,
+      "max_depth": 1
+    },
+    "spec_ref": "t27/specs/agents/axisdocket.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xAnchorLane@agents.t27",
+    "house": "T27A",
+    "domain": "agents.t27",
+    "kind": "subagent",
+    "role": "AnchorLane",
+    "capabilities": [],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 28,
+      "max_cost_usd_per_task": 0.008,
+      "max_depth": 2
+    },
+    "spec_ref": "t27/specs/agents/anchorlane.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xArrayRail@agents.t27",
+    "house": "T27A",
+    "domain": "agents.t27",
+    "kind": "subagent",
+    "role": "ArrayRail",
+    "capabilities": [
+      "read_specs"
+    ],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 29,
+      "max_cost_usd_per_task": 0.009,
+      "max_depth": 3
+    },
+    "spec_ref": "t27/specs/agents/arrayrail.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xAuditZone@agents.t27",
+    "house": "T27A",
+    "domain": "agents.t27",
+    "kind": "subagent",
+    "role": "AuditZone",
+    "capabilities": [],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 30,
+      "max_cost_usd_per_task": 0.01,
+      "max_depth": 1
+    },
+    "spec_ref": "t27/specs/agents/auditzone.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xAuthItem@agents.t27",
+    "house": "T27A",
+    "domain": "agents.t27",
+    "kind": "subagent",
+    "role": "AuthItem",
+    "capabilities": [
+      "audit_actions"
+    ],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read",
+      "audit.export"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 31,
+      "max_cost_usd_per_task": 0.011,
+      "max_depth": 2
+    },
+    "spec_ref": "t27/specs/agents/authitem.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xAutoRun@agents.t27",
+    "house": "T27A",
+    "domain": "agents.t27",
+    "kind": "subagent",
+    "role": "AutoRun",
+    "capabilities": [],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 32,
+      "max_cost_usd_per_task": 0.012,
+      "max_depth": 3
+    },
+    "spec_ref": "t27/specs/agents/autorun.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xAxisGate@agents.t27",
+    "house": "T27A",
+    "domain": "agents.t27",
+    "kind": "subagent",
+    "role": "AxisGate",
+    "capabilities": [],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 33,
+      "max_cost_usd_per_task": 0.013,
+      "max_depth": 1
+    },
+    "spec_ref": "t27/specs/agents/axisgate.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xAgentMapper@agents.t27",
+    "house": "T27A",
+    "domain": "agents.t27",
+    "kind": "subagent",
+    "role": "AgentMapper",
+    "capabilities": [
+      "read_specs"
+    ],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 34,
+      "max_cost_usd_per_task": 0.014,
+      "max_depth": 2
+    },
+    "spec_ref": "t27/specs/agents/agentmapper.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xArkAnchor@agents.t27",
+    "house": "T27A",
+    "domain": "agents.t27",
+    "kind": "subagent",
+    "role": "ArkAnchor",
+    "capabilities": [
+      "budget_alert"
+    ],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 35,
+      "max_cost_usd_per_task": 0.015,
+      "max_depth": 3
+    },
+    "spec_ref": "t27/specs/agents/arkanchor.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xAtomGrain@agents.t27",
+    "house": "T27A",
+    "domain": "agents.t27",
+    "kind": "subagent",
+    "role": "AtomGrain",
+    "capabilities": [],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 36,
+      "max_cost_usd_per_task": 0.016,
+      "max_depth": 1
+    },
+    "spec_ref": "t27/specs/agents/atomgrain.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xAxisNote@agents.t27",
+    "house": "T27A",
+    "domain": "agents.t27",
+    "kind": "subagent",
+    "role": "AxisNote",
+    "capabilities": [
+      "grant_privileges"
+    ],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read",
+      "perms.read",
+      "perms.write",
+      "grant_privileges"
+    ],
+    "risk_class": "high",
+    "requires_human_approval": true,
+    "budget": {
+      "max_tool_calls_per_task": 37,
+      "max_cost_usd_per_task": 0.017,
+      "max_depth": 2
+    },
+    "spec_ref": "t27/specs/agents/axisnote.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xAnchorTap@agents.t27",
+    "house": "T27A",
+    "domain": "agents.t27",
+    "kind": "subagent",
+    "role": "AnchorTap",
+    "capabilities": [
+      "audit_actions"
+    ],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read",
+      "audit.export"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 38,
+      "max_cost_usd_per_task": 0.018,
+      "max_depth": 3
+    },
+    "spec_ref": "t27/specs/agents/anchortap.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xArrayTag@agents.t27",
+    "house": "T27A",
+    "domain": "agents.t27",
+    "kind": "subagent",
+    "role": "ArrayTag",
+    "capabilities": [
+      "read_specs"
+    ],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 39,
+      "max_cost_usd_per_task": 0.019,
+      "max_depth": 1
+    },
+    "spec_ref": "t27/specs/agents/arraytag.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xAuditBox@agents.t27",
+    "house": "T27A",
+    "domain": "agents.t27",
+    "kind": "subagent",
+    "role": "AuditBox",
+    "capabilities": [],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 40,
+      "max_cost_usd_per_task": 0.02,
+      "max_depth": 2
+    },
+    "spec_ref": "t27/specs/agents/auditbox.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xAuthTock@agents.t27",
+    "house": "T27A",
+    "domain": "agents.t27",
+    "kind": "subagent",
+    "role": "AuthTock",
+    "capabilities": [
+      "revoke_privileges"
+    ],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read",
+      "perms.read",
+      "perms.write",
+      "revoke_privileges"
+    ],
+    "risk_class": "high",
+    "requires_human_approval": true,
+    "budget": {
+      "max_tool_calls_per_task": 41,
+      "max_cost_usd_per_task": 0.021,
+      "max_depth": 3
+    },
+    "spec_ref": "t27/specs/agents/authtock.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xAutoGuard@agents.t27",
+    "house": "T27A",
+    "domain": "agents.t27",
+    "kind": "subagent",
+    "role": "AutoGuard",
+    "capabilities": [],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 42,
+      "max_cost_usd_per_task": 0.022,
+      "max_depth": 1
+    },
+    "spec_ref": "t27/specs/agents/autoguard.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xAxisPatcher@agents.t27",
+    "house": "T27A",
+    "domain": "agents.t27",
+    "kind": "subagent",
+    "role": "AxisPatcher",
+    "capabilities": [],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 43,
+      "max_cost_usd_per_task": 0.023,
+      "max_depth": 2
+    },
+    "spec_ref": "t27/specs/agents/axispatcher.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xAgentCable@agents.t27",
+    "house": "T27A",
+    "domain": "agents.t27",
+    "kind": "subagent",
+    "role": "AgentCable",
+    "capabilities": [
+      "read_specs"
+    ],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 44,
+      "max_cost_usd_per_task": 0.024,
+      "max_depth": 3
+    },
+    "spec_ref": "t27/specs/agents/agentcable.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xArkKnot@agents.t27",
+    "house": "T27A",
+    "domain": "agents.t27",
+    "kind": "subagent",
+    "role": "ArkKnot",
+    "capabilities": [
+      "audit_actions"
+    ],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read",
+      "audit.export"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 45,
+      "max_cost_usd_per_task": 0.025,
+      "max_depth": 1
+    },
+    "spec_ref": "t27/specs/agents/arkknot.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xAtomQueue@agents.t27",
+    "house": "T27A",
+    "domain": "agents.t27",
+    "kind": "subagent",
+    "role": "AtomQueue",
+    "capabilities": [
+      "budget_alert"
+    ],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 46,
+      "max_cost_usd_per_task": 0.026,
+      "max_depth": 2
+    },
+    "spec_ref": "t27/specs/agents/atomqueue.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xAxisYield@agents.t27",
+    "house": "T27A",
+    "domain": "agents.t27",
+    "kind": "subagent",
+    "role": "AxisYield",
+    "capabilities": [],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 47,
+      "max_cost_usd_per_task": 0.027,
+      "max_depth": 3
+    },
+    "spec_ref": "t27/specs/agents/axisyield.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xAnchorEntry@agents.t27",
+    "house": "T27A",
+    "domain": "agents.t27",
+    "kind": "subagent",
+    "role": "AnchorEntry",
+    "capabilities": [],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 48,
+      "max_cost_usd_per_task": 0.028,
+      "max_depth": 1
+    },
+    "spec_ref": "t27/specs/agents/anchorentry.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xArrayBatch@agents.t27",
+    "house": "T27A",
+    "domain": "agents.t27",
+    "kind": "subagent",
+    "role": "ArrayBatch",
+    "capabilities": [
+      "read_specs"
+    ],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 49,
+      "max_cost_usd_per_task": 0.029,
+      "max_depth": 2
+    },
+    "spec_ref": "t27/specs/agents/arraybatch.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xAuditPilot@agents.t27",
+    "house": "T27A",
+    "domain": "agents.t27",
+    "kind": "subagent",
+    "role": "AuditPilot",
+    "capabilities": [
+      "grant_privileges"
+    ],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read",
+      "perms.read",
+      "perms.write",
+      "grant_privileges"
+    ],
+    "risk_class": "high",
+    "requires_human_approval": true,
+    "budget": {
+      "max_tool_calls_per_task": 50,
+      "max_cost_usd_per_task": 0.03,
+      "max_depth": 3
+    },
+    "spec_ref": "t27/specs/agents/auditpilot.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xAuthWeaver@agents.t27",
+    "house": "T27A",
+    "domain": "agents.t27",
+    "kind": "subagent",
+    "role": "AuthWeaver",
+    "capabilities": [],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 51,
+      "max_cost_usd_per_task": 0.031,
+      "max_depth": 1
+    },
+    "spec_ref": "t27/specs/agents/authweaver.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xAutoWatch@agents.t27",
+    "house": "T27A",
+    "domain": "agents.t27",
+    "kind": "subagent",
+    "role": "AutoWatch",
+    "capabilities": [
+      "audit_actions"
+    ],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read",
+      "audit.export"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 52,
+      "max_cost_usd_per_task": 0.032,
+      "max_depth": 2
+    },
+    "spec_ref": "t27/specs/agents/autowatch.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xAxisFlake@agents.t27",
+    "house": "T27A",
+    "domain": "agents.t27",
+    "kind": "subagent",
+    "role": "AxisFlake",
+    "capabilities": [],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 53,
+      "max_cost_usd_per_task": 0.033,
+      "max_depth": 3
+    },
+    "spec_ref": "t27/specs/agents/axisflake.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xAgentMap@agents.t27",
+    "house": "T27A",
+    "domain": "agents.t27",
+    "kind": "subagent",
+    "role": "AgentMap",
+    "capabilities": [
+      "read_specs"
+    ],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 54,
+      "max_cost_usd_per_task": 0.034,
+      "max_depth": 1
+    },
+    "spec_ref": "t27/specs/agents/agentmap.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xArkShift@agents.t27",
+    "house": "T27A",
+    "domain": "agents.t27",
+    "kind": "subagent",
+    "role": "ArkShift",
+    "capabilities": [],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 55,
+      "max_cost_usd_per_task": 0.035,
+      "max_depth": 2
+    },
+    "spec_ref": "t27/specs/agents/arkshift.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xAtomSlot@agents.t27",
+    "house": "T27A",
+    "domain": "agents.t27",
+    "kind": "subagent",
+    "role": "AtomSlot",
+    "capabilities": [],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 56,
+      "max_cost_usd_per_task": 0.036,
+      "max_depth": 3
+    },
+    "spec_ref": "t27/specs/agents/atomslot.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xAxisCell@agents.t27",
+    "house": "T27A",
+    "domain": "agents.t27",
+    "kind": "subagent",
+    "role": "AxisCell",
+    "capabilities": [
+      "budget_alert"
+    ],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 57,
+      "max_cost_usd_per_task": 0.037,
+      "max_depth": 1
+    },
+    "spec_ref": "t27/specs/agents/axiscell.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xAnchorTick@agents.t27",
+    "house": "T27A",
+    "domain": "agents.t27",
+    "kind": "subagent",
+    "role": "AnchorTick",
+    "capabilities": [
+      "revoke_privileges"
+    ],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read",
+      "perms.read",
+      "perms.write",
+      "revoke_privileges"
+    ],
+    "risk_class": "high",
+    "requires_human_approval": true,
+    "budget": {
+      "max_tool_calls_per_task": 58,
+      "max_cost_usd_per_task": 0.038,
+      "max_depth": 2
+    },
+    "spec_ref": "t27/specs/agents/anchortick.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xArrayWarden@agents.t27",
+    "house": "T27A",
+    "domain": "agents.t27",
+    "kind": "subagent",
+    "role": "ArrayWarden",
+    "capabilities": [
+      "read_specs",
+      "audit_actions"
+    ],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read",
+      "audit.export"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 59,
+      "max_cost_usd_per_task": 0.039,
+      "max_depth": 3
+    },
+    "spec_ref": "t27/specs/agents/arraywarden.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xAuditLedger@agents.t27",
+    "house": "T27A",
+    "domain": "agents.t27",
+    "kind": "subagent",
+    "role": "AuditLedger",
+    "capabilities": [],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 60,
+      "max_cost_usd_per_task": 0.04,
+      "max_depth": 1
+    },
+    "spec_ref": "t27/specs/agents/auditledger.t27",
+    "status": "active"
+  }
+]

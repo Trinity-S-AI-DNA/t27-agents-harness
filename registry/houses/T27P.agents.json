@@ -1,0 +1,912 @@
+[
+  {
+    "agent_id": "0xPCore@plans.t27",
+    "house": "T27P",
+    "domain": "plans.t27",
+    "kind": "core",
+    "role": "PCore",
+    "capabilities": [
+      "p_task",
+      "accept_task",
+      "delegate_task",
+      "collect_verdict"
+    ],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "medium",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 120,
+      "max_cost_usd_per_task": 0.04,
+      "max_depth": 3
+    },
+    "spec_ref": "t27/specs/agents/pcore.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xPatchAuditor@plans.t27",
+    "house": "T27P",
+    "domain": "plans.t27",
+    "kind": "subagent",
+    "role": "PatchAuditor",
+    "capabilities": [],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 25,
+      "max_cost_usd_per_task": 0.005,
+      "max_depth": 2
+    },
+    "spec_ref": "t27/specs/agents/patchauditor.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xPayloadProxy@plans.t27",
+    "house": "T27P",
+    "domain": "plans.t27",
+    "kind": "subagent",
+    "role": "PayloadProxy",
+    "capabilities": [],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "high",
+    "requires_human_approval": true,
+    "budget": {
+      "max_tool_calls_per_task": 26,
+      "max_cost_usd_per_task": 0.006,
+      "max_depth": 3
+    },
+    "spec_ref": "t27/specs/agents/payloadproxy.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xPathDocket@plans.t27",
+    "house": "T27P",
+    "domain": "plans.t27",
+    "kind": "subagent",
+    "role": "PathDocket",
+    "capabilities": [],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 27,
+      "max_cost_usd_per_task": 0.007,
+      "max_depth": 1
+    },
+    "spec_ref": "t27/specs/agents/pathdocket.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xPeakLane@plans.t27",
+    "house": "T27P",
+    "domain": "plans.t27",
+    "kind": "subagent",
+    "role": "PeakLane",
+    "capabilities": [],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 28,
+      "max_cost_usd_per_task": 0.008,
+      "max_depth": 2
+    },
+    "spec_ref": "t27/specs/agents/peaklane.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xPetRail@plans.t27",
+    "house": "T27P",
+    "domain": "plans.t27",
+    "kind": "subagent",
+    "role": "PetRail",
+    "capabilities": [
+      "delegate_build"
+    ],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 29,
+      "max_cost_usd_per_task": 0.009,
+      "max_depth": 3
+    },
+    "spec_ref": "t27/specs/agents/petrail.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xPhoneZone@plans.t27",
+    "house": "T27P",
+    "domain": "plans.t27",
+    "kind": "subagent",
+    "role": "PhoneZone",
+    "capabilities": [],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 30,
+      "max_cost_usd_per_task": 0.01,
+      "max_depth": 1
+    },
+    "spec_ref": "t27/specs/agents/phonezone.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xPieItem@plans.t27",
+    "house": "T27P",
+    "domain": "plans.t27",
+    "kind": "subagent",
+    "role": "PieItem",
+    "capabilities": [
+      "audit_actions"
+    ],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read",
+      "audit.export"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 31,
+      "max_cost_usd_per_task": 0.011,
+      "max_depth": 2
+    },
+    "spec_ref": "t27/specs/agents/pieitem.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xPillRun@plans.t27",
+    "house": "T27P",
+    "domain": "plans.t27",
+    "kind": "subagent",
+    "role": "PillRun",
+    "capabilities": [],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 32,
+      "max_cost_usd_per_task": 0.012,
+      "max_depth": 3
+    },
+    "spec_ref": "t27/specs/agents/pillrun.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xPinGate@plans.t27",
+    "house": "T27P",
+    "domain": "plans.t27",
+    "kind": "subagent",
+    "role": "PinGate",
+    "capabilities": [],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 33,
+      "max_cost_usd_per_task": 0.013,
+      "max_depth": 1
+    },
+    "spec_ref": "t27/specs/agents/pingate.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xPlanMapper@plans.t27",
+    "house": "T27P",
+    "domain": "plans.t27",
+    "kind": "subagent",
+    "role": "PlanMapper",
+    "capabilities": [
+      "delegate_build"
+    ],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 34,
+      "max_cost_usd_per_task": 0.014,
+      "max_depth": 2
+    },
+    "spec_ref": "t27/specs/agents/planmapper.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xPatchAnchor@plans.t27",
+    "house": "T27P",
+    "domain": "plans.t27",
+    "kind": "subagent",
+    "role": "PatchAnchor",
+    "capabilities": [
+      "budget_alert"
+    ],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 35,
+      "max_cost_usd_per_task": 0.015,
+      "max_depth": 3
+    },
+    "spec_ref": "t27/specs/agents/patchanchor.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xPayloadGrain@plans.t27",
+    "house": "T27P",
+    "domain": "plans.t27",
+    "kind": "subagent",
+    "role": "PayloadGrain",
+    "capabilities": [],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "high",
+    "requires_human_approval": true,
+    "budget": {
+      "max_tool_calls_per_task": 36,
+      "max_cost_usd_per_task": 0.016,
+      "max_depth": 1
+    },
+    "spec_ref": "t27/specs/agents/payloadgrain.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xPathNote@plans.t27",
+    "house": "T27P",
+    "domain": "plans.t27",
+    "kind": "subagent",
+    "role": "PathNote",
+    "capabilities": [
+      "grant_privileges"
+    ],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read",
+      "perms.read",
+      "perms.write",
+      "grant_privileges"
+    ],
+    "risk_class": "high",
+    "requires_human_approval": true,
+    "budget": {
+      "max_tool_calls_per_task": 37,
+      "max_cost_usd_per_task": 0.017,
+      "max_depth": 2
+    },
+    "spec_ref": "t27/specs/agents/pathnote.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xPeakTap@plans.t27",
+    "house": "T27P",
+    "domain": "plans.t27",
+    "kind": "subagent",
+    "role": "PeakTap",
+    "capabilities": [
+      "audit_actions"
+    ],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read",
+      "audit.export"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 38,
+      "max_cost_usd_per_task": 0.018,
+      "max_depth": 3
+    },
+    "spec_ref": "t27/specs/agents/peaktap.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xPetTag@plans.t27",
+    "house": "T27P",
+    "domain": "plans.t27",
+    "kind": "subagent",
+    "role": "PetTag",
+    "capabilities": [
+      "delegate_build"
+    ],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 39,
+      "max_cost_usd_per_task": 0.019,
+      "max_depth": 1
+    },
+    "spec_ref": "t27/specs/agents/pettag.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xPhoneBox@plans.t27",
+    "house": "T27P",
+    "domain": "plans.t27",
+    "kind": "subagent",
+    "role": "PhoneBox",
+    "capabilities": [],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 40,
+      "max_cost_usd_per_task": 0.02,
+      "max_depth": 2
+    },
+    "spec_ref": "t27/specs/agents/phonebox.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xPieTock@plans.t27",
+    "house": "T27P",
+    "domain": "plans.t27",
+    "kind": "subagent",
+    "role": "PieTock",
+    "capabilities": [
+      "revoke_privileges"
+    ],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read",
+      "perms.read",
+      "perms.write",
+      "revoke_privileges"
+    ],
+    "risk_class": "high",
+    "requires_human_approval": true,
+    "budget": {
+      "max_tool_calls_per_task": 41,
+      "max_cost_usd_per_task": 0.021,
+      "max_depth": 3
+    },
+    "spec_ref": "t27/specs/agents/pietock.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xPillGuard@plans.t27",
+    "house": "T27P",
+    "domain": "plans.t27",
+    "kind": "subagent",
+    "role": "PillGuard",
+    "capabilities": [],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 42,
+      "max_cost_usd_per_task": 0.022,
+      "max_depth": 1
+    },
+    "spec_ref": "t27/specs/agents/pillguard.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xPinPatcher@plans.t27",
+    "house": "T27P",
+    "domain": "plans.t27",
+    "kind": "subagent",
+    "role": "PinPatcher",
+    "capabilities": [],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 43,
+      "max_cost_usd_per_task": 0.023,
+      "max_depth": 2
+    },
+    "spec_ref": "t27/specs/agents/pinpatcher.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xPlanCable@plans.t27",
+    "house": "T27P",
+    "domain": "plans.t27",
+    "kind": "subagent",
+    "role": "PlanCable",
+    "capabilities": [
+      "delegate_build"
+    ],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 44,
+      "max_cost_usd_per_task": 0.024,
+      "max_depth": 3
+    },
+    "spec_ref": "t27/specs/agents/plancable.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xPatchKnot@plans.t27",
+    "house": "T27P",
+    "domain": "plans.t27",
+    "kind": "subagent",
+    "role": "PatchKnot",
+    "capabilities": [
+      "audit_actions"
+    ],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read",
+      "audit.export"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 45,
+      "max_cost_usd_per_task": 0.025,
+      "max_depth": 1
+    },
+    "spec_ref": "t27/specs/agents/patchknot.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xPayloadQueue@plans.t27",
+    "house": "T27P",
+    "domain": "plans.t27",
+    "kind": "subagent",
+    "role": "PayloadQueue",
+    "capabilities": [
+      "budget_alert"
+    ],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "high",
+    "requires_human_approval": true,
+    "budget": {
+      "max_tool_calls_per_task": 46,
+      "max_cost_usd_per_task": 0.026,
+      "max_depth": 2
+    },
+    "spec_ref": "t27/specs/agents/payloadqueue.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xPathYield@plans.t27",
+    "house": "T27P",
+    "domain": "plans.t27",
+    "kind": "subagent",
+    "role": "PathYield",
+    "capabilities": [],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 47,
+      "max_cost_usd_per_task": 0.027,
+      "max_depth": 3
+    },
+    "spec_ref": "t27/specs/agents/pathyield.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xPeakEntry@plans.t27",
+    "house": "T27P",
+    "domain": "plans.t27",
+    "kind": "subagent",
+    "role": "PeakEntry",
+    "capabilities": [],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 48,
+      "max_cost_usd_per_task": 0.028,
+      "max_depth": 1
+    },
+    "spec_ref": "t27/specs/agents/peakentry.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xPetBatch@plans.t27",
+    "house": "T27P",
+    "domain": "plans.t27",
+    "kind": "subagent",
+    "role": "PetBatch",
+    "capabilities": [
+      "delegate_build"
+    ],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 49,
+      "max_cost_usd_per_task": 0.029,
+      "max_depth": 2
+    },
+    "spec_ref": "t27/specs/agents/petbatch.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xPhonePilot@plans.t27",
+    "house": "T27P",
+    "domain": "plans.t27",
+    "kind": "subagent",
+    "role": "PhonePilot",
+    "capabilities": [
+      "grant_privileges"
+    ],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read",
+      "perms.read",
+      "perms.write",
+      "grant_privileges"
+    ],
+    "risk_class": "high",
+    "requires_human_approval": true,
+    "budget": {
+      "max_tool_calls_per_task": 50,
+      "max_cost_usd_per_task": 0.03,
+      "max_depth": 3
+    },
+    "spec_ref": "t27/specs/agents/phonepilot.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xPieWeaver@plans.t27",
+    "house": "T27P",
+    "domain": "plans.t27",
+    "kind": "subagent",
+    "role": "PieWeaver",
+    "capabilities": [],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 51,
+      "max_cost_usd_per_task": 0.031,
+      "max_depth": 1
+    },
+    "spec_ref": "t27/specs/agents/pieweaver.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xPillWatch@plans.t27",
+    "house": "T27P",
+    "domain": "plans.t27",
+    "kind": "subagent",
+    "role": "PillWatch",
+    "capabilities": [
+      "audit_actions"
+    ],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read",
+      "audit.export"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 52,
+      "max_cost_usd_per_task": 0.032,
+      "max_depth": 2
+    },
+    "spec_ref": "t27/specs/agents/pillwatch.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xPinFlake@plans.t27",
+    "house": "T27P",
+    "domain": "plans.t27",
+    "kind": "subagent",
+    "role": "PinFlake",
+    "capabilities": [],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 53,
+      "max_cost_usd_per_task": 0.033,
+      "max_depth": 3
+    },
+    "spec_ref": "t27/specs/agents/pinflake.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xPlanMap@plans.t27",
+    "house": "T27P",
+    "domain": "plans.t27",
+    "kind": "subagent",
+    "role": "PlanMap",
+    "capabilities": [
+      "delegate_build"
+    ],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 54,
+      "max_cost_usd_per_task": 0.034,
+      "max_depth": 1
+    },
+    "spec_ref": "t27/specs/agents/planmap.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xPatchShift@plans.t27",
+    "house": "T27P",
+    "domain": "plans.t27",
+    "kind": "subagent",
+    "role": "PatchShift",
+    "capabilities": [],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 55,
+      "max_cost_usd_per_task": 0.035,
+      "max_depth": 2
+    },
+    "spec_ref": "t27/specs/agents/patchshift.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xPayloadSlot@plans.t27",
+    "house": "T27P",
+    "domain": "plans.t27",
+    "kind": "subagent",
+    "role": "PayloadSlot",
+    "capabilities": [],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "high",
+    "requires_human_approval": true,
+    "budget": {
+      "max_tool_calls_per_task": 56,
+      "max_cost_usd_per_task": 0.036,
+      "max_depth": 3
+    },
+    "spec_ref": "t27/specs/agents/payloadslot.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xPathCell@plans.t27",
+    "house": "T27P",
+    "domain": "plans.t27",
+    "kind": "subagent",
+    "role": "PathCell",
+    "capabilities": [
+      "budget_alert"
+    ],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 57,
+      "max_cost_usd_per_task": 0.037,
+      "max_depth": 1
+    },
+    "spec_ref": "t27/specs/agents/pathcell.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xPeakTick@plans.t27",
+    "house": "T27P",
+    "domain": "plans.t27",
+    "kind": "subagent",
+    "role": "PeakTick",
+    "capabilities": [
+      "revoke_privileges"
+    ],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read",
+      "perms.read",
+      "perms.write",
+      "revoke_privileges"
+    ],
+    "risk_class": "high",
+    "requires_human_approval": true,
+    "budget": {
+      "max_tool_calls_per_task": 58,
+      "max_cost_usd_per_task": 0.038,
+      "max_depth": 2
+    },
+    "spec_ref": "t27/specs/agents/peaktick.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xPetWarden@plans.t27",
+    "house": "T27P",
+    "domain": "plans.t27",
+    "kind": "subagent",
+    "role": "PetWarden",
+    "capabilities": [
+      "delegate_build",
+      "audit_actions"
+    ],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read",
+      "audit.export"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 59,
+      "max_cost_usd_per_task": 0.039,
+      "max_depth": 3
+    },
+    "spec_ref": "t27/specs/agents/petwarden.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xPhoneLedger@plans.t27",
+    "house": "T27P",
+    "domain": "plans.t27",
+    "kind": "subagent",
+    "role": "PhoneLedger",
+    "capabilities": [],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 60,
+      "max_cost_usd_per_task": 0.04,
+      "max_depth": 1
+    },
+    "spec_ref": "t27/specs/agents/phoneledger.t27",
+    "status": "active"
+  }
+]

@@ -1,0 +1,912 @@
+[
+  {
+    "agent_id": "0xECore@evidence.t27",
+    "house": "T27E",
+    "domain": "evidence.t27",
+    "kind": "core",
+    "role": "ECore",
+    "capabilities": [
+      "e_task",
+      "accept_task",
+      "delegate_task",
+      "collect_verdict"
+    ],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "medium",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 120,
+      "max_cost_usd_per_task": 0.04,
+      "max_depth": 3
+    },
+    "spec_ref": "t27/specs/agents/ecore.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xEchoAuditor@evidence.t27",
+    "house": "T27E",
+    "domain": "evidence.t27",
+    "kind": "subagent",
+    "role": "EchoAuditor",
+    "capabilities": [],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 25,
+      "max_cost_usd_per_task": 0.005,
+      "max_depth": 2
+    },
+    "spec_ref": "t27/specs/agents/echoauditor.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xEdgeProxy@evidence.t27",
+    "house": "T27E",
+    "domain": "evidence.t27",
+    "kind": "subagent",
+    "role": "EdgeProxy",
+    "capabilities": [],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 26,
+      "max_cost_usd_per_task": 0.006,
+      "max_depth": 3
+    },
+    "spec_ref": "t27/specs/agents/edgeproxy.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xEditDocket@evidence.t27",
+    "house": "T27E",
+    "domain": "evidence.t27",
+    "kind": "subagent",
+    "role": "EditDocket",
+    "capabilities": [],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 27,
+      "max_cost_usd_per_task": 0.007,
+      "max_depth": 1
+    },
+    "spec_ref": "t27/specs/agents/editdocket.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xEmptyLane@evidence.t27",
+    "house": "T27E",
+    "domain": "evidence.t27",
+    "kind": "subagent",
+    "role": "EmptyLane",
+    "capabilities": [],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 28,
+      "max_cost_usd_per_task": 0.008,
+      "max_depth": 2
+    },
+    "spec_ref": "t27/specs/agents/emptylane.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xEventRail@evidence.t27",
+    "house": "T27E",
+    "domain": "evidence.t27",
+    "kind": "subagent",
+    "role": "EventRail",
+    "capabilities": [
+      "delegate_build"
+    ],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 29,
+      "max_cost_usd_per_task": 0.009,
+      "max_depth": 3
+    },
+    "spec_ref": "t27/specs/agents/eventrail.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xEvaZone@evidence.t27",
+    "house": "T27E",
+    "domain": "evidence.t27",
+    "kind": "subagent",
+    "role": "EvaZone",
+    "capabilities": [],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 30,
+      "max_cost_usd_per_task": 0.01,
+      "max_depth": 1
+    },
+    "spec_ref": "t27/specs/agents/evazone.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xEscapeItem@evidence.t27",
+    "house": "T27E",
+    "domain": "evidence.t27",
+    "kind": "subagent",
+    "role": "EscapeItem",
+    "capabilities": [
+      "audit_actions"
+    ],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read",
+      "audit.export"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 31,
+      "max_cost_usd_per_task": 0.011,
+      "max_depth": 2
+    },
+    "spec_ref": "t27/specs/agents/escapeitem.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xEvalRun@evidence.t27",
+    "house": "T27E",
+    "domain": "evidence.t27",
+    "kind": "subagent",
+    "role": "EvalRun",
+    "capabilities": [],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 32,
+      "max_cost_usd_per_task": 0.012,
+      "max_depth": 3
+    },
+    "spec_ref": "t27/specs/agents/evalrun.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xExactGate@evidence.t27",
+    "house": "T27E",
+    "domain": "evidence.t27",
+    "kind": "subagent",
+    "role": "ExactGate",
+    "capabilities": [],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 33,
+      "max_cost_usd_per_task": 0.013,
+      "max_depth": 1
+    },
+    "spec_ref": "t27/specs/agents/exactgate.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xEvidenceMapper@evidence.t27",
+    "house": "T27E",
+    "domain": "evidence.t27",
+    "kind": "subagent",
+    "role": "EvidenceMapper",
+    "capabilities": [
+      "delegate_build"
+    ],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 34,
+      "max_cost_usd_per_task": 0.014,
+      "max_depth": 2
+    },
+    "spec_ref": "t27/specs/agents/evidencemapper.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xEchoAnchor@evidence.t27",
+    "house": "T27E",
+    "domain": "evidence.t27",
+    "kind": "subagent",
+    "role": "EchoAnchor",
+    "capabilities": [
+      "budget_alert"
+    ],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 35,
+      "max_cost_usd_per_task": 0.015,
+      "max_depth": 3
+    },
+    "spec_ref": "t27/specs/agents/echoanchor.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xEdgeGrain@evidence.t27",
+    "house": "T27E",
+    "domain": "evidence.t27",
+    "kind": "subagent",
+    "role": "EdgeGrain",
+    "capabilities": [],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 36,
+      "max_cost_usd_per_task": 0.016,
+      "max_depth": 1
+    },
+    "spec_ref": "t27/specs/agents/edgegrain.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xEditNote@evidence.t27",
+    "house": "T27E",
+    "domain": "evidence.t27",
+    "kind": "subagent",
+    "role": "EditNote",
+    "capabilities": [
+      "grant_privileges"
+    ],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read",
+      "perms.read",
+      "perms.write",
+      "grant_privileges"
+    ],
+    "risk_class": "high",
+    "requires_human_approval": true,
+    "budget": {
+      "max_tool_calls_per_task": 37,
+      "max_cost_usd_per_task": 0.017,
+      "max_depth": 2
+    },
+    "spec_ref": "t27/specs/agents/editnote.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xEmptyTap@evidence.t27",
+    "house": "T27E",
+    "domain": "evidence.t27",
+    "kind": "subagent",
+    "role": "EmptyTap",
+    "capabilities": [
+      "audit_actions"
+    ],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read",
+      "audit.export"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 38,
+      "max_cost_usd_per_task": 0.018,
+      "max_depth": 3
+    },
+    "spec_ref": "t27/specs/agents/emptytap.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xEventTag@evidence.t27",
+    "house": "T27E",
+    "domain": "evidence.t27",
+    "kind": "subagent",
+    "role": "EventTag",
+    "capabilities": [
+      "delegate_build"
+    ],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 39,
+      "max_cost_usd_per_task": 0.019,
+      "max_depth": 1
+    },
+    "spec_ref": "t27/specs/agents/eventtag.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xEvaBox@evidence.t27",
+    "house": "T27E",
+    "domain": "evidence.t27",
+    "kind": "subagent",
+    "role": "EvaBox",
+    "capabilities": [],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 40,
+      "max_cost_usd_per_task": 0.02,
+      "max_depth": 2
+    },
+    "spec_ref": "t27/specs/agents/evabox.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xEscapeTock@evidence.t27",
+    "house": "T27E",
+    "domain": "evidence.t27",
+    "kind": "subagent",
+    "role": "EscapeTock",
+    "capabilities": [
+      "revoke_privileges"
+    ],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read",
+      "perms.read",
+      "perms.write",
+      "revoke_privileges"
+    ],
+    "risk_class": "high",
+    "requires_human_approval": true,
+    "budget": {
+      "max_tool_calls_per_task": 41,
+      "max_cost_usd_per_task": 0.021,
+      "max_depth": 3
+    },
+    "spec_ref": "t27/specs/agents/escapetock.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xEvalGuard@evidence.t27",
+    "house": "T27E",
+    "domain": "evidence.t27",
+    "kind": "subagent",
+    "role": "EvalGuard",
+    "capabilities": [],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 42,
+      "max_cost_usd_per_task": 0.022,
+      "max_depth": 1
+    },
+    "spec_ref": "t27/specs/agents/evalguard.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xExactPatcher@evidence.t27",
+    "house": "T27E",
+    "domain": "evidence.t27",
+    "kind": "subagent",
+    "role": "ExactPatcher",
+    "capabilities": [],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 43,
+      "max_cost_usd_per_task": 0.023,
+      "max_depth": 2
+    },
+    "spec_ref": "t27/specs/agents/exactpatcher.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xEvidenceCable@evidence.t27",
+    "house": "T27E",
+    "domain": "evidence.t27",
+    "kind": "subagent",
+    "role": "EvidenceCable",
+    "capabilities": [
+      "delegate_build"
+    ],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 44,
+      "max_cost_usd_per_task": 0.024,
+      "max_depth": 3
+    },
+    "spec_ref": "t27/specs/agents/evidencecable.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xEchoKnot@evidence.t27",
+    "house": "T27E",
+    "domain": "evidence.t27",
+    "kind": "subagent",
+    "role": "EchoKnot",
+    "capabilities": [
+      "audit_actions"
+    ],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read",
+      "audit.export"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 45,
+      "max_cost_usd_per_task": 0.025,
+      "max_depth": 1
+    },
+    "spec_ref": "t27/specs/agents/echoknot.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xEdgeQueue@evidence.t27",
+    "house": "T27E",
+    "domain": "evidence.t27",
+    "kind": "subagent",
+    "role": "EdgeQueue",
+    "capabilities": [
+      "budget_alert"
+    ],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 46,
+      "max_cost_usd_per_task": 0.026,
+      "max_depth": 2
+    },
+    "spec_ref": "t27/specs/agents/edgequeue.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xEditYield@evidence.t27",
+    "house": "T27E",
+    "domain": "evidence.t27",
+    "kind": "subagent",
+    "role": "EditYield",
+    "capabilities": [],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 47,
+      "max_cost_usd_per_task": 0.027,
+      "max_depth": 3
+    },
+    "spec_ref": "t27/specs/agents/edityield.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xEmptyEntry@evidence.t27",
+    "house": "T27E",
+    "domain": "evidence.t27",
+    "kind": "subagent",
+    "role": "EmptyEntry",
+    "capabilities": [],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 48,
+      "max_cost_usd_per_task": 0.028,
+      "max_depth": 1
+    },
+    "spec_ref": "t27/specs/agents/emptyentry.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xEventBatch@evidence.t27",
+    "house": "T27E",
+    "domain": "evidence.t27",
+    "kind": "subagent",
+    "role": "EventBatch",
+    "capabilities": [
+      "delegate_build"
+    ],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 49,
+      "max_cost_usd_per_task": 0.029,
+      "max_depth": 2
+    },
+    "spec_ref": "t27/specs/agents/eventbatch.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xEvaPilot@evidence.t27",
+    "house": "T27E",
+    "domain": "evidence.t27",
+    "kind": "subagent",
+    "role": "EvaPilot",
+    "capabilities": [
+      "grant_privileges"
+    ],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read",
+      "perms.read",
+      "perms.write",
+      "grant_privileges"
+    ],
+    "risk_class": "high",
+    "requires_human_approval": true,
+    "budget": {
+      "max_tool_calls_per_task": 50,
+      "max_cost_usd_per_task": 0.03,
+      "max_depth": 3
+    },
+    "spec_ref": "t27/specs/agents/evapilot.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xEscapeWeaver@evidence.t27",
+    "house": "T27E",
+    "domain": "evidence.t27",
+    "kind": "subagent",
+    "role": "EscapeWeaver",
+    "capabilities": [],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 51,
+      "max_cost_usd_per_task": 0.031,
+      "max_depth": 1
+    },
+    "spec_ref": "t27/specs/agents/escapeweaver.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xEvalWatch@evidence.t27",
+    "house": "T27E",
+    "domain": "evidence.t27",
+    "kind": "subagent",
+    "role": "EvalWatch",
+    "capabilities": [
+      "audit_actions"
+    ],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read",
+      "audit.export"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 52,
+      "max_cost_usd_per_task": 0.032,
+      "max_depth": 2
+    },
+    "spec_ref": "t27/specs/agents/evalwatch.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xExactFlake@evidence.t27",
+    "house": "T27E",
+    "domain": "evidence.t27",
+    "kind": "subagent",
+    "role": "ExactFlake",
+    "capabilities": [],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 53,
+      "max_cost_usd_per_task": 0.033,
+      "max_depth": 3
+    },
+    "spec_ref": "t27/specs/agents/exactflake.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xEvidenceMap@evidence.t27",
+    "house": "T27E",
+    "domain": "evidence.t27",
+    "kind": "subagent",
+    "role": "EvidenceMap",
+    "capabilities": [
+      "delegate_build"
+    ],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 54,
+      "max_cost_usd_per_task": 0.034,
+      "max_depth": 1
+    },
+    "spec_ref": "t27/specs/agents/evidencemap.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xEchoShift@evidence.t27",
+    "house": "T27E",
+    "domain": "evidence.t27",
+    "kind": "subagent",
+    "role": "EchoShift",
+    "capabilities": [],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 55,
+      "max_cost_usd_per_task": 0.035,
+      "max_depth": 2
+    },
+    "spec_ref": "t27/specs/agents/echoshift.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xEdgeSlot@evidence.t27",
+    "house": "T27E",
+    "domain": "evidence.t27",
+    "kind": "subagent",
+    "role": "EdgeSlot",
+    "capabilities": [],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 56,
+      "max_cost_usd_per_task": 0.036,
+      "max_depth": 3
+    },
+    "spec_ref": "t27/specs/agents/edgeslot.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xEditCell@evidence.t27",
+    "house": "T27E",
+    "domain": "evidence.t27",
+    "kind": "subagent",
+    "role": "EditCell",
+    "capabilities": [
+      "budget_alert"
+    ],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 57,
+      "max_cost_usd_per_task": 0.037,
+      "max_depth": 1
+    },
+    "spec_ref": "t27/specs/agents/editcell.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xEmptyTick@evidence.t27",
+    "house": "T27E",
+    "domain": "evidence.t27",
+    "kind": "subagent",
+    "role": "EmptyTick",
+    "capabilities": [
+      "revoke_privileges"
+    ],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read",
+      "perms.read",
+      "perms.write",
+      "revoke_privileges"
+    ],
+    "risk_class": "high",
+    "requires_human_approval": true,
+    "budget": {
+      "max_tool_calls_per_task": 58,
+      "max_cost_usd_per_task": 0.038,
+      "max_depth": 2
+    },
+    "spec_ref": "t27/specs/agents/emptytick.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xEventWarden@evidence.t27",
+    "house": "T27E",
+    "domain": "evidence.t27",
+    "kind": "subagent",
+    "role": "EventWarden",
+    "capabilities": [
+      "delegate_build",
+      "audit_actions"
+    ],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read",
+      "audit.export"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 59,
+      "max_cost_usd_per_task": 0.039,
+      "max_depth": 3
+    },
+    "spec_ref": "t27/specs/agents/eventwarden.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xEvaLedger@evidence.t27",
+    "house": "T27E",
+    "domain": "evidence.t27",
+    "kind": "subagent",
+    "role": "EvaLedger",
+    "capabilities": [],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 60,
+      "max_cost_usd_per_task": 0.04,
+      "max_depth": 1
+    },
+    "spec_ref": "t27/specs/agents/evaledger.t27",
+    "status": "active"
+  }
+]

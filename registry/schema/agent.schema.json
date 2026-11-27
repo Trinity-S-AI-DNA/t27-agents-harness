@@ -1,0 +1,93 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "agent.schema.json",
+  "title": "Agent",
+  "description": "A single registered agent of the T27 999-agent harness. The only source of truth for agent records is the canonical t27 spec tree; this schema constrains the harness registry view.",
+  "type": "object",
+  "required": [
+    "agent_id", "house", "domain", "kind", "role", "capabilities",
+    "mcp_tools", "risk_class", "requires_human_approval", "budget",
+    "spec_ref", "status"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "agent_id": {
+      "type": "string",
+      "description": "Canonical id: 0x<role>@<domain>.t27. First char after 0x MUST equal the house letter.",
+      "pattern": "^0x[0-9A-Za-z#@]+@[a-z0-9-]+(\\.[a-z0-9-]+)*\\.t27$"
+    },
+    "house": {
+      "type": "string",
+      "description": "House code: T27A..T27Z plus T27# (kernel).",
+      "pattern": "^T27[A-Z0-9#]$"
+    },
+    "domain": {
+      "type": "string",
+      "description": "FQDN-ish domain suffix of the agent address.",
+      "pattern": "^[a-z0-9-]+(\\.[a-z0-9-]+)*\\.t27$"
+    },
+    "kind": {
+      "type": "string",
+      "enum": ["core", "subagent"],
+      "description": "core = the 27 house captains; subagent = the 972 members (36 per core)."
+    },
+    "role": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Role name; MUST start with the house letter (for T27#, the role starts with '#')."
+    },
+    "capabilities": {
+      "type": "array",
+      "items": { "type": "string", "minLength": 1 },
+      "uniqueItems": true
+    },
+    "mcp_tools": {
+      "type": "array",
+      "items": { "type": "string", "minLength": 1 },
+      "uniqueItems": true,
+      "description": "Explicitly granted MCP tool ids. Least privilege: never a wildcard."
+    },
+    "risk_class": {
+      "type": "string",
+      "enum": ["low", "medium", "high"],
+      "description": "Risk class drives the default tool set and approval requirements."
+    },
+    "requires_human_approval": {
+      "type": "boolean",
+      "description": "True when the agent's risk class or action set needs human sign-off."
+    },
+    "budget": {
+      "$ref": "#/$defs/Budget"
+    },
+    "spec_ref": {
+      "type": "string",
+      "description": "Canonical t27 spec that governs this agent: t27/specs/agents/<role>.t27",
+      "pattern": "^t27/specs/agents/[a-z0-9_]+\\.t27$"
+    },
+    "status": {
+      "type": "string",
+      "enum": ["active", "dormant", "blocked", "deprecated"],
+      "description": "Activation state; the harness respects status per task."
+    }
+  },
+  "examples": [
+    {
+      "agent_id": "0xBuildSupervisor@build.t27",
+      "house": "T27B",
+      "domain": "build.t27",
+      "kind": "core",
+      "role": "BuildSupervisor",
+      "capabilities": ["accept_task", "delegate_build", "collect_verdict"],
+      "mcp_tools": ["registry.read", "build.plan.read", "build.verdict.write"],
+      "risk_class": "medium",
+      "requires_human_approval": false,
+      "budget": {
+        "max_tool_calls_per_task": 50,
+        "max_cost_usd_per_task": 0.0,
+        "max_depth": 3
+      },
+      "spec_ref": "t27/specs/agents/build_supervisor.t27",
+      "status": "active"
+    }
+  ]
+}

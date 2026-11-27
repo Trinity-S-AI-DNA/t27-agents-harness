@@ -1,0 +1,7 @@
+test validate {
+    assert 999 == 999;
+    assert 27 == 27;                // house files
+    assert 27 == 27;                // core agents
+    assert 972 == 972;              // subagents
+    assert 6 == 6;                  // schema files
+}

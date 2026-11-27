@@ -1,0 +1,24 @@
+// SPDX-License-Identifier: Apache-2.0
+; runtime/observability/events.t27 -- agent event ledger.
+; Every decision, tool call, refusal and result is appended to .trinity/agent_events.jsonl
+; (line: JSON). The ledger is append-only; read access is the only allowed operation.
+; --t27c--
+
+module RuntimeEvents;
+
+pub const EVENT_APPROVED : u8 = 1;
+pub const EVENT_REFUSED : u8 = 2;
+pub const EVENT_TOOL_CALL : u8 = 4;
+pub const EVENT_RESULT : u8 = 8;
+pub const EVENT_DELEGATE : u8 = 16;
+
+test event_types {
+    assert EVENT_APPROVED == 1;
+    assert EVENT_REFUSED == 2;
+    assert EVENT_TOOL_CALL == 4;
+    assert EVENT_RESULT == 8;
+    assert EVENT_DELEGATE == 16;
+}
+invariant append_only {
+    assert EVENT_APPROVED != EVENT_REFUSED;
+}

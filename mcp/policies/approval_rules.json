@@ -1,0 +1,66 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "approval_rules.json",
+  "title": "Approval Rules",
+  "description": "Human approval rules for high-impact actions. Fail-closed: any missing policy, unknown tool or mismatched parameters blocks execution.",
+  "approval_rules": [
+    {
+      "action": "deploy",
+      "tool_ids": ["deploy.plan.write", "deploy.verdict.write"],
+      "description": "Publishing a build artefact or starting a deployment",
+      "requires_human_approval": true,
+      "severity": "high"
+    },
+    {
+      "action": "publish",
+      "tool_ids": ["publish.plan.write", "publish.verdict.write"],
+      "description": "Publishing a model or dataset artefact",
+      "requires_human_approval": true,
+      "severity": "high"
+    },
+    {
+      "action": "sign",
+      "tool_ids": ["sign.plan.write", "sign.verdict.write"],
+      "description": "Cryptographic signing of an artefact (supply chain)",
+      "requires_human_approval": true,
+      "severity": "high"
+    },
+    {
+      "action": "delete",
+      "tool_ids": ["delete.plan.write", "delete.verdict.write"],
+      "description": "Deleting an artefact or agent record",
+      "requires_human_approval": true,
+      "severity": "high"
+    },
+    {
+      "action": "grant_privileges",
+      "tool_ids": ["grant_privileges"],
+      "description": "Granting privileges to another agent",
+      "requires_human_approval": true,
+      "severity": "high"
+    },
+    {
+      "action": "revoke_privileges",
+      "tool_ids": ["revoke_privileges"],
+      "description": "Revoking another agent's privileges",
+      "requires_human_approval": true,
+      "severity": "high"
+    },
+    {
+      "action": "budget_update",
+      "tool_ids": ["budget.update"],
+      "description": "Changing another agent's budget",
+      "requires_human_approval": true,
+      "severity": "medium"
+    },
+    {
+      "action": "read",
+      "tool_ids": ["registry.read", "budget.read", "audit.read"],
+      "description": "Reading agent records, budgets or audit logs",
+      "requires_human_approval": false,
+      "severity": "low"
+    }
+  ],
+  "fail_closed": true,
+  "note": "Unknown tools, missing policies and out-of-parameter permissions are refused before execution. Sensitive data is masked in the audit log."
+}

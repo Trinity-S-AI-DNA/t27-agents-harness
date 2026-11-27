@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "mcp_servers/browser.mcp.json",
+  "title": "Browser MCP Server",
+  "description": "Scoped headless browser for the T27 harness. Read-only page inspection; no screenshots, no page modification, no credential entry.",
+  "server": "browser",
+  "url": "mcp://browser",
+  "tools": [
+    { "tool_id": "browser.navigate", "operation": "navigate", "risk_class": "low" },
+    { "tool_id": "browser.read_content", "operation": "read", "risk_class": "low" },
+    { "tool_id": "browser.find_text", "operation": "find", "risk_class": "low" },
+    { "tool_id": "browser.screenshot", "operation": "screenshot", "risk_class": "low" }
+  ],
+  "allowed_urls": ["https://t27.ai", "https://agent-search.t27.ai"],
+  "blocked_patterns": ["*.local", "*iframe*", "password", "*autofill*"],
+  "rate_limit": { "max_calls_per_minute": 15, "max_calls_per_task": 40 },
+  "note": "The browser server never fills forms, never enters credentials and never takes DOM snapshots that could carry secrets."
+}

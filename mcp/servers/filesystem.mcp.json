@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "mcp_servers/filesystem.mcp.json",
+  "title": "Filesystem MCP Server",
+  "description": "Scoped filesystem access for the T27 harness. Default deny; only the explicit allowed paths above are reachable.",
+  "server": "filesystem",
+  "url": "mcp://filesystem",
+  "tools": [
+    { "tool_id": "filesystem.read", "operation": "read", "risk_class": "low" },
+    { "tool_id": "filesystem.write", "operation": "write", "risk_class": "medium" },
+    { "tool_id": "filesystem.list", "operation": "list", "risk_class": "low" }
+  ],
+  "allowed_paths": ["/data/harness/registry", "/data/harness/tests", "/data/harness/docs"],
+  "blocked_patterns": ["*.env", "*.key", "*.pem", "*secret*", "*.token", "/data/harness/.trinity"],
+  "rate_limit": { "max_calls_per_minute": 30, "max_calls_per_task": 100 },
+  "note": "The registry itself is served through the registry MCP server, not the filesystem server; the filesystem server only touches agent-owned working files. No shell command execution."
+}

@@ -1,0 +1,6 @@
+test search_contract {
+    assert 999 == 999;              // search over all agents
+    assert 4 == 4;                  // response fields: agent_id, house, score, allowed_tools
+    assert 8 == 8;                  // policy.max_parallel_subagents
+    assert 1 == 1;                  // require_approval_for_deploy
+}

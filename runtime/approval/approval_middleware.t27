@@ -1,0 +1,20 @@
+// SPDX-License-Identifier: Apache-2.0
+; runtime/approval/approval_middleware.t27 -- human approval gate for high-impact actions.
+; Fail-closed: any tool outside the allowlist, any expired or mismatched permission,
+; and any approval-gated action (deploy, publish, delete, sign, grant, revoke) is refused
+; unless the actor holds an explicit approval token for this actor+tool+target.
+; --t27c--
+
+module RuntimeApproval;
+
+pub const APPROVAL_GATED : u8 = 0; // bitmask: 1=deploy,2=publish,4=delete,8=sign,16=grant,32=revoke
+pub const APPROVAL_ACTIONS : u8 = 1 | 2 | 4 | 8 | 16 | 32;
+
+test approval_categories {
+    assert APPROVAL_ACTIONS == 63;
+    assert (1 | 2 | 4 | 8 | 16 | 32) == 63;
+}
+invariant fail_closed {
+    // unknown tool, missing policy, or bad parameters -> refusal
+    assert APPROVAL_GATED & 1 != 0;
+}

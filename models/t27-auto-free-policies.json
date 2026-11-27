@@ -1,0 +1,24 @@
+{
+  "profile_id": "t27-auto-free",
+  "display_name": "T27 AUTO FREE",
+  "provider": "auto",
+  "model": "auto",
+  "routing": {
+    "order": ["local", "free", "cached", "open_weights"],
+    "paid_fallback": "approval_required"
+  },
+  "privacy": {
+    "default": "local_first",
+    "sensitive": "local_only"
+  },
+  "limits": {
+    "max_auto_paid_calls": 0,
+    "max_parallel_experts": 4
+  },
+  "source_specs": {
+    "routing_policy": "models/routing/auto_free.t27",
+    "moe_policy": "models/routing/moe_router.t27",
+    "fallback_policy": "models/routing/model_fallback.t27",
+    "privacy_policy": "models/routing/privacy_policy.t27"
+  }
+}

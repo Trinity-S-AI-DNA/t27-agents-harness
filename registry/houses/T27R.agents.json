@@ -1,0 +1,912 @@
+[
+  {
+    "agent_id": "0xRCore@refs.t27",
+    "house": "T27R",
+    "domain": "refs.t27",
+    "kind": "core",
+    "role": "RCore",
+    "capabilities": [
+      "r_task",
+      "accept_task",
+      "delegate_task",
+      "collect_verdict"
+    ],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "medium",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 120,
+      "max_cost_usd_per_task": 0.04,
+      "max_depth": 3
+    },
+    "spec_ref": "t27/specs/agents/rcore.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xRunAuditor@refs.t27",
+    "house": "T27R",
+    "domain": "refs.t27",
+    "kind": "subagent",
+    "role": "RunAuditor",
+    "capabilities": [],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 25,
+      "max_cost_usd_per_task": 0.005,
+      "max_depth": 2
+    },
+    "spec_ref": "t27/specs/agents/runauditor.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xRuleProxy@refs.t27",
+    "house": "T27R",
+    "domain": "refs.t27",
+    "kind": "subagent",
+    "role": "RuleProxy",
+    "capabilities": [],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 26,
+      "max_cost_usd_per_task": 0.006,
+      "max_depth": 3
+    },
+    "spec_ref": "t27/specs/agents/ruleproxy.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xRowDocket@refs.t27",
+    "house": "T27R",
+    "domain": "refs.t27",
+    "kind": "subagent",
+    "role": "RowDocket",
+    "capabilities": [],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 27,
+      "max_cost_usd_per_task": 0.007,
+      "max_depth": 1
+    },
+    "spec_ref": "t27/specs/agents/rowdocket.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xRabLane@refs.t27",
+    "house": "T27R",
+    "domain": "refs.t27",
+    "kind": "subagent",
+    "role": "RabLane",
+    "capabilities": [],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 28,
+      "max_cost_usd_per_task": 0.008,
+      "max_depth": 2
+    },
+    "spec_ref": "t27/specs/agents/rablane.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xRadRail@refs.t27",
+    "house": "T27R",
+    "domain": "refs.t27",
+    "kind": "subagent",
+    "role": "RadRail",
+    "capabilities": [
+      "delegate_build"
+    ],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 29,
+      "max_cost_usd_per_task": 0.009,
+      "max_depth": 3
+    },
+    "spec_ref": "t27/specs/agents/radrail.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xRapZone@refs.t27",
+    "house": "T27R",
+    "domain": "refs.t27",
+    "kind": "subagent",
+    "role": "RapZone",
+    "capabilities": [],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 30,
+      "max_cost_usd_per_task": 0.01,
+      "max_depth": 1
+    },
+    "spec_ref": "t27/specs/agents/rapzone.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xRatItem@refs.t27",
+    "house": "T27R",
+    "domain": "refs.t27",
+    "kind": "subagent",
+    "role": "RatItem",
+    "capabilities": [
+      "audit_actions"
+    ],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read",
+      "audit.export"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 31,
+      "max_cost_usd_per_task": 0.011,
+      "max_depth": 2
+    },
+    "spec_ref": "t27/specs/agents/ratitem.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xRawRun@refs.t27",
+    "house": "T27R",
+    "domain": "refs.t27",
+    "kind": "subagent",
+    "role": "RawRun",
+    "capabilities": [],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 32,
+      "max_cost_usd_per_task": 0.012,
+      "max_depth": 3
+    },
+    "spec_ref": "t27/specs/agents/rawrun.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xRayGate@refs.t27",
+    "house": "T27R",
+    "domain": "refs.t27",
+    "kind": "subagent",
+    "role": "RayGate",
+    "capabilities": [],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 33,
+      "max_cost_usd_per_task": 0.013,
+      "max_depth": 1
+    },
+    "spec_ref": "t27/specs/agents/raygate.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xRefMapper@refs.t27",
+    "house": "T27R",
+    "domain": "refs.t27",
+    "kind": "subagent",
+    "role": "RefMapper",
+    "capabilities": [
+      "delegate_build"
+    ],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 34,
+      "max_cost_usd_per_task": 0.014,
+      "max_depth": 2
+    },
+    "spec_ref": "t27/specs/agents/refmapper.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xRunAnchor@refs.t27",
+    "house": "T27R",
+    "domain": "refs.t27",
+    "kind": "subagent",
+    "role": "RunAnchor",
+    "capabilities": [
+      "budget_alert"
+    ],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 35,
+      "max_cost_usd_per_task": 0.015,
+      "max_depth": 3
+    },
+    "spec_ref": "t27/specs/agents/runanchor.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xRuleGrain@refs.t27",
+    "house": "T27R",
+    "domain": "refs.t27",
+    "kind": "subagent",
+    "role": "RuleGrain",
+    "capabilities": [],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 36,
+      "max_cost_usd_per_task": 0.016,
+      "max_depth": 1
+    },
+    "spec_ref": "t27/specs/agents/rulegrain.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xRowNote@refs.t27",
+    "house": "T27R",
+    "domain": "refs.t27",
+    "kind": "subagent",
+    "role": "RowNote",
+    "capabilities": [
+      "grant_privileges"
+    ],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read",
+      "perms.read",
+      "perms.write",
+      "grant_privileges"
+    ],
+    "risk_class": "high",
+    "requires_human_approval": true,
+    "budget": {
+      "max_tool_calls_per_task": 37,
+      "max_cost_usd_per_task": 0.017,
+      "max_depth": 2
+    },
+    "spec_ref": "t27/specs/agents/rownote.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xRabTap@refs.t27",
+    "house": "T27R",
+    "domain": "refs.t27",
+    "kind": "subagent",
+    "role": "RabTap",
+    "capabilities": [
+      "audit_actions"
+    ],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read",
+      "audit.export"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 38,
+      "max_cost_usd_per_task": 0.018,
+      "max_depth": 3
+    },
+    "spec_ref": "t27/specs/agents/rabtap.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xRadTag@refs.t27",
+    "house": "T27R",
+    "domain": "refs.t27",
+    "kind": "subagent",
+    "role": "RadTag",
+    "capabilities": [
+      "delegate_build"
+    ],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 39,
+      "max_cost_usd_per_task": 0.019,
+      "max_depth": 1
+    },
+    "spec_ref": "t27/specs/agents/radtag.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xRapBox@refs.t27",
+    "house": "T27R",
+    "domain": "refs.t27",
+    "kind": "subagent",
+    "role": "RapBox",
+    "capabilities": [],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 40,
+      "max_cost_usd_per_task": 0.02,
+      "max_depth": 2
+    },
+    "spec_ref": "t27/specs/agents/rapbox.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xRatTock@refs.t27",
+    "house": "T27R",
+    "domain": "refs.t27",
+    "kind": "subagent",
+    "role": "RatTock",
+    "capabilities": [
+      "revoke_privileges"
+    ],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read",
+      "perms.read",
+      "perms.write",
+      "revoke_privileges"
+    ],
+    "risk_class": "high",
+    "requires_human_approval": true,
+    "budget": {
+      "max_tool_calls_per_task": 41,
+      "max_cost_usd_per_task": 0.021,
+      "max_depth": 3
+    },
+    "spec_ref": "t27/specs/agents/rattock.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xRawGuard@refs.t27",
+    "house": "T27R",
+    "domain": "refs.t27",
+    "kind": "subagent",
+    "role": "RawGuard",
+    "capabilities": [],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 42,
+      "max_cost_usd_per_task": 0.022,
+      "max_depth": 1
+    },
+    "spec_ref": "t27/specs/agents/rawguard.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xRayPatcher@refs.t27",
+    "house": "T27R",
+    "domain": "refs.t27",
+    "kind": "subagent",
+    "role": "RayPatcher",
+    "capabilities": [],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 43,
+      "max_cost_usd_per_task": 0.023,
+      "max_depth": 2
+    },
+    "spec_ref": "t27/specs/agents/raypatcher.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xRefCable@refs.t27",
+    "house": "T27R",
+    "domain": "refs.t27",
+    "kind": "subagent",
+    "role": "RefCable",
+    "capabilities": [
+      "delegate_build"
+    ],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 44,
+      "max_cost_usd_per_task": 0.024,
+      "max_depth": 3
+    },
+    "spec_ref": "t27/specs/agents/refcable.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xRunKnot@refs.t27",
+    "house": "T27R",
+    "domain": "refs.t27",
+    "kind": "subagent",
+    "role": "RunKnot",
+    "capabilities": [
+      "audit_actions"
+    ],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read",
+      "audit.export"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 45,
+      "max_cost_usd_per_task": 0.025,
+      "max_depth": 1
+    },
+    "spec_ref": "t27/specs/agents/runknot.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xRuleQueue@refs.t27",
+    "house": "T27R",
+    "domain": "refs.t27",
+    "kind": "subagent",
+    "role": "RuleQueue",
+    "capabilities": [
+      "budget_alert"
+    ],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 46,
+      "max_cost_usd_per_task": 0.026,
+      "max_depth": 2
+    },
+    "spec_ref": "t27/specs/agents/rulequeue.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xRowYield@refs.t27",
+    "house": "T27R",
+    "domain": "refs.t27",
+    "kind": "subagent",
+    "role": "RowYield",
+    "capabilities": [],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 47,
+      "max_cost_usd_per_task": 0.027,
+      "max_depth": 3
+    },
+    "spec_ref": "t27/specs/agents/rowyield.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xRabEntry@refs.t27",
+    "house": "T27R",
+    "domain": "refs.t27",
+    "kind": "subagent",
+    "role": "RabEntry",
+    "capabilities": [],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 48,
+      "max_cost_usd_per_task": 0.028,
+      "max_depth": 1
+    },
+    "spec_ref": "t27/specs/agents/rabentry.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xRadBatch@refs.t27",
+    "house": "T27R",
+    "domain": "refs.t27",
+    "kind": "subagent",
+    "role": "RadBatch",
+    "capabilities": [
+      "delegate_build"
+    ],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 49,
+      "max_cost_usd_per_task": 0.029,
+      "max_depth": 2
+    },
+    "spec_ref": "t27/specs/agents/radbatch.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xRapPilot@refs.t27",
+    "house": "T27R",
+    "domain": "refs.t27",
+    "kind": "subagent",
+    "role": "RapPilot",
+    "capabilities": [
+      "grant_privileges"
+    ],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read",
+      "perms.read",
+      "perms.write",
+      "grant_privileges"
+    ],
+    "risk_class": "high",
+    "requires_human_approval": true,
+    "budget": {
+      "max_tool_calls_per_task": 50,
+      "max_cost_usd_per_task": 0.03,
+      "max_depth": 3
+    },
+    "spec_ref": "t27/specs/agents/rappilot.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xRatWeaver@refs.t27",
+    "house": "T27R",
+    "domain": "refs.t27",
+    "kind": "subagent",
+    "role": "RatWeaver",
+    "capabilities": [],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 51,
+      "max_cost_usd_per_task": 0.031,
+      "max_depth": 1
+    },
+    "spec_ref": "t27/specs/agents/ratweaver.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xRawWatch@refs.t27",
+    "house": "T27R",
+    "domain": "refs.t27",
+    "kind": "subagent",
+    "role": "RawWatch",
+    "capabilities": [
+      "audit_actions"
+    ],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read",
+      "audit.export"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 52,
+      "max_cost_usd_per_task": 0.032,
+      "max_depth": 2
+    },
+    "spec_ref": "t27/specs/agents/rawwatch.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xRayFlake@refs.t27",
+    "house": "T27R",
+    "domain": "refs.t27",
+    "kind": "subagent",
+    "role": "RayFlake",
+    "capabilities": [],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 53,
+      "max_cost_usd_per_task": 0.033,
+      "max_depth": 3
+    },
+    "spec_ref": "t27/specs/agents/rayflake.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xRefMap@refs.t27",
+    "house": "T27R",
+    "domain": "refs.t27",
+    "kind": "subagent",
+    "role": "RefMap",
+    "capabilities": [
+      "delegate_build"
+    ],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 54,
+      "max_cost_usd_per_task": 0.034,
+      "max_depth": 1
+    },
+    "spec_ref": "t27/specs/agents/refmap.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xRunShift@refs.t27",
+    "house": "T27R",
+    "domain": "refs.t27",
+    "kind": "subagent",
+    "role": "RunShift",
+    "capabilities": [],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 55,
+      "max_cost_usd_per_task": 0.035,
+      "max_depth": 2
+    },
+    "spec_ref": "t27/specs/agents/runshift.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xRuleSlot@refs.t27",
+    "house": "T27R",
+    "domain": "refs.t27",
+    "kind": "subagent",
+    "role": "RuleSlot",
+    "capabilities": [],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 56,
+      "max_cost_usd_per_task": 0.036,
+      "max_depth": 3
+    },
+    "spec_ref": "t27/specs/agents/ruleslot.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xRowCell@refs.t27",
+    "house": "T27R",
+    "domain": "refs.t27",
+    "kind": "subagent",
+    "role": "RowCell",
+    "capabilities": [
+      "budget_alert"
+    ],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 57,
+      "max_cost_usd_per_task": 0.037,
+      "max_depth": 1
+    },
+    "spec_ref": "t27/specs/agents/rowcell.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xRabTick@refs.t27",
+    "house": "T27R",
+    "domain": "refs.t27",
+    "kind": "subagent",
+    "role": "RabTick",
+    "capabilities": [
+      "revoke_privileges"
+    ],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read",
+      "perms.read",
+      "perms.write",
+      "revoke_privileges"
+    ],
+    "risk_class": "high",
+    "requires_human_approval": true,
+    "budget": {
+      "max_tool_calls_per_task": 58,
+      "max_cost_usd_per_task": 0.038,
+      "max_depth": 2
+    },
+    "spec_ref": "t27/specs/agents/rabtick.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xRadWarden@refs.t27",
+    "house": "T27R",
+    "domain": "refs.t27",
+    "kind": "subagent",
+    "role": "RadWarden",
+    "capabilities": [
+      "delegate_build",
+      "audit_actions"
+    ],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read",
+      "audit.export"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 59,
+      "max_cost_usd_per_task": 0.039,
+      "max_depth": 3
+    },
+    "spec_ref": "t27/specs/agents/radwarden.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xRapLedger@refs.t27",
+    "house": "T27R",
+    "domain": "refs.t27",
+    "kind": "subagent",
+    "role": "RapLedger",
+    "capabilities": [],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 60,
+      "max_cost_usd_per_task": 0.04,
+      "max_depth": 1
+    },
+    "spec_ref": "t27/specs/agents/rapledger.t27",
+    "status": "active"
+  }
+]

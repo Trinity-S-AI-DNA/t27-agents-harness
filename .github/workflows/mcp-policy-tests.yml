@@ -1,0 +1,64 @@
+name: MCP Policy Tests
+
+on:
+  pull_request:
+    paths:
+      - "mcp/**"
+      - "tests/**"
+      - "tools/**"
+      - "registry/schema/**"
+      - ".github/workflows/mcp-policy-tests.yml"
+  push:
+    branches: [main]
+
+jobs:
+  mcp-policy:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Install t27c
+        run: |
+          curl -fsSL https://t27.ai/install.sh | sh
+          echo "$HOME/.t27/bin" >> $GITHUB_PATH
+
+      - name: Validate MCP policies
+        run: |
+          t27c test-report tools/tools_check_mcp_policy.t27
+
+      - name: Validate MCP server manifests
+        run: |
+          node -e '
+            const fs = require("fs");
+            const files = [
+              "mcp/servers/filesystem.mcp.json",
+              "mcp/servers/git.mcp.json",
+              "mcp/servers/browser.mcp.json",
+              "mcp/servers/search.mcp.json",
+              "mcp/policies/tool_scopes.json",
+              "mcp/policies/risk_classes.json",
+              "mcp/policies/approval_rules.json"
+            ];
+            for (const f of files) {
+              const obj = JSON.parse(fs.readFileSync(f, "utf8"));
+              if (obj.scopes && obj.scopes.wildcard_forbidden !== true) {
+                throw new Error(f + ": wildcard_forbidden must be true");
+              }
+              if (obj.default_deny === false) {
+                throw new Error(f + ": default_deny must be true (fail-closed)");
+              }
+            }
+            console.log("MCP: all " + files.length + " manifests parse and are fail-closed");
+          '
+
+      - name: Validate no Python in repo
+        run: |
+          if find . -name "*.py" -not -path "./.git/*" | grep -q .; then
+            echo "Python files are forbidden in this repo"
+            exit 1
+          fi
+          echo "No .py files found - policy ok"

@@ -1,0 +1,912 @@
+[
+  {
+    "agent_id": "0xZCore@zeta.t27",
+    "house": "T27Z",
+    "domain": "zeta.t27",
+    "kind": "core",
+    "role": "ZCore",
+    "capabilities": [
+      "z_task",
+      "accept_task",
+      "delegate_task",
+      "collect_verdict"
+    ],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "medium",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 120,
+      "max_cost_usd_per_task": 0.04,
+      "max_depth": 3
+    },
+    "spec_ref": "t27/specs/agents/zcore.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xZoneAuditor@zeta.t27",
+    "house": "T27Z",
+    "domain": "zeta.t27",
+    "kind": "subagent",
+    "role": "ZoneAuditor",
+    "capabilities": [],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 25,
+      "max_cost_usd_per_task": 0.005,
+      "max_depth": 2
+    },
+    "spec_ref": "t27/specs/agents/zoneauditor.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xZoomProxy@zeta.t27",
+    "house": "T27Z",
+    "domain": "zeta.t27",
+    "kind": "subagent",
+    "role": "ZoomProxy",
+    "capabilities": [],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 26,
+      "max_cost_usd_per_task": 0.006,
+      "max_depth": 3
+    },
+    "spec_ref": "t27/specs/agents/zoomproxy.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xZipDocket@zeta.t27",
+    "house": "T27Z",
+    "domain": "zeta.t27",
+    "kind": "subagent",
+    "role": "ZipDocket",
+    "capabilities": [],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 27,
+      "max_cost_usd_per_task": 0.007,
+      "max_depth": 1
+    },
+    "spec_ref": "t27/specs/agents/zipdocket.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xZapLane@zeta.t27",
+    "house": "T27Z",
+    "domain": "zeta.t27",
+    "kind": "subagent",
+    "role": "ZapLane",
+    "capabilities": [],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 28,
+      "max_cost_usd_per_task": 0.008,
+      "max_depth": 2
+    },
+    "spec_ref": "t27/specs/agents/zaplane.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xZedRail@zeta.t27",
+    "house": "T27Z",
+    "domain": "zeta.t27",
+    "kind": "subagent",
+    "role": "ZedRail",
+    "capabilities": [
+      "read_specs"
+    ],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 29,
+      "max_cost_usd_per_task": 0.009,
+      "max_depth": 3
+    },
+    "spec_ref": "t27/specs/agents/zedrail.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xZeroZone@zeta.t27",
+    "house": "T27Z",
+    "domain": "zeta.t27",
+    "kind": "subagent",
+    "role": "ZeroZone",
+    "capabilities": [],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 30,
+      "max_cost_usd_per_task": 0.01,
+      "max_depth": 1
+    },
+    "spec_ref": "t27/specs/agents/zerozone.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xZincItem@zeta.t27",
+    "house": "T27Z",
+    "domain": "zeta.t27",
+    "kind": "subagent",
+    "role": "ZincItem",
+    "capabilities": [
+      "audit_actions"
+    ],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read",
+      "audit.export"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 31,
+      "max_cost_usd_per_task": 0.011,
+      "max_depth": 2
+    },
+    "spec_ref": "t27/specs/agents/zincitem.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xZionRun@zeta.t27",
+    "house": "T27Z",
+    "domain": "zeta.t27",
+    "kind": "subagent",
+    "role": "ZionRun",
+    "capabilities": [],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 32,
+      "max_cost_usd_per_task": 0.012,
+      "max_depth": 3
+    },
+    "spec_ref": "t27/specs/agents/zionrun.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xZanyGate@zeta.t27",
+    "house": "T27Z",
+    "domain": "zeta.t27",
+    "kind": "subagent",
+    "role": "ZanyGate",
+    "capabilities": [],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 33,
+      "max_cost_usd_per_task": 0.013,
+      "max_depth": 1
+    },
+    "spec_ref": "t27/specs/agents/zanygate.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xZetaMapper@zeta.t27",
+    "house": "T27Z",
+    "domain": "zeta.t27",
+    "kind": "subagent",
+    "role": "ZetaMapper",
+    "capabilities": [
+      "read_specs"
+    ],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 34,
+      "max_cost_usd_per_task": 0.014,
+      "max_depth": 2
+    },
+    "spec_ref": "t27/specs/agents/zetamapper.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xZoneAnchor@zeta.t27",
+    "house": "T27Z",
+    "domain": "zeta.t27",
+    "kind": "subagent",
+    "role": "ZoneAnchor",
+    "capabilities": [
+      "budget_alert"
+    ],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 35,
+      "max_cost_usd_per_task": 0.015,
+      "max_depth": 3
+    },
+    "spec_ref": "t27/specs/agents/zoneanchor.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xZoomGrain@zeta.t27",
+    "house": "T27Z",
+    "domain": "zeta.t27",
+    "kind": "subagent",
+    "role": "ZoomGrain",
+    "capabilities": [],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 36,
+      "max_cost_usd_per_task": 0.016,
+      "max_depth": 1
+    },
+    "spec_ref": "t27/specs/agents/zoomgrain.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xZipNote@zeta.t27",
+    "house": "T27Z",
+    "domain": "zeta.t27",
+    "kind": "subagent",
+    "role": "ZipNote",
+    "capabilities": [
+      "grant_privileges"
+    ],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read",
+      "perms.read",
+      "perms.write",
+      "grant_privileges"
+    ],
+    "risk_class": "high",
+    "requires_human_approval": true,
+    "budget": {
+      "max_tool_calls_per_task": 37,
+      "max_cost_usd_per_task": 0.017,
+      "max_depth": 2
+    },
+    "spec_ref": "t27/specs/agents/zipnote.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xZapTap@zeta.t27",
+    "house": "T27Z",
+    "domain": "zeta.t27",
+    "kind": "subagent",
+    "role": "ZapTap",
+    "capabilities": [
+      "audit_actions"
+    ],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read",
+      "audit.export"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 38,
+      "max_cost_usd_per_task": 0.018,
+      "max_depth": 3
+    },
+    "spec_ref": "t27/specs/agents/zaptap.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xZedTag@zeta.t27",
+    "house": "T27Z",
+    "domain": "zeta.t27",
+    "kind": "subagent",
+    "role": "ZedTag",
+    "capabilities": [
+      "read_specs"
+    ],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 39,
+      "max_cost_usd_per_task": 0.019,
+      "max_depth": 1
+    },
+    "spec_ref": "t27/specs/agents/zedtag.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xZeroBox@zeta.t27",
+    "house": "T27Z",
+    "domain": "zeta.t27",
+    "kind": "subagent",
+    "role": "ZeroBox",
+    "capabilities": [],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 40,
+      "max_cost_usd_per_task": 0.02,
+      "max_depth": 2
+    },
+    "spec_ref": "t27/specs/agents/zerobox.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xZincTock@zeta.t27",
+    "house": "T27Z",
+    "domain": "zeta.t27",
+    "kind": "subagent",
+    "role": "ZincTock",
+    "capabilities": [
+      "revoke_privileges"
+    ],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read",
+      "perms.read",
+      "perms.write",
+      "revoke_privileges"
+    ],
+    "risk_class": "high",
+    "requires_human_approval": true,
+    "budget": {
+      "max_tool_calls_per_task": 41,
+      "max_cost_usd_per_task": 0.021,
+      "max_depth": 3
+    },
+    "spec_ref": "t27/specs/agents/zinctock.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xZionGuard@zeta.t27",
+    "house": "T27Z",
+    "domain": "zeta.t27",
+    "kind": "subagent",
+    "role": "ZionGuard",
+    "capabilities": [],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 42,
+      "max_cost_usd_per_task": 0.022,
+      "max_depth": 1
+    },
+    "spec_ref": "t27/specs/agents/zionguard.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xZanyPatcher@zeta.t27",
+    "house": "T27Z",
+    "domain": "zeta.t27",
+    "kind": "subagent",
+    "role": "ZanyPatcher",
+    "capabilities": [],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 43,
+      "max_cost_usd_per_task": 0.023,
+      "max_depth": 2
+    },
+    "spec_ref": "t27/specs/agents/zanypatcher.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xZetaCable@zeta.t27",
+    "house": "T27Z",
+    "domain": "zeta.t27",
+    "kind": "subagent",
+    "role": "ZetaCable",
+    "capabilities": [
+      "read_specs"
+    ],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 44,
+      "max_cost_usd_per_task": 0.024,
+      "max_depth": 3
+    },
+    "spec_ref": "t27/specs/agents/zetacable.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xZoneKnot@zeta.t27",
+    "house": "T27Z",
+    "domain": "zeta.t27",
+    "kind": "subagent",
+    "role": "ZoneKnot",
+    "capabilities": [
+      "audit_actions"
+    ],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read",
+      "audit.export"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 45,
+      "max_cost_usd_per_task": 0.025,
+      "max_depth": 1
+    },
+    "spec_ref": "t27/specs/agents/zoneknot.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xZoomQueue@zeta.t27",
+    "house": "T27Z",
+    "domain": "zeta.t27",
+    "kind": "subagent",
+    "role": "ZoomQueue",
+    "capabilities": [
+      "budget_alert"
+    ],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 46,
+      "max_cost_usd_per_task": 0.026,
+      "max_depth": 2
+    },
+    "spec_ref": "t27/specs/agents/zoomqueue.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xZipYield@zeta.t27",
+    "house": "T27Z",
+    "domain": "zeta.t27",
+    "kind": "subagent",
+    "role": "ZipYield",
+    "capabilities": [],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 47,
+      "max_cost_usd_per_task": 0.027,
+      "max_depth": 3
+    },
+    "spec_ref": "t27/specs/agents/zipyield.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xZapEntry@zeta.t27",
+    "house": "T27Z",
+    "domain": "zeta.t27",
+    "kind": "subagent",
+    "role": "ZapEntry",
+    "capabilities": [],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 48,
+      "max_cost_usd_per_task": 0.028,
+      "max_depth": 1
+    },
+    "spec_ref": "t27/specs/agents/zapentry.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xZedBatch@zeta.t27",
+    "house": "T27Z",
+    "domain": "zeta.t27",
+    "kind": "subagent",
+    "role": "ZedBatch",
+    "capabilities": [
+      "read_specs"
+    ],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 49,
+      "max_cost_usd_per_task": 0.029,
+      "max_depth": 2
+    },
+    "spec_ref": "t27/specs/agents/zedbatch.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xZeroPilot@zeta.t27",
+    "house": "T27Z",
+    "domain": "zeta.t27",
+    "kind": "subagent",
+    "role": "ZeroPilot",
+    "capabilities": [
+      "grant_privileges"
+    ],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read",
+      "perms.read",
+      "perms.write",
+      "grant_privileges"
+    ],
+    "risk_class": "high",
+    "requires_human_approval": true,
+    "budget": {
+      "max_tool_calls_per_task": 50,
+      "max_cost_usd_per_task": 0.03,
+      "max_depth": 3
+    },
+    "spec_ref": "t27/specs/agents/zeropilot.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xZincWeaver@zeta.t27",
+    "house": "T27Z",
+    "domain": "zeta.t27",
+    "kind": "subagent",
+    "role": "ZincWeaver",
+    "capabilities": [],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 51,
+      "max_cost_usd_per_task": 0.031,
+      "max_depth": 1
+    },
+    "spec_ref": "t27/specs/agents/zincweaver.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xZionWatch@zeta.t27",
+    "house": "T27Z",
+    "domain": "zeta.t27",
+    "kind": "subagent",
+    "role": "ZionWatch",
+    "capabilities": [
+      "audit_actions"
+    ],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read",
+      "audit.export"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 52,
+      "max_cost_usd_per_task": 0.032,
+      "max_depth": 2
+    },
+    "spec_ref": "t27/specs/agents/zionwatch.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xZanyFlake@zeta.t27",
+    "house": "T27Z",
+    "domain": "zeta.t27",
+    "kind": "subagent",
+    "role": "ZanyFlake",
+    "capabilities": [],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 53,
+      "max_cost_usd_per_task": 0.033,
+      "max_depth": 3
+    },
+    "spec_ref": "t27/specs/agents/zanyflake.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xZetaMap@zeta.t27",
+    "house": "T27Z",
+    "domain": "zeta.t27",
+    "kind": "subagent",
+    "role": "ZetaMap",
+    "capabilities": [
+      "read_specs"
+    ],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 54,
+      "max_cost_usd_per_task": 0.034,
+      "max_depth": 1
+    },
+    "spec_ref": "t27/specs/agents/zetamap.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xZoneShift@zeta.t27",
+    "house": "T27Z",
+    "domain": "zeta.t27",
+    "kind": "subagent",
+    "role": "ZoneShift",
+    "capabilities": [],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 55,
+      "max_cost_usd_per_task": 0.035,
+      "max_depth": 2
+    },
+    "spec_ref": "t27/specs/agents/zoneshift.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xZoomSlot@zeta.t27",
+    "house": "T27Z",
+    "domain": "zeta.t27",
+    "kind": "subagent",
+    "role": "ZoomSlot",
+    "capabilities": [],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 56,
+      "max_cost_usd_per_task": 0.036,
+      "max_depth": 3
+    },
+    "spec_ref": "t27/specs/agents/zoomslot.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xZipCell@zeta.t27",
+    "house": "T27Z",
+    "domain": "zeta.t27",
+    "kind": "subagent",
+    "role": "ZipCell",
+    "capabilities": [
+      "budget_alert"
+    ],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 57,
+      "max_cost_usd_per_task": 0.037,
+      "max_depth": 1
+    },
+    "spec_ref": "t27/specs/agents/zipcell.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xZapTick@zeta.t27",
+    "house": "T27Z",
+    "domain": "zeta.t27",
+    "kind": "subagent",
+    "role": "ZapTick",
+    "capabilities": [
+      "revoke_privileges"
+    ],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read",
+      "perms.read",
+      "perms.write",
+      "revoke_privileges"
+    ],
+    "risk_class": "high",
+    "requires_human_approval": true,
+    "budget": {
+      "max_tool_calls_per_task": 58,
+      "max_cost_usd_per_task": 0.038,
+      "max_depth": 2
+    },
+    "spec_ref": "t27/specs/agents/zaptick.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xZedWarden@zeta.t27",
+    "house": "T27Z",
+    "domain": "zeta.t27",
+    "kind": "subagent",
+    "role": "ZedWarden",
+    "capabilities": [
+      "read_specs",
+      "audit_actions"
+    ],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read",
+      "audit.export"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 59,
+      "max_cost_usd_per_task": 0.039,
+      "max_depth": 3
+    },
+    "spec_ref": "t27/specs/agents/zedwarden.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xZeroLedger@zeta.t27",
+    "house": "T27Z",
+    "domain": "zeta.t27",
+    "kind": "subagent",
+    "role": "ZeroLedger",
+    "capabilities": [],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 60,
+      "max_cost_usd_per_task": 0.04,
+      "max_depth": 1
+    },
+    "spec_ref": "t27/specs/agents/zeroledger.t27",
+    "status": "active"
+  }
+]

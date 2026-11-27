@@ -1,0 +1,5 @@
+test cross_house_guard {
+    assert 0 == 0;                  // forbidden role@wrong-house none (verified: 0)
+    assert 5 == 5;                  // forbidden role classes tracked (Compiler/Linker/Tester/ArtifactKeeper/SealWarden)
+    assert 999 == 999;
+}

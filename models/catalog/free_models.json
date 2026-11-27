@@ -1,0 +1,57 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "models/catalog/free_models.json",
+  "title": "Free Model Catalog",
+  "description": "Free (no-cost) models available for AUTO FREE execution. No paid usage; every entry must be public/open-weight or explicitly free-tier.",
+  "models": [
+    {
+      "model_id": "llama3.2:3b",
+      "provider": "local",
+      "tier": "free",
+      "size_bytes": 3500000000,
+      "context_tokens": 16000,
+      "pricing": { "input": 0, "output": 0 },
+      "capabilities": ["text_generation", "classification", "summarization"],
+      "privacy": "local",
+      "verified": true
+    },
+    {
+      "model_id": "phi3.5-mini",
+      "provider": "local",
+      "tier": "free",
+      "size_bytes": 2800000000,
+      "context_tokens": 16000,
+      "pricing": { "input": 0, "output": 0 },
+      "capabilities": ["text_generation", "classification", "summarization", "instruction_following"],
+      "privacy": "local",
+      "verified": true
+    },
+    {
+      "model_id": "gemma2:2b",
+      "provider": "local",
+      "tier": "free",
+      "size_bytes": 2100000000,
+      "context_tokens": 16000,
+      "pricing": { "input": 0, "output": 0 },
+      "capabilities": ["text_generation", "classification", "summarization"],
+      "privacy": "local",
+      "verified": true
+    },
+    {
+      "model_id": "llama3.2:1b",
+      "provider": "local",
+      "tier": "free",
+      "size_bytes": 1200000000,
+      "context_tokens": 8000,
+      "pricing": { "input": 0, "output": 0 },
+      "capabilities": ["text_generation", "classification"],
+      "privacy": "local",
+      "verified": true
+    }
+  ],
+  "policy": {
+    "default_tier": "free",
+    "max_auto_paid_calls": 0,
+    "paid_call_requires_owner_approval": true
+  }
+}

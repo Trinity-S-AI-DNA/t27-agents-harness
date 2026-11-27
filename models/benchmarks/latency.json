@@ -1,0 +1,38 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "models/benchmarks/latency.json",
+  "title": "Model Latency Benchmarks",
+  "description": "Expected latency per tier (seconds) for the AUTO FREE decision cost/benefit check. Used to reject models that cannot meet the task latency budget.",
+  "tiers": {
+    "local": {
+      "latency_seconds": 12,
+      "note": "device-dependent; target < 15 s for interactive tasks"
+    },
+    "free": {
+      "latency_seconds": 8,
+      "note": "hosted free tier; target < 10 s"
+    },
+    "cached": {
+      "latency_seconds": 1,
+      "note": "artifact reuse; near-instant"
+    },
+    "open_weights": {
+      "latency_seconds": 10,
+      "note": "local load required; target < 15 s"
+    },
+    "paid_api": {
+      "latency_seconds": 5,
+      "note": "API round-trip; target < 8 s"
+    },
+    "premium_tool": {
+      "latency_seconds": 20,
+      "note": "external premium tool"
+    }
+  },
+  "policy": {
+    "interactive_budget_seconds": 30,
+    "async_budget_seconds": 120,
+    "fallback_on_timeout": true,
+    "escalate_on_fail": true
+  }
+}

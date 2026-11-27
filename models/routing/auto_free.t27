@@ -1,0 +1,88 @@
+---
+kind: auto_free_policy
+id: t27/AUTO_FREE_POLICY
+title: AUTO FREE Execution Policy
+description: Harness first attempts free or local resources; paid models/tool only on explicit owner approval, quality need, or budget exhaustion. Never silently degrade.
+authors: [Coder T27]
+license: Apache-2.0
+version: 1.0.0
+platforms: [macos]
+metadata:
+  hermes:
+    tags: [t27, auto-free, execution, cost, privacy, policy]
+---
+
+# AUTO FREE Policy — t27/AUTO_FREE_POLICY
+
+## Kind and identity
+
+```
+kind: auto_free_policy
+id: t27/AUTO_FREE_POLICY
+source: models/routing/auto_free.t27
+```
+
+## Policy constants
+
+```
+AUTO_FREE_POLICY:
+  PREFERRED_TIERS:
+    - local
+    - free
+    - cached
+    - open_weights
+  FALLBACK_TIERS:
+    - paid_api
+    - premium_tool
+  DEFAULT_COST_TIER: free
+  DEFAULT_PRIVACY_TIER: local_first
+  MAX_AUTO_PAID_CALLS: 0
+  PAID_CALL_REQUIRES_OWNER_APPROVAL: true
+```
+
+## Key rule
+
+```
+AUTO FREE does not mean "any free model".
+A model is selected by task, context, privacy, latency, and quality.
+If the free option cannot pass verification, escalate; do not silently degrade.
+```
+
+## Decision flow
+
+```
+TASK RECEIVED
+  -> CLASSIFY intent, risk, privacy, budget
+  -> SELECT house + core agent
+  -> SELECT MoE experts by capability
+  -> SELECT model tier
+      -> local available ? use local
+      -> free available ? use free
+      -> cached result valid ? reuse cache
+      -> none qualifies ? BLOCK or request owner approval
+  -> EXECUTE with scoped MCP tools
+  -> VERIFY output
+      -> pass -> return result
+      -> fail -> retry within budget OR escalate
+```
+
+## Fallback rule
+
+`fallback on paid API` — not automatic. Requires separate owner approval, cost limit, and explicit reason.
+
+## Enforcement
+
+```
+PAID_CALL_REQUIRES_OWNER_APPROVAL = true
+MAX_AUTO_PAID_CALLS = 0
+```
+
+## Verification
+
+```
+VERIFY:
+  - default tier is local or free
+  - paid tier requires approval
+  - no auto-paid calls
+  - escalation on verification failure
+```

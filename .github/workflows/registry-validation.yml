@@ -1,0 +1,61 @@
+name: Registry Validation
+
+on:
+  pull_request:
+    paths:
+      - "registry/**"
+      - "tests/**"
+      - "tools/**"
+      - "registry/schema/**"
+      - ".github/workflows/registry-validation.yml"
+  push:
+    branches: [main]
+
+jobs:
+  validate:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Install t27c
+        run: |
+          curl -fsSL https://t27.ai/install.sh | sh
+          echo "$HOME/.t27/bin" >> $GITHUB_PATH
+
+      - name: Validate registry tests
+        run: |
+          t27c test-report tests/test_registry_capacity.t27
+          t27c test-report tests/test_agent_house_letter_alignment.t27
+          t27c test-report tests/test_mcp_least_privilege.t27
+          t27c test-report tests/test_tool_allowlist.t27
+          t27c test-report tests/test_approval_flow.t27
+          t27c test-report tests/test_no_cross_house_ids.t27
+          t27c test-report tests/test_budget_limits.t27
+
+      - name: Validate tool specs
+        run: |
+          t27c test-report tools/tools_search_agents.t27
+          t27c test-report tools/tools_validate_registry.t27
+          t27c test-report tools/tools_generate_indexes.t27
+          t27c test-report tools/tools_check_mcp_policy.t27
+
+      - name: Validate JSON schemas
+        run: |
+          node -e '
+            const fs = require("fs");
+            const files = [
+              ...require("fs").readdirSync("registry/houses").map(f => `registry/houses/${f}`),
+              "registry/core/core_agents.json",
+              "registry/subagents/subagents.json",
+              "registry/registry.json",
+              ...require("fs").readdirSync("registry/schema").map(f => `registry/schema/${f}`)
+            ];
+            for (const f of files) {
+              JSON.parse(fs.readFileSync(f, "utf8"));
+            }
+            console.log("JSON: all " + files.length + " registry files parse");
+          '

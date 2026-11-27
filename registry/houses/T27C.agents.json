@@ -1,0 +1,912 @@
+[
+  {
+    "agent_id": "0xCCore@contracts.t27",
+    "house": "T27C",
+    "domain": "contracts.t27",
+    "kind": "core",
+    "role": "CCore",
+    "capabilities": [
+      "c_task",
+      "accept_task",
+      "delegate_task",
+      "collect_verdict"
+    ],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "medium",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 120,
+      "max_cost_usd_per_task": 0.04,
+      "max_depth": 3
+    },
+    "spec_ref": "t27/specs/agents/ccore.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xCrateAuditor@contracts.t27",
+    "house": "T27C",
+    "domain": "contracts.t27",
+    "kind": "subagent",
+    "role": "CrateAuditor",
+    "capabilities": [],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 25,
+      "max_cost_usd_per_task": 0.005,
+      "max_depth": 2
+    },
+    "spec_ref": "t27/specs/agents/crateauditor.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xCoreProxy@contracts.t27",
+    "house": "T27C",
+    "domain": "contracts.t27",
+    "kind": "subagent",
+    "role": "CoreProxy",
+    "capabilities": [],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 26,
+      "max_cost_usd_per_task": 0.006,
+      "max_depth": 3
+    },
+    "spec_ref": "t27/specs/agents/coreproxy.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xChainDocket@contracts.t27",
+    "house": "T27C",
+    "domain": "contracts.t27",
+    "kind": "subagent",
+    "role": "ChainDocket",
+    "capabilities": [],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 27,
+      "max_cost_usd_per_task": 0.007,
+      "max_depth": 1
+    },
+    "spec_ref": "t27/specs/agents/chaindocket.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xCardLane@contracts.t27",
+    "house": "T27C",
+    "domain": "contracts.t27",
+    "kind": "subagent",
+    "role": "CardLane",
+    "capabilities": [],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 28,
+      "max_cost_usd_per_task": 0.008,
+      "max_depth": 2
+    },
+    "spec_ref": "t27/specs/agents/cardlane.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xCacheRail@contracts.t27",
+    "house": "T27C",
+    "domain": "contracts.t27",
+    "kind": "subagent",
+    "role": "CacheRail",
+    "capabilities": [
+      "delegate_build"
+    ],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 29,
+      "max_cost_usd_per_task": 0.009,
+      "max_depth": 3
+    },
+    "spec_ref": "t27/specs/agents/cacherail.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xCellZone@contracts.t27",
+    "house": "T27C",
+    "domain": "contracts.t27",
+    "kind": "subagent",
+    "role": "CellZone",
+    "capabilities": [],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 30,
+      "max_cost_usd_per_task": 0.01,
+      "max_depth": 1
+    },
+    "spec_ref": "t27/specs/agents/cellzone.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xChannelItem@contracts.t27",
+    "house": "T27C",
+    "domain": "contracts.t27",
+    "kind": "subagent",
+    "role": "ChannelItem",
+    "capabilities": [
+      "audit_actions"
+    ],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read",
+      "audit.export"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 31,
+      "max_cost_usd_per_task": 0.011,
+      "max_depth": 2
+    },
+    "spec_ref": "t27/specs/agents/channelitem.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xCheckRun@contracts.t27",
+    "house": "T27C",
+    "domain": "contracts.t27",
+    "kind": "subagent",
+    "role": "CheckRun",
+    "capabilities": [],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 32,
+      "max_cost_usd_per_task": 0.012,
+      "max_depth": 3
+    },
+    "spec_ref": "t27/specs/agents/checkrun.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xClauseGate@contracts.t27",
+    "house": "T27C",
+    "domain": "contracts.t27",
+    "kind": "subagent",
+    "role": "ClauseGate",
+    "capabilities": [],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 33,
+      "max_cost_usd_per_task": 0.013,
+      "max_depth": 1
+    },
+    "spec_ref": "t27/specs/agents/clausegate.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xContractMapper@contracts.t27",
+    "house": "T27C",
+    "domain": "contracts.t27",
+    "kind": "subagent",
+    "role": "ContractMapper",
+    "capabilities": [
+      "delegate_build"
+    ],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 34,
+      "max_cost_usd_per_task": 0.014,
+      "max_depth": 2
+    },
+    "spec_ref": "t27/specs/agents/contractmapper.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xCrateAnchor@contracts.t27",
+    "house": "T27C",
+    "domain": "contracts.t27",
+    "kind": "subagent",
+    "role": "CrateAnchor",
+    "capabilities": [
+      "budget_alert"
+    ],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 35,
+      "max_cost_usd_per_task": 0.015,
+      "max_depth": 3
+    },
+    "spec_ref": "t27/specs/agents/crateanchor.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xCoreGrain@contracts.t27",
+    "house": "T27C",
+    "domain": "contracts.t27",
+    "kind": "subagent",
+    "role": "CoreGrain",
+    "capabilities": [],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 36,
+      "max_cost_usd_per_task": 0.016,
+      "max_depth": 1
+    },
+    "spec_ref": "t27/specs/agents/coregrain.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xChainNote@contracts.t27",
+    "house": "T27C",
+    "domain": "contracts.t27",
+    "kind": "subagent",
+    "role": "ChainNote",
+    "capabilities": [
+      "grant_privileges"
+    ],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read",
+      "perms.read",
+      "perms.write",
+      "grant_privileges"
+    ],
+    "risk_class": "high",
+    "requires_human_approval": true,
+    "budget": {
+      "max_tool_calls_per_task": 37,
+      "max_cost_usd_per_task": 0.017,
+      "max_depth": 2
+    },
+    "spec_ref": "t27/specs/agents/chainnote.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xCardTap@contracts.t27",
+    "house": "T27C",
+    "domain": "contracts.t27",
+    "kind": "subagent",
+    "role": "CardTap",
+    "capabilities": [
+      "audit_actions"
+    ],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read",
+      "audit.export"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 38,
+      "max_cost_usd_per_task": 0.018,
+      "max_depth": 3
+    },
+    "spec_ref": "t27/specs/agents/cardtap.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xCacheTag@contracts.t27",
+    "house": "T27C",
+    "domain": "contracts.t27",
+    "kind": "subagent",
+    "role": "CacheTag",
+    "capabilities": [
+      "delegate_build"
+    ],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 39,
+      "max_cost_usd_per_task": 0.019,
+      "max_depth": 1
+    },
+    "spec_ref": "t27/specs/agents/cachetag.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xCellBox@contracts.t27",
+    "house": "T27C",
+    "domain": "contracts.t27",
+    "kind": "subagent",
+    "role": "CellBox",
+    "capabilities": [],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 40,
+      "max_cost_usd_per_task": 0.02,
+      "max_depth": 2
+    },
+    "spec_ref": "t27/specs/agents/cellbox.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xChannelTock@contracts.t27",
+    "house": "T27C",
+    "domain": "contracts.t27",
+    "kind": "subagent",
+    "role": "ChannelTock",
+    "capabilities": [
+      "revoke_privileges"
+    ],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read",
+      "perms.read",
+      "perms.write",
+      "revoke_privileges"
+    ],
+    "risk_class": "high",
+    "requires_human_approval": true,
+    "budget": {
+      "max_tool_calls_per_task": 41,
+      "max_cost_usd_per_task": 0.021,
+      "max_depth": 3
+    },
+    "spec_ref": "t27/specs/agents/channeltock.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xCheckGuard@contracts.t27",
+    "house": "T27C",
+    "domain": "contracts.t27",
+    "kind": "subagent",
+    "role": "CheckGuard",
+    "capabilities": [],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 42,
+      "max_cost_usd_per_task": 0.022,
+      "max_depth": 1
+    },
+    "spec_ref": "t27/specs/agents/checkguard.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xClausePatcher@contracts.t27",
+    "house": "T27C",
+    "domain": "contracts.t27",
+    "kind": "subagent",
+    "role": "ClausePatcher",
+    "capabilities": [],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 43,
+      "max_cost_usd_per_task": 0.023,
+      "max_depth": 2
+    },
+    "spec_ref": "t27/specs/agents/clausepatcher.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xContractCable@contracts.t27",
+    "house": "T27C",
+    "domain": "contracts.t27",
+    "kind": "subagent",
+    "role": "ContractCable",
+    "capabilities": [
+      "delegate_build"
+    ],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 44,
+      "max_cost_usd_per_task": 0.024,
+      "max_depth": 3
+    },
+    "spec_ref": "t27/specs/agents/contractcable.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xCrateKnot@contracts.t27",
+    "house": "T27C",
+    "domain": "contracts.t27",
+    "kind": "subagent",
+    "role": "CrateKnot",
+    "capabilities": [
+      "audit_actions"
+    ],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read",
+      "audit.export"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 45,
+      "max_cost_usd_per_task": 0.025,
+      "max_depth": 1
+    },
+    "spec_ref": "t27/specs/agents/crateknot.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xCoreQueue@contracts.t27",
+    "house": "T27C",
+    "domain": "contracts.t27",
+    "kind": "subagent",
+    "role": "CoreQueue",
+    "capabilities": [
+      "budget_alert"
+    ],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 46,
+      "max_cost_usd_per_task": 0.026,
+      "max_depth": 2
+    },
+    "spec_ref": "t27/specs/agents/corequeue.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xChainYield@contracts.t27",
+    "house": "T27C",
+    "domain": "contracts.t27",
+    "kind": "subagent",
+    "role": "ChainYield",
+    "capabilities": [],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 47,
+      "max_cost_usd_per_task": 0.027,
+      "max_depth": 3
+    },
+    "spec_ref": "t27/specs/agents/chainyield.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xCardEntry@contracts.t27",
+    "house": "T27C",
+    "domain": "contracts.t27",
+    "kind": "subagent",
+    "role": "CardEntry",
+    "capabilities": [],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 48,
+      "max_cost_usd_per_task": 0.028,
+      "max_depth": 1
+    },
+    "spec_ref": "t27/specs/agents/cardentry.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xCacheBatch@contracts.t27",
+    "house": "T27C",
+    "domain": "contracts.t27",
+    "kind": "subagent",
+    "role": "CacheBatch",
+    "capabilities": [
+      "delegate_build"
+    ],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 49,
+      "max_cost_usd_per_task": 0.029,
+      "max_depth": 2
+    },
+    "spec_ref": "t27/specs/agents/cachebatch.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xCellPilot@contracts.t27",
+    "house": "T27C",
+    "domain": "contracts.t27",
+    "kind": "subagent",
+    "role": "CellPilot",
+    "capabilities": [
+      "grant_privileges"
+    ],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read",
+      "perms.read",
+      "perms.write",
+      "grant_privileges"
+    ],
+    "risk_class": "high",
+    "requires_human_approval": true,
+    "budget": {
+      "max_tool_calls_per_task": 50,
+      "max_cost_usd_per_task": 0.03,
+      "max_depth": 3
+    },
+    "spec_ref": "t27/specs/agents/cellpilot.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xChannelWeaver@contracts.t27",
+    "house": "T27C",
+    "domain": "contracts.t27",
+    "kind": "subagent",
+    "role": "ChannelWeaver",
+    "capabilities": [],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 51,
+      "max_cost_usd_per_task": 0.031,
+      "max_depth": 1
+    },
+    "spec_ref": "t27/specs/agents/channelweaver.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xCheckWatch@contracts.t27",
+    "house": "T27C",
+    "domain": "contracts.t27",
+    "kind": "subagent",
+    "role": "CheckWatch",
+    "capabilities": [
+      "audit_actions"
+    ],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read",
+      "audit.export"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 52,
+      "max_cost_usd_per_task": 0.032,
+      "max_depth": 2
+    },
+    "spec_ref": "t27/specs/agents/checkwatch.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xClauseFlake@contracts.t27",
+    "house": "T27C",
+    "domain": "contracts.t27",
+    "kind": "subagent",
+    "role": "ClauseFlake",
+    "capabilities": [],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 53,
+      "max_cost_usd_per_task": 0.033,
+      "max_depth": 3
+    },
+    "spec_ref": "t27/specs/agents/clauseflake.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xContractMap@contracts.t27",
+    "house": "T27C",
+    "domain": "contracts.t27",
+    "kind": "subagent",
+    "role": "ContractMap",
+    "capabilities": [
+      "delegate_build"
+    ],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 54,
+      "max_cost_usd_per_task": 0.034,
+      "max_depth": 1
+    },
+    "spec_ref": "t27/specs/agents/contractmap.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xCrateShift@contracts.t27",
+    "house": "T27C",
+    "domain": "contracts.t27",
+    "kind": "subagent",
+    "role": "CrateShift",
+    "capabilities": [],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 55,
+      "max_cost_usd_per_task": 0.035,
+      "max_depth": 2
+    },
+    "spec_ref": "t27/specs/agents/crateshift.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xCoreSlot@contracts.t27",
+    "house": "T27C",
+    "domain": "contracts.t27",
+    "kind": "subagent",
+    "role": "CoreSlot",
+    "capabilities": [],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 56,
+      "max_cost_usd_per_task": 0.036,
+      "max_depth": 3
+    },
+    "spec_ref": "t27/specs/agents/coreslot.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xChainCell@contracts.t27",
+    "house": "T27C",
+    "domain": "contracts.t27",
+    "kind": "subagent",
+    "role": "ChainCell",
+    "capabilities": [
+      "budget_alert"
+    ],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 57,
+      "max_cost_usd_per_task": 0.037,
+      "max_depth": 1
+    },
+    "spec_ref": "t27/specs/agents/chaincell.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xCardTick@contracts.t27",
+    "house": "T27C",
+    "domain": "contracts.t27",
+    "kind": "subagent",
+    "role": "CardTick",
+    "capabilities": [
+      "revoke_privileges"
+    ],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read",
+      "perms.read",
+      "perms.write",
+      "revoke_privileges"
+    ],
+    "risk_class": "high",
+    "requires_human_approval": true,
+    "budget": {
+      "max_tool_calls_per_task": 58,
+      "max_cost_usd_per_task": 0.038,
+      "max_depth": 2
+    },
+    "spec_ref": "t27/specs/agents/cardtick.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xCacheWarden@contracts.t27",
+    "house": "T27C",
+    "domain": "contracts.t27",
+    "kind": "subagent",
+    "role": "CacheWarden",
+    "capabilities": [
+      "delegate_build",
+      "audit_actions"
+    ],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read",
+      "audit.export"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 59,
+      "max_cost_usd_per_task": 0.039,
+      "max_depth": 3
+    },
+    "spec_ref": "t27/specs/agents/cachewarden.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xCellLedger@contracts.t27",
+    "house": "T27C",
+    "domain": "contracts.t27",
+    "kind": "subagent",
+    "role": "CellLedger",
+    "capabilities": [],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 60,
+      "max_cost_usd_per_task": 0.04,
+      "max_depth": 1
+    },
+    "spec_ref": "t27/specs/agents/cellledger.t27",
+    "status": "active"
+  }
+]

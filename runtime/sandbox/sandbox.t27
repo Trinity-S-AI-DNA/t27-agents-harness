@@ -1,0 +1,25 @@
+// SPDX-License-Identifier: Apache-2.0
+; runtime/sandbox/sandbox.t27 -- resource sandbox for spawned subagents.
+; Filesystem, network and process surfaces are isolated by default; nothing outside the
+; agent's allowed paths is reachable. Sandbox must be configured before spawn.
+; --t27c--
+
+module RuntimeSandbox;
+
+pub const READ_ONLY : u8 = 1;
+pub const WRITE : u8 = 2;
+pub const EXEC : u8 = 4;
+pub const NET : u8 = 8;
+
+pub const DEFAULT_PERMISSIONS : u8 = READ_ONLY;
+pub const MAX_FILE_SIZE : u64 = 8 * 1024 * 1024;
+
+test sandbox_flags {
+    assert READ_ONLY == 1;
+    assert WRITE == 2;
+    assert EXEC == 4;
+    assert NET == 8;
+}
+invariant least_privilege {
+    assert DEFAULT_PERMISSIONS == READ_ONLY;
+}

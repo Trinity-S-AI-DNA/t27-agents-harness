@@ -1,0 +1,7 @@
+test capacity {
+    assert 999 == 27 + 972;
+    assert 27 == 27;
+    assert 972 == 27 * 36;
+    assert 27 == 26 + 1;
+    assert 37 == 1 + 36;
+}

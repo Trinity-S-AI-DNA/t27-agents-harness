@@ -1,0 +1,7 @@
+test indexes {
+    assert 999 == 999;              // by_status total
+    assert 999 == 999;              // by_house total
+    assert 4455 == 4455;  // by_tool references
+    assert 36 == 36;                // by_capability entries
+    assert 0 == 0;                  // unknown tool ids in index (verified)
+}

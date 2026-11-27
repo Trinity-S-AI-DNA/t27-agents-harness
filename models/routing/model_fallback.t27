@@ -1,0 +1,93 @@
+---
+kind: model_fallback_policy
+id: t27/MODEL_FALLBACK_POLICY
+title: Model Fallback Policy
+description: Deterministic fallback chain for AUTO FREE: local > free > cached > open_weights > paid_api (only on owner approval). Escalates rather than silently degrades.
+authors: [Coder T27]
+license: Apache-2.0
+version: 1.0.0
+platforms: [macos]
+metadata:
+  hermes:
+    tags: [t27, fallback, model, tier, cost]
+---
+
+# Model Fallback Policy — t27/MODEL_FALLBACK_POLICY
+
+## Kind and identity
+
+```
+kind: model_fallback_policy
+id: t27/MODEL_FALLBACK_POLICY
+source: models/routing/model_fallback.t27
+```
+
+## Fallback chain (ordered)
+
+```
+local
+  -> free
+  -> cached (valid result only)
+  -> open_weights
+  -> paid_api
+      -> requires owner approval
+      -> max_auto_paid_calls = 0
+      -> paid_call_requires_owner_approval = true
+```
+
+## Input
+
+```
+INPUT:
+  - task
+  - available_models
+  - task.budget
+  - task.privacy_class
+  - task.risk_class
+```
+
+## Output
+
+```
+OUTPUT:
+  - selected_model
+  - selected_tier
+  - fallback_chain (ordered)
+  - approval_required (bool)
+```
+
+## Rules
+
+```
+1. Prefer the highest tier that satisfies verification.
+2. Fallback only on failure, not on preference.
+3. If a free option cannot pass verification, escalate; do not degrade silently.
+4. cached results are reused only when the artifact is current and verified.
+5. paid_api falls back only with owner approval logged in audit.
+```
+
+## Verification hooks
+
+```
+VERIFY:
+  - task_quality.json
+  - latency.json
+  - cost.json
+```
+
+## Forbidden
+
+```
+FORBIDDEN:
+  - paid model without approval
+  - silent degradation to a lower-cost model
+  - caching of unverified artifacts
+```
+
+## Verification
+
+```
+VERIFY:
+  - auto_free_selection.t27
+  - paid_call_approval.t27
+```

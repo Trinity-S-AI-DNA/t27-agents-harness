@@ -1,0 +1,57 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "models/catalog/local_models.json",
+  "title": "Local Model Catalog",
+  "description": "Local / offline models for AUTO FREE execution. Must run on the harness host without network egress.",
+  "models": [
+    {
+      "model_id": "llama3.2:3b",
+      "provider": "host",
+      "tier": "local",
+      "size_bytes": 3500000000,
+      "context_tokens": 16000,
+      "pricing": { "input": 0, "output": 0 },
+      "capabilities": ["text_generation", "classification", "summarization"],
+      "privacy": "local_first",
+      "verified": true
+    },
+    {
+      "model_id": "phi3.5-mini",
+      "provider": "host",
+      "tier": "local",
+      "size_bytes": 2800000000,
+      "context_tokens": 16000,
+      "pricing": { "input": 0, "output": 0 },
+      "capabilities": ["text_generation", "classification", "summarization", "instruction_following"],
+      "privacy": "local_first",
+      "verified": true
+    },
+    {
+      "model_id": "gemma2:2b",
+      "provider": "host",
+      "tier": "local",
+      "size_bytes": 2100000000,
+      "context_tokens": 16000,
+      "pricing": { "input": 0, "output": 0 },
+      "capabilities": ["text_generation", "classification", "summarization"],
+      "privacy": "local_first",
+      "verified": true
+    },
+    {
+      "model_id": "all-MiniLM-L6-v2",
+      "provider": "host",
+      "tier": "local",
+      "size_bytes": 80000000,
+      "context_tokens": 512,
+      "pricing": { "input": 0, "output": 0 },
+      "capabilities": ["embedding", "semantic_search"],
+      "privacy": "local_first",
+      "verified": true
+    }
+  ],
+  "policy": {
+    "default_tier": "local",
+    "max_auto_paid_calls": 0,
+    "paid_call_requires_owner_approval": true
+  }
+}

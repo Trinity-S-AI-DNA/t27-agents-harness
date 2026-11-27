@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "mcp_servers/search.mcp.json",
+  "title": "Search MCP Server",
+  "description": "Search over the T27 agent registry and canonical t27 specs. Structured, no secrets, no personal data.",
+  "server": "search",
+  "url": "mcp://search",
+  "tools": [
+    { "tool_id": "search.query", "operation": "query", "risk_class": "low" },
+    { "tool_id": "search.index.read", "operation": "read", "risk_class": "low" }
+  ],
+  "allowed_queries": ["by_id", "by_house", "by_capability", "by_tool", "by_status", "by_risk", "by_budget"],
+  "blocked_patterns": ["*.ssh", "*.gpg", "*password*", "*token*", "credit_card", "api_key"],
+  "rate_limit": { "max_calls_per_minute": 60, "max_calls_per_task": 200 },
+  "note": "search.query supports: house, capability, tool, status, risk, budget. Response keeps only public fields (agent_id, house, role, capabilities, allowed_tools, score)."
+}

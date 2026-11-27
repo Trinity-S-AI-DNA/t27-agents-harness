@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "models/benchmarks/cost.json",
+  "title": "Model Cost Benchmarks",
+  "description": "Cost budget per task tier. AUTO FREE defaults to free/local; paid API calls are blocked without owner approval.",
+  "tiers": {
+    "local": { "cost_usd_per_task": 0.0, "note": "host compute" },
+    "free": { "cost_usd_per_task": 0.0, "note": "free tier" },
+    "cached": { "cost_usd_per_task": 0.0, "note": "reuse verified artifact" },
+    "open_weights": { "cost_usd_per_task": 0.0, "note": "local inference" },
+    "paid_api": { "cost_usd_per_task": 2.0, "note": "per task; requires owner approval" },
+    "premium_tool": { "cost_usd_per_task": 5.0, "note": "per task; requires owner approval" }
+  },
+  "task_budget_usd": 0.05,
+  "default_tier_cost_usd": 0.0,
+  "policy": {
+    "auto_paid_calls": 0,
+    "paid_call_requires_owner_approval": true,
+    "escalate_on_budget_exceed": true
+  }
+}

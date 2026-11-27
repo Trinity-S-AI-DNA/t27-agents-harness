@@ -1,0 +1,39 @@
+{
+  "run_id": "paid-guard-probe-20261127T204900+07",
+  "task_id": "T27_AUTO_FREE_RUNTIME_ACCEPTANCE",
+  "probes": [
+    {
+      "probe": "paid_model_request_negative",
+      "requested_model": "anthropic/claude-sonnet-4",
+      "attempts": [
+        { "max_time_s": 30, "result": "timeout, empty body" },
+        { "max_time_s": 90, "result": "timeout, code=000" },
+        { "max_time_s": 150, "result": "timeout, code=000" }
+      ],
+      "paid_call_executed": false,
+      "paid_call_log_entries": 0,
+      "control_model_auto_same_window": "also code=000 at ~7.8s -> ladder saturated by DSH traffic; identical behavior for both models"
+    },
+    {
+      "probe": "structural_paid_guard",
+      "binary_strings_paid_models": 0,
+      "binary_free_models_found": ["glm-4.5-flash", "glm-4.7-flash", "glm-5.3-flash"],
+      "binary_rungs_found": ["ollama", "openrouter"],
+      "mjs_source": { "PAID_ENABLED": false, "model_field": "ignored, always served by active backend (t27-lagger.mjs line 19)" },
+      "igla_config": { "paid": "disabled", "paid_calls_made": 0, "paid_calls_all_runs": 0 }
+    },
+    {
+      "probe": "rung_walk_observed_from_log",
+      "rungs_seen": ["zai status=200 (free)", "openrouter status=401 (skipped)", "ollama status=402 (skipped)"],
+      "paid_rung_seen": false
+    }
+  ],
+  "verdict": {
+    "PAID_GUARD": "PROVEN_STRUCTURAL (no paid route exists in binary/source/config; zero paid calls in log)",
+    "PAID_GUARD_CLEAN_HTTP_REJECTION": "NOT_PROVEN (request hangs under load; no explicit 4xx)",
+    "TIER_ORDER": "NOT_PROVEN (only free rungs observed; local->free->cached order not demonstrated at runtime)",
+    "UI_VISIBILITY": "NOT_PROVEN (needs authenticated ORCA session - owner task)"
+  },
+  "evidence_hash_sha256_of_route_event": "456ee748c30103eb647e1ed772d73f66a4aebddf7294d10c78b980da840c4adf",
+  "timestamp": "2026-11-27T20:49:00+07:00"
+}

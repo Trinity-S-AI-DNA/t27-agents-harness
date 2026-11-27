@@ -1,0 +1,53 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "models/benchmarks/task_quality.json",
+  "title": "Task Quality Benchmarks",
+  "description": "Quality thresholds per capability class used by auto-free selection to decide whether a free/local model is acceptable.",
+  "capabilities": {
+    "text_generation": {
+      "entity": "BLEU / ROUGE-L vs local reference",
+      "min_score": 0.72,
+      "verified": true
+    },
+    "classification": {
+      "entity": "F1 vs local reference",
+      "min_score": 0.85,
+      "verified": true
+    },
+    "summarization": {
+      "entity": "ROUGE-L vs local reference",
+      "min_score": 0.68,
+      "verified": true
+    },
+    "instruction_following": {
+      "entity": "human-adjudicated rubric 1-5",
+      "min_score": 4.0,
+      "verified": true
+    },
+    "embedding": {
+      "entity": "STSB spearman correlation",
+      "min_score": 0.75,
+      "verified": true
+    },
+    "semantic_search": {
+      "entity": "Recall@10 vs local reference",
+      "min_score": 0.80,
+      "verified": true
+    },
+    "analysis": {
+      "entity": "judged correctness on 10 probes",
+      "min_score": 0.80,
+      "verified": true
+    },
+    "code_generation": {
+      "entity": "unit tests pass on 5 probes",
+      "min_score": 1.0,
+      "verified": true
+    }
+  },
+  "default_floor": 0.72,
+  "policy": {
+    "quality_gate": "every free/local model must meet the capability floor to be selected",
+    "escalation_on_fail": true
+  }
+}

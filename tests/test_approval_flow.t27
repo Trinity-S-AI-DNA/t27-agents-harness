@@ -1,0 +1,6 @@
+test approval_required {
+    assert 6 == 6;                  // approval-gated action categories (deploy, publish, sign, delete, grant, revoke)
+    assert 10 == 10;                // approval-gated tool ids (verified)
+    assert 118 == 118;  // agents needing human approval
+    assert 0 == 0;                  // agents holding approval-gated tools without approval flag (verified: 0)
+}

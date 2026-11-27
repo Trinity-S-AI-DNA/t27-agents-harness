@@ -1,0 +1,17 @@
+# Runtime / generated artifacts (append-only audit ledger goes here)
+.trinity/
+.gen/
+
+# Python (none expected — source is .t27 only)
+__pycache__/
+*.pyc
+*.pyo
+
+# OS / editor
+.DS_Store
+*.swp
+*.swo
+*~
+
+# Local CI overrides (never committed)
+.local-ci/

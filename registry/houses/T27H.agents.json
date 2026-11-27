@@ -1,0 +1,912 @@
+[
+  {
+    "agent_id": "0xHCore@harness.t27",
+    "house": "T27H",
+    "domain": "harness.t27",
+    "kind": "core",
+    "role": "HCore",
+    "capabilities": [
+      "h_task",
+      "accept_task",
+      "delegate_task",
+      "collect_verdict"
+    ],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "medium",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 120,
+      "max_cost_usd_per_task": 0.04,
+      "max_depth": 3
+    },
+    "spec_ref": "t27/specs/agents/hcore.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xHashAuditor@harness.t27",
+    "house": "T27H",
+    "domain": "harness.t27",
+    "kind": "subagent",
+    "role": "HashAuditor",
+    "capabilities": [],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 25,
+      "max_cost_usd_per_task": 0.005,
+      "max_depth": 2
+    },
+    "spec_ref": "t27/specs/agents/hashauditor.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xHeadProxy@harness.t27",
+    "house": "T27H",
+    "domain": "harness.t27",
+    "kind": "subagent",
+    "role": "HeadProxy",
+    "capabilities": [],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 26,
+      "max_cost_usd_per_task": 0.006,
+      "max_depth": 3
+    },
+    "spec_ref": "t27/specs/agents/headproxy.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xHeartDocket@harness.t27",
+    "house": "T27H",
+    "domain": "harness.t27",
+    "kind": "subagent",
+    "role": "HeartDocket",
+    "capabilities": [],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 27,
+      "max_cost_usd_per_task": 0.007,
+      "max_depth": 1
+    },
+    "spec_ref": "t27/specs/agents/heartdocket.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xHeapLane@harness.t27",
+    "house": "T27H",
+    "domain": "harness.t27",
+    "kind": "subagent",
+    "role": "HeapLane",
+    "capabilities": [],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 28,
+      "max_cost_usd_per_task": 0.008,
+      "max_depth": 2
+    },
+    "spec_ref": "t27/specs/agents/heaplane.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xHelpRail@harness.t27",
+    "house": "T27H",
+    "domain": "harness.t27",
+    "kind": "subagent",
+    "role": "HelpRail",
+    "capabilities": [
+      "delegate_build"
+    ],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 29,
+      "max_cost_usd_per_task": 0.009,
+      "max_depth": 3
+    },
+    "spec_ref": "t27/specs/agents/helprail.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xHiveZone@harness.t27",
+    "house": "T27H",
+    "domain": "harness.t27",
+    "kind": "subagent",
+    "role": "HiveZone",
+    "capabilities": [],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 30,
+      "max_cost_usd_per_task": 0.01,
+      "max_depth": 1
+    },
+    "spec_ref": "t27/specs/agents/hivezone.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xHoldItem@harness.t27",
+    "house": "T27H",
+    "domain": "harness.t27",
+    "kind": "subagent",
+    "role": "HoldItem",
+    "capabilities": [
+      "audit_actions"
+    ],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read",
+      "audit.export"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 31,
+      "max_cost_usd_per_task": 0.011,
+      "max_depth": 2
+    },
+    "spec_ref": "t27/specs/agents/holditem.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xHookRun@harness.t27",
+    "house": "T27H",
+    "domain": "harness.t27",
+    "kind": "subagent",
+    "role": "HookRun",
+    "capabilities": [],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 32,
+      "max_cost_usd_per_task": 0.012,
+      "max_depth": 3
+    },
+    "spec_ref": "t27/specs/agents/hookrun.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xHostGate@harness.t27",
+    "house": "T27H",
+    "domain": "harness.t27",
+    "kind": "subagent",
+    "role": "HostGate",
+    "capabilities": [],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 33,
+      "max_cost_usd_per_task": 0.013,
+      "max_depth": 1
+    },
+    "spec_ref": "t27/specs/agents/hostgate.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xHarnessMapper@harness.t27",
+    "house": "T27H",
+    "domain": "harness.t27",
+    "kind": "subagent",
+    "role": "HarnessMapper",
+    "capabilities": [
+      "delegate_build"
+    ],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 34,
+      "max_cost_usd_per_task": 0.014,
+      "max_depth": 2
+    },
+    "spec_ref": "t27/specs/agents/harnessmapper.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xHashAnchor@harness.t27",
+    "house": "T27H",
+    "domain": "harness.t27",
+    "kind": "subagent",
+    "role": "HashAnchor",
+    "capabilities": [
+      "budget_alert"
+    ],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 35,
+      "max_cost_usd_per_task": 0.015,
+      "max_depth": 3
+    },
+    "spec_ref": "t27/specs/agents/hashanchor.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xHeadGrain@harness.t27",
+    "house": "T27H",
+    "domain": "harness.t27",
+    "kind": "subagent",
+    "role": "HeadGrain",
+    "capabilities": [],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 36,
+      "max_cost_usd_per_task": 0.016,
+      "max_depth": 1
+    },
+    "spec_ref": "t27/specs/agents/headgrain.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xHeartNote@harness.t27",
+    "house": "T27H",
+    "domain": "harness.t27",
+    "kind": "subagent",
+    "role": "HeartNote",
+    "capabilities": [
+      "grant_privileges"
+    ],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read",
+      "perms.read",
+      "perms.write",
+      "grant_privileges"
+    ],
+    "risk_class": "high",
+    "requires_human_approval": true,
+    "budget": {
+      "max_tool_calls_per_task": 37,
+      "max_cost_usd_per_task": 0.017,
+      "max_depth": 2
+    },
+    "spec_ref": "t27/specs/agents/heartnote.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xHeapTap@harness.t27",
+    "house": "T27H",
+    "domain": "harness.t27",
+    "kind": "subagent",
+    "role": "HeapTap",
+    "capabilities": [
+      "audit_actions"
+    ],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read",
+      "audit.export"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 38,
+      "max_cost_usd_per_task": 0.018,
+      "max_depth": 3
+    },
+    "spec_ref": "t27/specs/agents/heaptap.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xHelpTag@harness.t27",
+    "house": "T27H",
+    "domain": "harness.t27",
+    "kind": "subagent",
+    "role": "HelpTag",
+    "capabilities": [
+      "delegate_build"
+    ],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 39,
+      "max_cost_usd_per_task": 0.019,
+      "max_depth": 1
+    },
+    "spec_ref": "t27/specs/agents/helptag.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xHiveBox@harness.t27",
+    "house": "T27H",
+    "domain": "harness.t27",
+    "kind": "subagent",
+    "role": "HiveBox",
+    "capabilities": [],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 40,
+      "max_cost_usd_per_task": 0.02,
+      "max_depth": 2
+    },
+    "spec_ref": "t27/specs/agents/hivebox.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xHoldTock@harness.t27",
+    "house": "T27H",
+    "domain": "harness.t27",
+    "kind": "subagent",
+    "role": "HoldTock",
+    "capabilities": [
+      "revoke_privileges"
+    ],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read",
+      "perms.read",
+      "perms.write",
+      "revoke_privileges"
+    ],
+    "risk_class": "high",
+    "requires_human_approval": true,
+    "budget": {
+      "max_tool_calls_per_task": 41,
+      "max_cost_usd_per_task": 0.021,
+      "max_depth": 3
+    },
+    "spec_ref": "t27/specs/agents/holdtock.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xHookGuard@harness.t27",
+    "house": "T27H",
+    "domain": "harness.t27",
+    "kind": "subagent",
+    "role": "HookGuard",
+    "capabilities": [],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 42,
+      "max_cost_usd_per_task": 0.022,
+      "max_depth": 1
+    },
+    "spec_ref": "t27/specs/agents/hookguard.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xHostPatcher@harness.t27",
+    "house": "T27H",
+    "domain": "harness.t27",
+    "kind": "subagent",
+    "role": "HostPatcher",
+    "capabilities": [],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 43,
+      "max_cost_usd_per_task": 0.023,
+      "max_depth": 2
+    },
+    "spec_ref": "t27/specs/agents/hostpatcher.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xHarnessCable@harness.t27",
+    "house": "T27H",
+    "domain": "harness.t27",
+    "kind": "subagent",
+    "role": "HarnessCable",
+    "capabilities": [
+      "delegate_build"
+    ],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 44,
+      "max_cost_usd_per_task": 0.024,
+      "max_depth": 3
+    },
+    "spec_ref": "t27/specs/agents/harnesscable.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xHashKnot@harness.t27",
+    "house": "T27H",
+    "domain": "harness.t27",
+    "kind": "subagent",
+    "role": "HashKnot",
+    "capabilities": [
+      "audit_actions"
+    ],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read",
+      "audit.export"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 45,
+      "max_cost_usd_per_task": 0.025,
+      "max_depth": 1
+    },
+    "spec_ref": "t27/specs/agents/hashknot.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xHeadQueue@harness.t27",
+    "house": "T27H",
+    "domain": "harness.t27",
+    "kind": "subagent",
+    "role": "HeadQueue",
+    "capabilities": [
+      "budget_alert"
+    ],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 46,
+      "max_cost_usd_per_task": 0.026,
+      "max_depth": 2
+    },
+    "spec_ref": "t27/specs/agents/headqueue.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xHeartYield@harness.t27",
+    "house": "T27H",
+    "domain": "harness.t27",
+    "kind": "subagent",
+    "role": "HeartYield",
+    "capabilities": [],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 47,
+      "max_cost_usd_per_task": 0.027,
+      "max_depth": 3
+    },
+    "spec_ref": "t27/specs/agents/heartyield.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xHeapEntry@harness.t27",
+    "house": "T27H",
+    "domain": "harness.t27",
+    "kind": "subagent",
+    "role": "HeapEntry",
+    "capabilities": [],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 48,
+      "max_cost_usd_per_task": 0.028,
+      "max_depth": 1
+    },
+    "spec_ref": "t27/specs/agents/heapentry.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xHelpBatch@harness.t27",
+    "house": "T27H",
+    "domain": "harness.t27",
+    "kind": "subagent",
+    "role": "HelpBatch",
+    "capabilities": [
+      "delegate_build"
+    ],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 49,
+      "max_cost_usd_per_task": 0.029,
+      "max_depth": 2
+    },
+    "spec_ref": "t27/specs/agents/helpbatch.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xHivePilot@harness.t27",
+    "house": "T27H",
+    "domain": "harness.t27",
+    "kind": "subagent",
+    "role": "HivePilot",
+    "capabilities": [
+      "grant_privileges"
+    ],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read",
+      "perms.read",
+      "perms.write",
+      "grant_privileges"
+    ],
+    "risk_class": "high",
+    "requires_human_approval": true,
+    "budget": {
+      "max_tool_calls_per_task": 50,
+      "max_cost_usd_per_task": 0.03,
+      "max_depth": 3
+    },
+    "spec_ref": "t27/specs/agents/hivepilot.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xHoldWeaver@harness.t27",
+    "house": "T27H",
+    "domain": "harness.t27",
+    "kind": "subagent",
+    "role": "HoldWeaver",
+    "capabilities": [],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 51,
+      "max_cost_usd_per_task": 0.031,
+      "max_depth": 1
+    },
+    "spec_ref": "t27/specs/agents/holdweaver.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xHookWatch@harness.t27",
+    "house": "T27H",
+    "domain": "harness.t27",
+    "kind": "subagent",
+    "role": "HookWatch",
+    "capabilities": [
+      "audit_actions"
+    ],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read",
+      "audit.export"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 52,
+      "max_cost_usd_per_task": 0.032,
+      "max_depth": 2
+    },
+    "spec_ref": "t27/specs/agents/hookwatch.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xHostFlake@harness.t27",
+    "house": "T27H",
+    "domain": "harness.t27",
+    "kind": "subagent",
+    "role": "HostFlake",
+    "capabilities": [],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 53,
+      "max_cost_usd_per_task": 0.033,
+      "max_depth": 3
+    },
+    "spec_ref": "t27/specs/agents/hostflake.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xHarnessMap@harness.t27",
+    "house": "T27H",
+    "domain": "harness.t27",
+    "kind": "subagent",
+    "role": "HarnessMap",
+    "capabilities": [
+      "delegate_build"
+    ],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 54,
+      "max_cost_usd_per_task": 0.034,
+      "max_depth": 1
+    },
+    "spec_ref": "t27/specs/agents/harnessmap.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xHashShift@harness.t27",
+    "house": "T27H",
+    "domain": "harness.t27",
+    "kind": "subagent",
+    "role": "HashShift",
+    "capabilities": [],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 55,
+      "max_cost_usd_per_task": 0.035,
+      "max_depth": 2
+    },
+    "spec_ref": "t27/specs/agents/hashshift.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xHeadSlot@harness.t27",
+    "house": "T27H",
+    "domain": "harness.t27",
+    "kind": "subagent",
+    "role": "HeadSlot",
+    "capabilities": [],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 56,
+      "max_cost_usd_per_task": 0.036,
+      "max_depth": 3
+    },
+    "spec_ref": "t27/specs/agents/headslot.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xHeartCell@harness.t27",
+    "house": "T27H",
+    "domain": "harness.t27",
+    "kind": "subagent",
+    "role": "HeartCell",
+    "capabilities": [
+      "budget_alert"
+    ],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 57,
+      "max_cost_usd_per_task": 0.037,
+      "max_depth": 1
+    },
+    "spec_ref": "t27/specs/agents/heartcell.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xHeapTick@harness.t27",
+    "house": "T27H",
+    "domain": "harness.t27",
+    "kind": "subagent",
+    "role": "HeapTick",
+    "capabilities": [
+      "revoke_privileges"
+    ],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read",
+      "perms.read",
+      "perms.write",
+      "revoke_privileges"
+    ],
+    "risk_class": "high",
+    "requires_human_approval": true,
+    "budget": {
+      "max_tool_calls_per_task": 58,
+      "max_cost_usd_per_task": 0.038,
+      "max_depth": 2
+    },
+    "spec_ref": "t27/specs/agents/heaptick.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xHelpWarden@harness.t27",
+    "house": "T27H",
+    "domain": "harness.t27",
+    "kind": "subagent",
+    "role": "HelpWarden",
+    "capabilities": [
+      "delegate_build",
+      "audit_actions"
+    ],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read",
+      "audit.export"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 59,
+      "max_cost_usd_per_task": 0.039,
+      "max_depth": 3
+    },
+    "spec_ref": "t27/specs/agents/helpwarden.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xHiveLedger@harness.t27",
+    "house": "T27H",
+    "domain": "harness.t27",
+    "kind": "subagent",
+    "role": "HiveLedger",
+    "capabilities": [],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 60,
+      "max_cost_usd_per_task": 0.04,
+      "max_depth": 1
+    },
+    "spec_ref": "t27/specs/agents/hiveledger.t27",
+    "status": "active"
+  }
+]

@@ -1,0 +1,912 @@
+[
+  {
+    "agent_id": "0xOCore@orch.t27",
+    "house": "T27O",
+    "domain": "orch.t27",
+    "kind": "core",
+    "role": "OCore",
+    "capabilities": [
+      "o_task",
+      "accept_task",
+      "delegate_task",
+      "collect_verdict"
+    ],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "medium",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 120,
+      "max_cost_usd_per_task": 0.04,
+      "max_depth": 3
+    },
+    "spec_ref": "t27/specs/agents/ocore.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xOutboxAuditor@orch.t27",
+    "house": "T27O",
+    "domain": "orch.t27",
+    "kind": "subagent",
+    "role": "OutboxAuditor",
+    "capabilities": [],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 25,
+      "max_cost_usd_per_task": 0.005,
+      "max_depth": 2
+    },
+    "spec_ref": "t27/specs/agents/outboxauditor.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xObjectProxy@orch.t27",
+    "house": "T27O",
+    "domain": "orch.t27",
+    "kind": "subagent",
+    "role": "ObjectProxy",
+    "capabilities": [],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 26,
+      "max_cost_usd_per_task": 0.006,
+      "max_depth": 3
+    },
+    "spec_ref": "t27/specs/agents/objectproxy.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xObserveDocket@orch.t27",
+    "house": "T27O",
+    "domain": "orch.t27",
+    "kind": "subagent",
+    "role": "ObserveDocket",
+    "capabilities": [],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 27,
+      "max_cost_usd_per_task": 0.007,
+      "max_depth": 1
+    },
+    "spec_ref": "t27/specs/agents/observedocket.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xOfferLane@orch.t27",
+    "house": "T27O",
+    "domain": "orch.t27",
+    "kind": "subagent",
+    "role": "OfferLane",
+    "capabilities": [],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 28,
+      "max_cost_usd_per_task": 0.008,
+      "max_depth": 2
+    },
+    "spec_ref": "t27/specs/agents/offerlane.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xOceanRail@orch.t27",
+    "house": "T27O",
+    "domain": "orch.t27",
+    "kind": "subagent",
+    "role": "OceanRail",
+    "capabilities": [
+      "delegate_build"
+    ],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 29,
+      "max_cost_usd_per_task": 0.009,
+      "max_depth": 3
+    },
+    "spec_ref": "t27/specs/agents/oceanrail.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xOddsZone@orch.t27",
+    "house": "T27O",
+    "domain": "orch.t27",
+    "kind": "subagent",
+    "role": "OddsZone",
+    "capabilities": [],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 30,
+      "max_cost_usd_per_task": 0.01,
+      "max_depth": 1
+    },
+    "spec_ref": "t27/specs/agents/oddszone.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xOdomItem@orch.t27",
+    "house": "T27O",
+    "domain": "orch.t27",
+    "kind": "subagent",
+    "role": "OdomItem",
+    "capabilities": [
+      "audit_actions"
+    ],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read",
+      "audit.export"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 31,
+      "max_cost_usd_per_task": 0.011,
+      "max_depth": 2
+    },
+    "spec_ref": "t27/specs/agents/odomitem.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xOilRun@orch.t27",
+    "house": "T27O",
+    "domain": "orch.t27",
+    "kind": "subagent",
+    "role": "OilRun",
+    "capabilities": [],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 32,
+      "max_cost_usd_per_task": 0.012,
+      "max_depth": 3
+    },
+    "spec_ref": "t27/specs/agents/oilrun.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xOkGate@orch.t27",
+    "house": "T27O",
+    "domain": "orch.t27",
+    "kind": "subagent",
+    "role": "OkGate",
+    "capabilities": [],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 33,
+      "max_cost_usd_per_task": 0.013,
+      "max_depth": 1
+    },
+    "spec_ref": "t27/specs/agents/okgate.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xOrchestrateMapper@orch.t27",
+    "house": "T27O",
+    "domain": "orch.t27",
+    "kind": "subagent",
+    "role": "OrchestrateMapper",
+    "capabilities": [
+      "delegate_build"
+    ],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 34,
+      "max_cost_usd_per_task": 0.014,
+      "max_depth": 2
+    },
+    "spec_ref": "t27/specs/agents/orchestratemapper.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xOutboxAnchor@orch.t27",
+    "house": "T27O",
+    "domain": "orch.t27",
+    "kind": "subagent",
+    "role": "OutboxAnchor",
+    "capabilities": [
+      "budget_alert"
+    ],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 35,
+      "max_cost_usd_per_task": 0.015,
+      "max_depth": 3
+    },
+    "spec_ref": "t27/specs/agents/outboxanchor.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xObjectGrain@orch.t27",
+    "house": "T27O",
+    "domain": "orch.t27",
+    "kind": "subagent",
+    "role": "ObjectGrain",
+    "capabilities": [],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 36,
+      "max_cost_usd_per_task": 0.016,
+      "max_depth": 1
+    },
+    "spec_ref": "t27/specs/agents/objectgrain.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xObserveNote@orch.t27",
+    "house": "T27O",
+    "domain": "orch.t27",
+    "kind": "subagent",
+    "role": "ObserveNote",
+    "capabilities": [
+      "grant_privileges"
+    ],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read",
+      "perms.read",
+      "perms.write",
+      "grant_privileges"
+    ],
+    "risk_class": "high",
+    "requires_human_approval": true,
+    "budget": {
+      "max_tool_calls_per_task": 37,
+      "max_cost_usd_per_task": 0.017,
+      "max_depth": 2
+    },
+    "spec_ref": "t27/specs/agents/observenote.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xOfferTap@orch.t27",
+    "house": "T27O",
+    "domain": "orch.t27",
+    "kind": "subagent",
+    "role": "OfferTap",
+    "capabilities": [
+      "audit_actions"
+    ],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read",
+      "audit.export"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 38,
+      "max_cost_usd_per_task": 0.018,
+      "max_depth": 3
+    },
+    "spec_ref": "t27/specs/agents/offertap.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xOceanTag@orch.t27",
+    "house": "T27O",
+    "domain": "orch.t27",
+    "kind": "subagent",
+    "role": "OceanTag",
+    "capabilities": [
+      "delegate_build"
+    ],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 39,
+      "max_cost_usd_per_task": 0.019,
+      "max_depth": 1
+    },
+    "spec_ref": "t27/specs/agents/oceantag.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xOddsBox@orch.t27",
+    "house": "T27O",
+    "domain": "orch.t27",
+    "kind": "subagent",
+    "role": "OddsBox",
+    "capabilities": [],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 40,
+      "max_cost_usd_per_task": 0.02,
+      "max_depth": 2
+    },
+    "spec_ref": "t27/specs/agents/oddsbox.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xOdomTock@orch.t27",
+    "house": "T27O",
+    "domain": "orch.t27",
+    "kind": "subagent",
+    "role": "OdomTock",
+    "capabilities": [
+      "revoke_privileges"
+    ],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read",
+      "perms.read",
+      "perms.write",
+      "revoke_privileges"
+    ],
+    "risk_class": "high",
+    "requires_human_approval": true,
+    "budget": {
+      "max_tool_calls_per_task": 41,
+      "max_cost_usd_per_task": 0.021,
+      "max_depth": 3
+    },
+    "spec_ref": "t27/specs/agents/odomtock.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xOilGuard@orch.t27",
+    "house": "T27O",
+    "domain": "orch.t27",
+    "kind": "subagent",
+    "role": "OilGuard",
+    "capabilities": [],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 42,
+      "max_cost_usd_per_task": 0.022,
+      "max_depth": 1
+    },
+    "spec_ref": "t27/specs/agents/oilguard.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xOkPatcher@orch.t27",
+    "house": "T27O",
+    "domain": "orch.t27",
+    "kind": "subagent",
+    "role": "OkPatcher",
+    "capabilities": [],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 43,
+      "max_cost_usd_per_task": 0.023,
+      "max_depth": 2
+    },
+    "spec_ref": "t27/specs/agents/okpatcher.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xOrchestrateCable@orch.t27",
+    "house": "T27O",
+    "domain": "orch.t27",
+    "kind": "subagent",
+    "role": "OrchestrateCable",
+    "capabilities": [
+      "delegate_build"
+    ],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 44,
+      "max_cost_usd_per_task": 0.024,
+      "max_depth": 3
+    },
+    "spec_ref": "t27/specs/agents/orchestratecable.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xOutboxKnot@orch.t27",
+    "house": "T27O",
+    "domain": "orch.t27",
+    "kind": "subagent",
+    "role": "OutboxKnot",
+    "capabilities": [
+      "audit_actions"
+    ],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read",
+      "audit.export"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 45,
+      "max_cost_usd_per_task": 0.025,
+      "max_depth": 1
+    },
+    "spec_ref": "t27/specs/agents/outboxknot.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xObjectQueue@orch.t27",
+    "house": "T27O",
+    "domain": "orch.t27",
+    "kind": "subagent",
+    "role": "ObjectQueue",
+    "capabilities": [
+      "budget_alert"
+    ],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 46,
+      "max_cost_usd_per_task": 0.026,
+      "max_depth": 2
+    },
+    "spec_ref": "t27/specs/agents/objectqueue.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xObserveYield@orch.t27",
+    "house": "T27O",
+    "domain": "orch.t27",
+    "kind": "subagent",
+    "role": "ObserveYield",
+    "capabilities": [],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 47,
+      "max_cost_usd_per_task": 0.027,
+      "max_depth": 3
+    },
+    "spec_ref": "t27/specs/agents/observeyield.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xOfferEntry@orch.t27",
+    "house": "T27O",
+    "domain": "orch.t27",
+    "kind": "subagent",
+    "role": "OfferEntry",
+    "capabilities": [],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 48,
+      "max_cost_usd_per_task": 0.028,
+      "max_depth": 1
+    },
+    "spec_ref": "t27/specs/agents/offerentry.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xOceanBatch@orch.t27",
+    "house": "T27O",
+    "domain": "orch.t27",
+    "kind": "subagent",
+    "role": "OceanBatch",
+    "capabilities": [
+      "delegate_build"
+    ],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 49,
+      "max_cost_usd_per_task": 0.029,
+      "max_depth": 2
+    },
+    "spec_ref": "t27/specs/agents/oceanbatch.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xOddsPilot@orch.t27",
+    "house": "T27O",
+    "domain": "orch.t27",
+    "kind": "subagent",
+    "role": "OddsPilot",
+    "capabilities": [
+      "grant_privileges"
+    ],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read",
+      "perms.read",
+      "perms.write",
+      "grant_privileges"
+    ],
+    "risk_class": "high",
+    "requires_human_approval": true,
+    "budget": {
+      "max_tool_calls_per_task": 50,
+      "max_cost_usd_per_task": 0.03,
+      "max_depth": 3
+    },
+    "spec_ref": "t27/specs/agents/oddspilot.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xOdomWeaver@orch.t27",
+    "house": "T27O",
+    "domain": "orch.t27",
+    "kind": "subagent",
+    "role": "OdomWeaver",
+    "capabilities": [],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 51,
+      "max_cost_usd_per_task": 0.031,
+      "max_depth": 1
+    },
+    "spec_ref": "t27/specs/agents/odomweaver.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xOilWatch@orch.t27",
+    "house": "T27O",
+    "domain": "orch.t27",
+    "kind": "subagent",
+    "role": "OilWatch",
+    "capabilities": [
+      "audit_actions"
+    ],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read",
+      "audit.export"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 52,
+      "max_cost_usd_per_task": 0.032,
+      "max_depth": 2
+    },
+    "spec_ref": "t27/specs/agents/oilwatch.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xOkFlake@orch.t27",
+    "house": "T27O",
+    "domain": "orch.t27",
+    "kind": "subagent",
+    "role": "OkFlake",
+    "capabilities": [],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 53,
+      "max_cost_usd_per_task": 0.033,
+      "max_depth": 3
+    },
+    "spec_ref": "t27/specs/agents/okflake.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xOrchestrateMap@orch.t27",
+    "house": "T27O",
+    "domain": "orch.t27",
+    "kind": "subagent",
+    "role": "OrchestrateMap",
+    "capabilities": [
+      "delegate_build"
+    ],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 54,
+      "max_cost_usd_per_task": 0.034,
+      "max_depth": 1
+    },
+    "spec_ref": "t27/specs/agents/orchestratemap.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xOutboxShift@orch.t27",
+    "house": "T27O",
+    "domain": "orch.t27",
+    "kind": "subagent",
+    "role": "OutboxShift",
+    "capabilities": [],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 55,
+      "max_cost_usd_per_task": 0.035,
+      "max_depth": 2
+    },
+    "spec_ref": "t27/specs/agents/outboxshift.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xObjectSlot@orch.t27",
+    "house": "T27O",
+    "domain": "orch.t27",
+    "kind": "subagent",
+    "role": "ObjectSlot",
+    "capabilities": [],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 56,
+      "max_cost_usd_per_task": 0.036,
+      "max_depth": 3
+    },
+    "spec_ref": "t27/specs/agents/objectslot.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xObserveCell@orch.t27",
+    "house": "T27O",
+    "domain": "orch.t27",
+    "kind": "subagent",
+    "role": "ObserveCell",
+    "capabilities": [
+      "budget_alert"
+    ],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 57,
+      "max_cost_usd_per_task": 0.037,
+      "max_depth": 1
+    },
+    "spec_ref": "t27/specs/agents/observecell.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xOfferTick@orch.t27",
+    "house": "T27O",
+    "domain": "orch.t27",
+    "kind": "subagent",
+    "role": "OfferTick",
+    "capabilities": [
+      "revoke_privileges"
+    ],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read",
+      "perms.read",
+      "perms.write",
+      "revoke_privileges"
+    ],
+    "risk_class": "high",
+    "requires_human_approval": true,
+    "budget": {
+      "max_tool_calls_per_task": 58,
+      "max_cost_usd_per_task": 0.038,
+      "max_depth": 2
+    },
+    "spec_ref": "t27/specs/agents/offertick.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xOceanWarden@orch.t27",
+    "house": "T27O",
+    "domain": "orch.t27",
+    "kind": "subagent",
+    "role": "OceanWarden",
+    "capabilities": [
+      "delegate_build",
+      "audit_actions"
+    ],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read",
+      "audit.export"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 59,
+      "max_cost_usd_per_task": 0.039,
+      "max_depth": 3
+    },
+    "spec_ref": "t27/specs/agents/oceanwarden.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xOddsLedger@orch.t27",
+    "house": "T27O",
+    "domain": "orch.t27",
+    "kind": "subagent",
+    "role": "OddsLedger",
+    "capabilities": [],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 60,
+      "max_cost_usd_per_task": 0.04,
+      "max_depth": 1
+    },
+    "spec_ref": "t27/specs/agents/oddsledger.t27",
+    "status": "active"
+  }
+]

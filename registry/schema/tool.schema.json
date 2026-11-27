@@ -1,0 +1,55 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "tool.schema.json",
+  "title": "MCP Tool Grant",
+  "description": "A single granted MCP tool on an agent. The tool id is a key from the MCP tool catalog; every granted id MUST exist in the catalog and NEVER contain a wildcard.",
+  "type": "object",
+  "required": ["tool_id", "server", "allowed_paths", "blocked_patterns", "risk_class", "requires_human_approval", "allowed_agents"],
+  "additionalProperties": false,
+  "properties": {
+    "tool_id": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Machine key of the tool, e.g. build.verdict.write. Must exist in the MCP tool catalog."
+    },
+    "server": {
+      "type": "string",
+      "minLength": 1,
+      "enum": ["filesystem", "git", "browser", "search"],
+      "description": "The MCP server that owns the tool."
+    },
+    "allowed_paths": {
+      "type": "array",
+      "items": { "type": "string", "minLength": 1 },
+      "description": "Explicit allowlist of paths/operations. Wildcard '*' is forbidden."
+    },
+    "blocked_patterns": {
+      "type": "array",
+      "items": { "type": "string", "minLength": 1 },
+      "description": "Default deny patterns; never empty. No credential- or secret-related patterns allowed here."
+    },
+    "risk_class": {
+      "type": "string",
+      "enum": ["low", "medium", "high"],
+      "description": "Risk class of this specific grant; must equal or be stricter than the agent's house default."
+    },
+    "requires_human_approval": {
+      "type": "boolean",
+      "description": "True when the grant itself needs a human sign-off even for low-risk agents."
+    },
+    "allowed_agents": {
+      "type": "array",
+      "items": { "type": "string", "minLength": 1 },
+      "uniqueItems": true,
+      "description": "Agent ids (0x<role>@<domain>.t27) that may hold this grant."
+    },
+    "rate_limit": {
+      "type": "object",
+      "properties": {
+        "max_calls_per_minute": { "type": "integer", "minimum": 1 },
+        "max_calls_per_task": { "type": "integer", "minimum": 1 }
+      },
+      "additionalProperties": false
+    }
+  }
+}

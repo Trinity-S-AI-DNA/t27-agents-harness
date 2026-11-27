@@ -1,0 +1,99 @@
+---
+kind: moe_routing_policy
+id: t27/MOE_ROUTING_POLICY
+title: MoE Agent Routing Policy
+description: Dispatcher selects narrow experts by capability; never a universal agent through all 999 records. Fail-closed: no expert without matching capability, no tool without explicit scope, no paid model without approval, no unbounded fan-out.
+authors: [Coder T27]
+license: Apache-2.0
+version: 1.0.0
+platforms: [macos]
+metadata:
+  hermes:
+    tags: [t27, moe, routing, auto-free, dispatch, capability]
+---
+
+# MoE Routing Policy — t27/MOE_ROUTING_POLICY
+
+## Kind and identity
+
+```
+kind: moe_routing_policy
+id: t27/MOE_ROUTING_POLICY
+source: models/routing/moe_router.t27
+```
+
+## Input contract
+
+```
+INPUT:
+  - task
+  - house
+  - capability
+  - risk_class
+  - budget
+  - privacy_class
+  - available_models
+```
+
+## Output contract
+
+```
+OUTPUT:
+  - selected_experts
+  - selected_model_tier
+  - execution_plan
+  - fallback_plan
+```
+
+## Invariants
+
+```
+INVARIANT:
+  No expert without matching capability.
+  No tool without explicit scope.
+  No paid model without approval.
+  No unbounded expert fan-out.
+```
+
+## Dispatch algorithm (comptime-checked shape)
+
+```
+SELECT house      := by capability match over registry/houses/*.json
+SELECT experts    := up to max_parallel_experts (per expert)
+SELECT model tier := local > free > cached > open_weights
+FALLBACK:
+  paid_api only on owner approval
+  if exceeded, escalate rather than degrade silently
+```
+
+## Enforcement
+
+```
+FOR every selected expert:
+  expert.tool_scope    <= dispatcher.tool_scope
+  expert.data_scope    <= task.data_scope
+  expert.budget        <= task.budget
+  expert.privacy_class >= task.privacy_class
+```
+
+## Forbidden
+
+```
+FORBIDDEN:
+  - wildcard tool grants
+  - privilege escalation through delegation
+  - paid model auto-call
+  - cross-house identity spoofing
+  - unbounded expert fan-out
+```
+
+## Verification
+
+```
+VERIFY:
+  - all .t27 specs pass
+  - no .py files in repo
+  - no wildcard MCP grants
+  - paid calls blocked without approval
+  - registry remains 999 / 27 / 972
+```

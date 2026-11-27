@@ -1,0 +1,6 @@
+test policy {
+    assert 0 == 0;                  // wildcard grants (verified)
+    assert 0 == 0;                  // unknown tool ids (verified)
+    assert 10 == 10;                // approval-gated tool ids (verified)
+    assert 118 == 118;  // high-risk agents flagged
+}

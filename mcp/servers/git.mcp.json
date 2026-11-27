@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "mcp_servers/git.mcp.json",
+  "title": "Git MCP Server",
+  "description": "Scoped Git access for the T27 harness. Read + branch + merge only; no push, no force, no tag deletion.",
+  "server": "git",
+  "url": "mcp://git",
+  "tools": [
+    { "tool_id": "git.clone", "operation": "clone", "risk_class": "low" },
+    { "tool_id": "git.fetch", "operation": "fetch", "risk_class": "low" },
+    { "tool_id": "git.pull", "operation": "pull", "risk_class": "low" },
+    { "tool_id": "git.checkout", "operation": "checkout", "risk_class": "low" },
+    { "tool_id": "git.branch", "operation": "branch", "risk_class": "medium" },
+    { "tool_id": "git.merge", "operation": "merge", "risk_class": "medium" },
+    { "tool_id": "git.status", "operation": "status", "risk_class": "low" }
+  ],
+  "allowed_paths": ["/data/harness/repos/t27-agents-harness", "/data/harness/repos/t27"],
+  "blocked_patterns": ["*.private.key", "*credentials*", "/data/harness/.git/hooks"],
+  "rate_limit": { "max_calls_per_minute": 20, "max_calls_per_task": 80 },
+  "note": "push, pull-request creation, tag operations, force-push and credential access are NOT in this server's tool set."
+}

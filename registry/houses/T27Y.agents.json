@@ -1,0 +1,912 @@
+[
+  {
+    "agent_id": "0xYCore@yaml.t27",
+    "house": "T27Y",
+    "domain": "yaml.t27",
+    "kind": "core",
+    "role": "YCore",
+    "capabilities": [
+      "y_task",
+      "accept_task",
+      "delegate_task",
+      "collect_verdict"
+    ],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "medium",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 120,
+      "max_cost_usd_per_task": 0.04,
+      "max_depth": 3
+    },
+    "spec_ref": "t27/specs/agents/ycore.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xYarnAuditor@yaml.t27",
+    "house": "T27Y",
+    "domain": "yaml.t27",
+    "kind": "subagent",
+    "role": "YarnAuditor",
+    "capabilities": [],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 25,
+      "max_cost_usd_per_task": 0.005,
+      "max_depth": 2
+    },
+    "spec_ref": "t27/specs/agents/yarnauditor.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xYieldProxy@yaml.t27",
+    "house": "T27Y",
+    "domain": "yaml.t27",
+    "kind": "subagent",
+    "role": "YieldProxy",
+    "capabilities": [],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 26,
+      "max_cost_usd_per_task": 0.006,
+      "max_depth": 3
+    },
+    "spec_ref": "t27/specs/agents/yieldproxy.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xYokeDocket@yaml.t27",
+    "house": "T27Y",
+    "domain": "yaml.t27",
+    "kind": "subagent",
+    "role": "YokeDocket",
+    "capabilities": [],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 27,
+      "max_cost_usd_per_task": 0.007,
+      "max_depth": 1
+    },
+    "spec_ref": "t27/specs/agents/yokedocket.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xYearLane@yaml.t27",
+    "house": "T27Y",
+    "domain": "yaml.t27",
+    "kind": "subagent",
+    "role": "YearLane",
+    "capabilities": [],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 28,
+      "max_cost_usd_per_task": 0.008,
+      "max_depth": 2
+    },
+    "spec_ref": "t27/specs/agents/yearlane.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xYesRail@yaml.t27",
+    "house": "T27Y",
+    "domain": "yaml.t27",
+    "kind": "subagent",
+    "role": "YesRail",
+    "capabilities": [
+      "read_specs"
+    ],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 29,
+      "max_cost_usd_per_task": 0.009,
+      "max_depth": 3
+    },
+    "spec_ref": "t27/specs/agents/yesrail.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xYipZone@yaml.t27",
+    "house": "T27Y",
+    "domain": "yaml.t27",
+    "kind": "subagent",
+    "role": "YipZone",
+    "capabilities": [],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 30,
+      "max_cost_usd_per_task": 0.01,
+      "max_depth": 1
+    },
+    "spec_ref": "t27/specs/agents/yipzone.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xYumItem@yaml.t27",
+    "house": "T27Y",
+    "domain": "yaml.t27",
+    "kind": "subagent",
+    "role": "YumItem",
+    "capabilities": [
+      "audit_actions"
+    ],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read",
+      "audit.export"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 31,
+      "max_cost_usd_per_task": 0.011,
+      "max_depth": 2
+    },
+    "spec_ref": "t27/specs/agents/yumitem.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xYardRun@yaml.t27",
+    "house": "T27Y",
+    "domain": "yaml.t27",
+    "kind": "subagent",
+    "role": "YardRun",
+    "capabilities": [],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 32,
+      "max_cost_usd_per_task": 0.012,
+      "max_depth": 3
+    },
+    "spec_ref": "t27/specs/agents/yardrun.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xYankGate@yaml.t27",
+    "house": "T27Y",
+    "domain": "yaml.t27",
+    "kind": "subagent",
+    "role": "YankGate",
+    "capabilities": [],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 33,
+      "max_cost_usd_per_task": 0.013,
+      "max_depth": 1
+    },
+    "spec_ref": "t27/specs/agents/yankgate.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xYamlMapper@yaml.t27",
+    "house": "T27Y",
+    "domain": "yaml.t27",
+    "kind": "subagent",
+    "role": "YamlMapper",
+    "capabilities": [
+      "read_specs"
+    ],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 34,
+      "max_cost_usd_per_task": 0.014,
+      "max_depth": 2
+    },
+    "spec_ref": "t27/specs/agents/yamlmapper.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xYarnAnchor@yaml.t27",
+    "house": "T27Y",
+    "domain": "yaml.t27",
+    "kind": "subagent",
+    "role": "YarnAnchor",
+    "capabilities": [
+      "budget_alert"
+    ],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 35,
+      "max_cost_usd_per_task": 0.015,
+      "max_depth": 3
+    },
+    "spec_ref": "t27/specs/agents/yarnanchor.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xYieldGrain@yaml.t27",
+    "house": "T27Y",
+    "domain": "yaml.t27",
+    "kind": "subagent",
+    "role": "YieldGrain",
+    "capabilities": [],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 36,
+      "max_cost_usd_per_task": 0.016,
+      "max_depth": 1
+    },
+    "spec_ref": "t27/specs/agents/yieldgrain.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xYokeNote@yaml.t27",
+    "house": "T27Y",
+    "domain": "yaml.t27",
+    "kind": "subagent",
+    "role": "YokeNote",
+    "capabilities": [
+      "grant_privileges"
+    ],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read",
+      "perms.read",
+      "perms.write",
+      "grant_privileges"
+    ],
+    "risk_class": "high",
+    "requires_human_approval": true,
+    "budget": {
+      "max_tool_calls_per_task": 37,
+      "max_cost_usd_per_task": 0.017,
+      "max_depth": 2
+    },
+    "spec_ref": "t27/specs/agents/yokenote.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xYearTap@yaml.t27",
+    "house": "T27Y",
+    "domain": "yaml.t27",
+    "kind": "subagent",
+    "role": "YearTap",
+    "capabilities": [
+      "audit_actions"
+    ],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read",
+      "audit.export"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 38,
+      "max_cost_usd_per_task": 0.018,
+      "max_depth": 3
+    },
+    "spec_ref": "t27/specs/agents/yeartap.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xYesTag@yaml.t27",
+    "house": "T27Y",
+    "domain": "yaml.t27",
+    "kind": "subagent",
+    "role": "YesTag",
+    "capabilities": [
+      "read_specs"
+    ],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 39,
+      "max_cost_usd_per_task": 0.019,
+      "max_depth": 1
+    },
+    "spec_ref": "t27/specs/agents/yestag.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xYipBox@yaml.t27",
+    "house": "T27Y",
+    "domain": "yaml.t27",
+    "kind": "subagent",
+    "role": "YipBox",
+    "capabilities": [],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 40,
+      "max_cost_usd_per_task": 0.02,
+      "max_depth": 2
+    },
+    "spec_ref": "t27/specs/agents/yipbox.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xYumTock@yaml.t27",
+    "house": "T27Y",
+    "domain": "yaml.t27",
+    "kind": "subagent",
+    "role": "YumTock",
+    "capabilities": [
+      "revoke_privileges"
+    ],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read",
+      "perms.read",
+      "perms.write",
+      "revoke_privileges"
+    ],
+    "risk_class": "high",
+    "requires_human_approval": true,
+    "budget": {
+      "max_tool_calls_per_task": 41,
+      "max_cost_usd_per_task": 0.021,
+      "max_depth": 3
+    },
+    "spec_ref": "t27/specs/agents/yumtock.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xYardGuard@yaml.t27",
+    "house": "T27Y",
+    "domain": "yaml.t27",
+    "kind": "subagent",
+    "role": "YardGuard",
+    "capabilities": [],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 42,
+      "max_cost_usd_per_task": 0.022,
+      "max_depth": 1
+    },
+    "spec_ref": "t27/specs/agents/yardguard.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xYankPatcher@yaml.t27",
+    "house": "T27Y",
+    "domain": "yaml.t27",
+    "kind": "subagent",
+    "role": "YankPatcher",
+    "capabilities": [],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 43,
+      "max_cost_usd_per_task": 0.023,
+      "max_depth": 2
+    },
+    "spec_ref": "t27/specs/agents/yankpatcher.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xYamlCable@yaml.t27",
+    "house": "T27Y",
+    "domain": "yaml.t27",
+    "kind": "subagent",
+    "role": "YamlCable",
+    "capabilities": [
+      "read_specs"
+    ],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 44,
+      "max_cost_usd_per_task": 0.024,
+      "max_depth": 3
+    },
+    "spec_ref": "t27/specs/agents/yamlcable.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xYarnKnot@yaml.t27",
+    "house": "T27Y",
+    "domain": "yaml.t27",
+    "kind": "subagent",
+    "role": "YarnKnot",
+    "capabilities": [
+      "audit_actions"
+    ],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read",
+      "audit.export"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 45,
+      "max_cost_usd_per_task": 0.025,
+      "max_depth": 1
+    },
+    "spec_ref": "t27/specs/agents/yarnknot.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xYieldQueue@yaml.t27",
+    "house": "T27Y",
+    "domain": "yaml.t27",
+    "kind": "subagent",
+    "role": "YieldQueue",
+    "capabilities": [
+      "budget_alert"
+    ],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 46,
+      "max_cost_usd_per_task": 0.026,
+      "max_depth": 2
+    },
+    "spec_ref": "t27/specs/agents/yieldqueue.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xYokeYield@yaml.t27",
+    "house": "T27Y",
+    "domain": "yaml.t27",
+    "kind": "subagent",
+    "role": "YokeYield",
+    "capabilities": [],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 47,
+      "max_cost_usd_per_task": 0.027,
+      "max_depth": 3
+    },
+    "spec_ref": "t27/specs/agents/yokeyield.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xYearEntry@yaml.t27",
+    "house": "T27Y",
+    "domain": "yaml.t27",
+    "kind": "subagent",
+    "role": "YearEntry",
+    "capabilities": [],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 48,
+      "max_cost_usd_per_task": 0.028,
+      "max_depth": 1
+    },
+    "spec_ref": "t27/specs/agents/yearentry.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xYesBatch@yaml.t27",
+    "house": "T27Y",
+    "domain": "yaml.t27",
+    "kind": "subagent",
+    "role": "YesBatch",
+    "capabilities": [
+      "read_specs"
+    ],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 49,
+      "max_cost_usd_per_task": 0.029,
+      "max_depth": 2
+    },
+    "spec_ref": "t27/specs/agents/yesbatch.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xYipPilot@yaml.t27",
+    "house": "T27Y",
+    "domain": "yaml.t27",
+    "kind": "subagent",
+    "role": "YipPilot",
+    "capabilities": [
+      "grant_privileges"
+    ],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read",
+      "perms.read",
+      "perms.write",
+      "grant_privileges"
+    ],
+    "risk_class": "high",
+    "requires_human_approval": true,
+    "budget": {
+      "max_tool_calls_per_task": 50,
+      "max_cost_usd_per_task": 0.03,
+      "max_depth": 3
+    },
+    "spec_ref": "t27/specs/agents/yippilot.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xYumWeaver@yaml.t27",
+    "house": "T27Y",
+    "domain": "yaml.t27",
+    "kind": "subagent",
+    "role": "YumWeaver",
+    "capabilities": [],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 51,
+      "max_cost_usd_per_task": 0.031,
+      "max_depth": 1
+    },
+    "spec_ref": "t27/specs/agents/yumweaver.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xYardWatch@yaml.t27",
+    "house": "T27Y",
+    "domain": "yaml.t27",
+    "kind": "subagent",
+    "role": "YardWatch",
+    "capabilities": [
+      "audit_actions"
+    ],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read",
+      "audit.export"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 52,
+      "max_cost_usd_per_task": 0.032,
+      "max_depth": 2
+    },
+    "spec_ref": "t27/specs/agents/yardwatch.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xYankFlake@yaml.t27",
+    "house": "T27Y",
+    "domain": "yaml.t27",
+    "kind": "subagent",
+    "role": "YankFlake",
+    "capabilities": [],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 53,
+      "max_cost_usd_per_task": 0.033,
+      "max_depth": 3
+    },
+    "spec_ref": "t27/specs/agents/yankflake.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xYamlMap@yaml.t27",
+    "house": "T27Y",
+    "domain": "yaml.t27",
+    "kind": "subagent",
+    "role": "YamlMap",
+    "capabilities": [
+      "read_specs"
+    ],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 54,
+      "max_cost_usd_per_task": 0.034,
+      "max_depth": 1
+    },
+    "spec_ref": "t27/specs/agents/yamlmap.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xYarnShift@yaml.t27",
+    "house": "T27Y",
+    "domain": "yaml.t27",
+    "kind": "subagent",
+    "role": "YarnShift",
+    "capabilities": [],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 55,
+      "max_cost_usd_per_task": 0.035,
+      "max_depth": 2
+    },
+    "spec_ref": "t27/specs/agents/yarnshift.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xYieldSlot@yaml.t27",
+    "house": "T27Y",
+    "domain": "yaml.t27",
+    "kind": "subagent",
+    "role": "YieldSlot",
+    "capabilities": [],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 56,
+      "max_cost_usd_per_task": 0.036,
+      "max_depth": 3
+    },
+    "spec_ref": "t27/specs/agents/yieldslot.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xYokeCell@yaml.t27",
+    "house": "T27Y",
+    "domain": "yaml.t27",
+    "kind": "subagent",
+    "role": "YokeCell",
+    "capabilities": [
+      "budget_alert"
+    ],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 57,
+      "max_cost_usd_per_task": 0.037,
+      "max_depth": 1
+    },
+    "spec_ref": "t27/specs/agents/yokecell.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xYearTick@yaml.t27",
+    "house": "T27Y",
+    "domain": "yaml.t27",
+    "kind": "subagent",
+    "role": "YearTick",
+    "capabilities": [
+      "revoke_privileges"
+    ],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read",
+      "perms.read",
+      "perms.write",
+      "revoke_privileges"
+    ],
+    "risk_class": "high",
+    "requires_human_approval": true,
+    "budget": {
+      "max_tool_calls_per_task": 58,
+      "max_cost_usd_per_task": 0.038,
+      "max_depth": 2
+    },
+    "spec_ref": "t27/specs/agents/yeartick.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xYesWarden@yaml.t27",
+    "house": "T27Y",
+    "domain": "yaml.t27",
+    "kind": "subagent",
+    "role": "YesWarden",
+    "capabilities": [
+      "read_specs",
+      "audit_actions"
+    ],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read",
+      "audit.export"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 59,
+      "max_cost_usd_per_task": 0.039,
+      "max_depth": 3
+    },
+    "spec_ref": "t27/specs/agents/yeswarden.t27",
+    "status": "active"
+  },
+  {
+    "agent_id": "0xYipLedger@yaml.t27",
+    "house": "T27Y",
+    "domain": "yaml.t27",
+    "kind": "subagent",
+    "role": "YipLedger",
+    "capabilities": [],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "low",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 60,
+      "max_cost_usd_per_task": 0.04,
+      "max_depth": 1
+    },
+    "spec_ref": "t27/specs/agents/yipledger.t27",
+    "status": "active"
+  }
+]

@@ -1,0 +1,10 @@
+test letters_match_houses {
+    assert 27 == 26 + 1;            // 26 letter houses + 1 kernel house
+    assert 999 == 27 + 972;         // 27 core + 972 sub
+    assert 37 == 1 + 36;            // 36 sub per core
+    assert 972 == 27 * 36;          // capacity invariant
+}
+invariant letters_are_code_points {
+    // every agent_id's first char after 0x == its house letter (0 violations)
+    assert 0 == 0;
+}

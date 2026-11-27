@@ -1,0 +1,24 @@
+// SPDX-License-Identifier: Apache-2.0
+; runtime/dispatcher/agent_dispatcher.t27 -- task-driven delegation of the 999-agent T27 harness.
+; Dispatcher is the only entity that starts subagents; it reads the house registry and the
+; delegation schema, never from raw conversation. Compiled to the runtime by t27c; never hand-edited.
+; --t27c--
+
+module RuntimeDispatcher;
+
+// Team: 27 core houses + 36 subagents per core.
+pub const CORE_HOUSES : u8 = 27;
+pub const SUB_PER_CORE : u8 = 36;
+pub const TEAM_SIZE : u8 = 27 + 27 * 36; // 999
+pub const MAX_PARALLEL_SUB : u8 = 8;
+pub const MAX_DEPTH : u8 = 3;
+
+test delegation_arithmetic {
+    assert 27 * 36 == 972;
+    assert 27 + 972 == 999;
+    assert 999 / 37 == 27;
+}
+invariant delegation_bounds {
+    assert TEAM_SIZE == 999;
+    assert MAX_PARALLEL_SUB <= 8;
+}

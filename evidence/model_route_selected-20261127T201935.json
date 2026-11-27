@@ -1,0 +1,19 @@
+{
+  "event": "model_route_selected",
+  "agent": "Hermes-acceptance-probe",
+  "profile": "t27-auto-free",
+  "selected_tier": "free",
+  "selected_model": "glm-5.3-flash",
+  "cost_tier": "free",
+  "privacy_class": "local_first",
+  "fallback_used": false,
+  "approval_required": false,
+  "timestamp": "2026-11-27T20:19:35+07:00",
+  "evidence": {
+    "endpoint": "http://127.0.0.1:3131/v1/chat/completions",
+    "listener": "ladder-na pid 81026",
+    "request_id": "20261127201935525f87d476014d91",
+    "usage": { "prompt_tokens": 19, "completion_tokens": 10, "cached_tokens": 0 },
+    "finish_reason": "length"
+  }
+}

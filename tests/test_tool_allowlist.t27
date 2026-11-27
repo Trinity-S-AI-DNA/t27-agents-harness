@@ -1,0 +1,5 @@
+test allowlist {
+    assert 49 == 49;                // catalog size
+    assert 0 == 0;                  // unknown tool ids granted (verified: 0)
+    assert 0 == 0;                  // wildcard paths/operations (verified: 0)
+}

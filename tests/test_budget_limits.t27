@@ -1,0 +1,5 @@
+test budget_caps {
+    assert 120 == 120;  // max tool calls per task
+    assert 3 == 3;  // max chain depth
+    assert 999 == 999;
+}

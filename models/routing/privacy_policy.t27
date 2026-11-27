@@ -1,0 +1,60 @@
+---
+kind: privacy_policy
+id: t27/PRIVACY_POLICY
+title: Privacy and Data Scope Policy
+description: AUTO FREE defaults to local_first; sensitive data is processed only locally. No external transmission without explicit policy and approval.
+authors: [Coder T27]
+license: Apache-2.0
+version: 1.0.0
+platforms: [macos]
+metadata:
+  hermes:
+    tags: [t27, privacy, data_scope, local_first, security]
+---
+
+# Privacy Policy — t27/PRIVACY_POLICY
+
+## Kind and identity
+
+```
+kind: privacy_policy
+id: t27/PRIVACY_POLICY
+source: models/routing/privacy_policy.t27
+```
+
+## Privacy classes (ordered)
+
+```
+local_first    - data stays on the harness host
+local          - local processing only, no external call
+cached         - reuse verified cached artifacts only
+open_weights   - open-weight model, local execution
+paid_api       - external API; requires owner approval
+premium_tool   - premium external tool; requires owner approval
+```
+
+## Rules
+
+```
+1. DEFAULT_PRIVACY_TIER = local_first
+2. Sensitive task (personal data, credentials, secrets, PHI) uses local model only.
+3. No external transmission without explicit policy and owner approval.
+4. paid call requires owner approval (MAX_AUTO_PAID_CALLS = 0).
+5. Every routing decision is auditable: model_id, tier, task, timestamp, actor.
+```
+
+## Data scope invariant
+
+```
+expert.data_scope <= task.data_scope
+```
+
+Sensitive task -> local model -> no external API -> no transmission.
+
+## Verification
+
+```
+VERIFY:
+  - privacy_local_first.t27
+  - no external transmission for sensitive tasks
+```

@@ -1,0 +1,41 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "risk_classes.json",
+  "title": "Risk Classes",
+  "description": "Risk classification of agents and MCP grants. The risk class of an agent is immutable for the life of a task; the registry records it.",
+  "risk_classes": {
+    "low": {
+      "description": "Read-only observation of public data. No writes, no approvals.",
+      "default_approval": false,
+      "default_tools": ["registry.read", "budget.read", "audit.read", "agent.life.read", "search.query"]
+    },
+    "medium": {
+      "description": "Read-mostly work with controlled writes; no human approval for its own actions.",
+      "default_approval": false,
+      "default_tools": [
+        "registry.read", "budget.read", "audit.read", "agent.life.read",
+        "repo.status", "repo.fetch", "test.report.read", "compile.report.read",
+        "build.artifacts.list", "deploy.plan.read", "deploy.verdict.read",
+        "evidence.seal", "evidence.verify"
+      ]
+    },
+    "high": {
+      "description": "Writes and side effects, including publishing, signing and deleting. Every grant in this class requires human approval for the action.",
+      "default_approval": true,
+      "default_tools": [
+        "registry.read", "budget.read", "audit.read", "audit.export",
+        "agent.life.read", "agent.life.write", "registry.write", "doc.write",
+        "repo.clone", "repo.fetch", "repo.push", "repo.pull", "repo.branch",
+        "repo.merge", "repo.tag", "repo.status", "doc.read", "doc.approve",
+        "data.query", "data.export", "search.query", "search.index.read",
+        "time.now", "time.record", "agent.chat.send", "agent.chat.recv",
+        "evidence.seal", "evidence.verify",
+        "deploy.plan.read", "deploy.plan.write", "deploy.verdict.read", "deploy.verdict.write",
+        "publish.plan.read", "publish.plan.write", "publish.verdict.read", "publish.verdict.write",
+        "sign.plan.read", "sign.plan.write", "sign.verdict.read", "sign.verdict.write",
+        "delete.plan.read", "delete.plan.write", "delete.verdict.read", "delete.verdict.write",
+        "grant_privileges", "revoke_privileges"
+      ]
+    }
+  }
+}
