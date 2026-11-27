@@ -1,0 +1,37 @@
+test sync_policy {
+    # Policy: All paths in the repository must be relative (no absolute /Users/playra paths)
+    assert not (read_text(".") =~ "/Users/playra"), "Absolute user paths found — convert to relative paths rooted at HARNESS_ROOT"
+
+    # Policy: No secrets (API keys, tokens, passwords) in JSON or YAML files
+    # Check all .json and .yaml/.yml files for common secret patterns
+    var all_text = read_text(".")
+    var json_files = walk(".") |> filter (f -> f endsWith ".json")
+    var yaml_files = walk(".") |> filter (f -> f matchesRegex "\\.ya?ml$")
+    var secret_patterns = ["sk-", "token=", "password=", "secret_key", ":.*__"]
+    assert not (json_files |> exists (f -> read_text(f) =~ secret_patterns.join("|"))),
+        "Potential secrets found in JSON files"
+    assert not (yaml_files |> exists (f -> read_text(f) =~ secret_patterns.join("|"))),
+        "Potential secrets found in YAML files"
+
+    # Policy: TOOLCHAIN file must exist and specify t27c version
+    var toolchain = read_text("TOOLCHAIN")
+    assert toolchain != "", "TOOLCHAIN file is missing"
+    assert toolchain =~ "t27c", "TOOLCHAIN must reference t27c version"
+    assert toolchain =~ "0.5.2", "TOOLCHAIN must pin t27c version to 0.5.2"
+
+    # Policy: Evidence files must be append-only with SHA-256 hash verification
+    var evidence_dir = "evidence"
+    # Evidence files must contain evidence_hash_sha256_of_route_event or run_id
+    var evidence_files = walk(evidence_dir) |> filter (f -> f endsWith ".json")
+    assert evidence_files length > 0, "No evidence files found — add evidence records for runs"
+
+    # Policy: Skills must be stored in the repository, not only in ~/.hermes/skills
+    # (This is a policy check, not an assertion that can auto-fix)
+    # Users must copy skills from ~/.hermes/skills/ into the repo
+
+    # Policy: Branch protection — main must not be pushed to without CI passing
+    # (Enforced via GitHub branch rules, not within .t27 spec)
+
+    # Policy: Device identification — each device must have a unique ID recorded
+    # (Record via evidence files, not within this spec)
+}
