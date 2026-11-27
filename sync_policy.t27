@@ -19,6 +19,12 @@ test sync_policy {
     assert toolchain =~ "t27c", "TOOLCHAIN must reference t27c version"
     assert toolchain =~ "0.5.2", "TOOLCHAIN must pin t27c version to 0.5.2"
 
+    # Policy: Progress file and task list must be maintained for harness cycle
+    var progress = read_text("HARNESS_PROGRESS")
+    assert progress != "", "HARNESS_PROGRESS file is missing — initialize with initializer run"
+    assert progress =~ "status", "HARNESS_PROGRESS must contain task status field"
+    assert progress =~ "completed", "HARNESS_PROGRESS must track completed tasks"
+
     # Policy: Evidence files must be append-only with SHA-256 hash verification
     var evidence_dir = "evidence"
     # Evidence files must contain evidence_hash_sha256_of_route_event or run_id
@@ -30,8 +36,14 @@ test sync_policy {
     # Users must copy skills from ~/.hermes/skills/ into the repo
 
     # Policy: Branch protection — main must not be pushed to without CI passing
-    # (Enforced via GitHub branch rules, not within .t27 spec)
+    # (Enforced via GitHub branch rules; on free tier: local check + agreement)
 
     # Policy: Device identification — each device must have a unique ID recorded
     # (Record via evidence files, not within this spec)
+
+    # Policy: HARNESS_PROGRESS must track initializer and incremental sessions
+    # Format: JSON with 'initializer_run', 'last_session', 'tasks' array
+    var progress_json = read_text("HARNESS_PROGRESS") | from_json
+    assert progress_json.initializer_run != false, "Initializer run must be recorded"
+    assert progress_json.tasks != null, "Tasks list must exist in HARNESS_PROGRESS"
 }
