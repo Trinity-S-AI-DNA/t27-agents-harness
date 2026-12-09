@@ -179,3 +179,18 @@ git push -u origin main
   authorization decisions; append-only.
 - If a test fails, fix the spec, regenerate, re-run — never hand-edit generated JSON.
 - The router guarantees exactly one writer; never mix work in the main checkout.
+
+---
+## Device and multi-device synchronization
+
+This repo is designed for use across multiple devices. Key policies:
+
+- **Two device types**: This work is split between a macOS desktop (Hermes desktop) and a Linux VPS (`givel-vps` at `130.17.9.230`). ORCA runtime operates on the Mac; the VPS is used for git/registry operations via SSH. **Do not assume ORCA is available on the VPS at `127.0.0.1`** — that address is always local to the connecting machine.
+
+- **Evidence append-only**: All evidence files in `evidence/` must be append-only. New run records are added as new files (e.g., `model_route_selected-20261127T201935.json`, `paid-guard-probe-20261127T204900.json`). Never overwrite existing evidence files. Each record includes `evidence_hash_sha256_of_route_event` for verification.
+
+- **Relative paths**: All repository paths must be relative to `T27_HARNESS_ROOT` (or the clone root). Absolute `/Users/playra/...` paths do not work on other devices. The `TOOLCHAIN` file pins `t27c 0.5.2`; the `sync_policy.t27` enforces path rules.
+
+- **Toolchain pinning**: Create a `TOOLCHAIN` file in the repo root with the `t27c` version (e.g., `t27c 0.5.2`). Regenerate or verify before each CI run.
+
+- **Skills in repo**: Copy skills from `~/.hermes/skills/` into the repo's `skills/` directory (via `cp -r`). Do not rely on `~/.hermes/skills/` being present on every device — the repo is the single source of truth for skill definitions.

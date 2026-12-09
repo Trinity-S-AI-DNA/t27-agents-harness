@@ -1,0 +1,9 @@
+{
+  "last_report_path": "/Users/playra/.hermes/logs/curator/20261209-154541",
+  "last_run_at": "2026-12-09T15:45:41.374543+00:00",
+  "last_run_duration_seconds": 2.00572,
+  "last_run_summary": "auto: no changes; llm: skipped (consolidation off)",
+  "last_run_summary_shown_at": "2026-12-04T07:14:01.496990+00:00",
+  "paused": false,
+  "run_count": 2
+}
