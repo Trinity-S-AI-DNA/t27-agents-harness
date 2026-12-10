@@ -1,0 +1,22 @@
+// SPDX-License-Identifier: Apache-2.0
+; dirty_tree_guard.t27 -- guard against writing to .trinity/agent_events.jsonl
+; when the agent's working tree has uncommitted changes from other agents.
+;
+;
+; Tree status levels
+pub const TREE_CLEAN : u8 = 0;
+pub const TREE_DIRTY : u8 = 1;
+pub const TREE_UNKNOWN : u8 = 2;
+
+; Conformance: tree status levels are valid
+test tree_status_levels {
+    assert TREE_CLEAN == 0;
+    assert TREE_DIRTY == 1;
+    assert TREE_UNKNOWN == 2;
+}
+
+; invariant: tree status values are correctly defined
+invariant tree_status_values {
+    assert TREE_CLEAN == 0;
+    assert TREE_DIRTY == 1;
+}

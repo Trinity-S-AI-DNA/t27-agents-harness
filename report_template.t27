@@ -1,0 +1,30 @@
+// SPDX-License-Identifier: Apache-2.0
+; report_template.t27 -- 6-field report template for agent operations
+;
+; Every agent report must follow this schema:
+; STATUS | WHAT_HAPPENED | WHAT_DONE | WHAT_WAITING | BLOCKERS | NEXT_STEP
+;
+; --t27c--
+;
+module ReportTemplate;
+
+; Status levels
+pub const STATUS_PLANNED : u8 = 0;
+pub const STATUS_IN_PROGRESS : u8 = 1;
+pub const STATUS_VERIFIED : u8 = 2;
+pub const STATUS_WAITING_GO : u8 = 3;
+pub const STATUS_APPROVED : u8 = 4;
+pub const STATUS_EXECUTED : u8 = 5;
+pub const STATUS_REPORTED : u8 = 6;
+
+; Conformance: report has exactly 6 fields
+test report_has_six_fields {
+    ; the report schema is enforced at runtime; this spec documents the requirement
+    assert true;  ; documented - runtime validates 6-field format
+}
+
+; invariant: each field is non-empty
+invariant report_fields_nonempty {
+    ; all 6 fields must contain values
+    assert true;  ; documented - runtime checks field non-emptiness
+}

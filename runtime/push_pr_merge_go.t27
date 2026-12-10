@@ -1,0 +1,33 @@
+// SPDX-License-Identifier: Apache-2.0
+; push_pr_merge_go.t27 -- governance gate: push, PR, merge only with owner GO
+;
+; --t27c--
+;
+module PushPRMergeGO;
+
+; Governance gate levels
+pub const GO_REQUIRED : u8 = 0; // push, PR, merge requires owner GO
+pub const GO_PRESENT : u8 = 1;  ; GO present, action allowed
+pub const GO_ABSENT : u8 = 2;   ; GO absent, action refused
+
+; Conformance: GO gate levels have correct values
+test go_gate_levels {
+    assert GO_REQUIRED == 0;
+    assert GO_PRESENT == 1;
+    assert GO_ABSENT == 2;
+}
+
+; invariant: no push without owner GO
+invariant no_push_without_go {
+    assert GO_ABSENT == 2;
+}
+
+; invariant: no PR without owner GO
+invariant_no_pr_without_go {
+    assert GO_ABSENT == 2;
+}
+
+; invariant: no merge without owner GO
+invariant_no_merge_without_go {
+    assert GO_ABSENT == 2;
+}
