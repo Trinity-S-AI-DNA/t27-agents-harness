@@ -33,9 +33,25 @@ The generator is the single source of the registry values. After any registry ed
   `0x#Core@kernel.t27` for the kernel house T27#.
 - `spec_ref` always points at the canonical t27 spec: `t27/specs/agents/<role>.t27`.
 - MCP grants are least-privilege; wildcard ids and wildcard paths are forbidden.
+- Real-agent collaboration: connectivity is `docs/agent-connectivity.md`, presence
+  is `docs/mesh-presence.md`, and the state machines are
+  `docs/ecsm-collaboration.md` + `specs/mesh/*.ecsm.t27` (ECSM, `t27-ecsm-core`).
+  Live presence is **outside git** on Fornex; never commit heartbeats. Tasks and
+  claims stay in `mesh/tasks/`.
 
 ## Governance
 
 - No push, PR or issue without the owner's GO.
 - GitHub is a mirror and a window; the local golden head is the truth (see the t27 repo).
 - The audit trail is `.trinity/agent_events.jsonl` (runtime/observability), never committed.
+
+## Disk hygiene: move to fornex (symbiotic-team2) before deleting anything
+
+Never delete a file or directory that cannot be restored without first moving it to fornex (`ssh symbiotic-team2`), folder `~/agent-files/<agent or repo name>/`. `w3070` is not accepting — its filesystem is read-only (under repair).
+
+- Archive with `tar -czf` (or rsync). Secrets and keys must NOT be copied to the server. A secret found in a file is a bug to fix, not something to archive — keys live only in Keychain / password manager.
+- On the server run `df -h` first; upload only if at least 10 GiB remains free after the copy. Total `~/agent-files/` on the server is capped at 100 GiB; archives older than 30 days are subject to cleanup.
+- Compute `shasum -a 256` (macOS) / `sha256sum` (Linux) locally and on the server after upload; delete the local copy only when the hashes match.
+- Do not archive rebuildable caches and builds (DerivedData, npm/pnpm/cargo caches). `node_modules` — do not move, delete from inactive checkouts in place only after verifying `git status` is clean and `git log origin/HEAD..HEAD` is empty (everything pushed).
+- Final `.bit` FPGA bitstreams are not cache — keep the hash and a copy on the server, delete locally only after verification.
+- For large irreversible deletions (≥ 1 GiB, e.g. Claude session history) ask the owner for explicit confirmation before deleting. While waiting for an answer, the agent continues other tasks instead of idling.
