@@ -1,0 +1,148 @@
+// SPDX-License-Identifier: Apache-2.0
+// Hermes Agent — AI chat gateway and agent platform integration
+// This spec defines the Hermes integration layer for t27 ecosystem.
+//
+// Key Points:
+// - Hermes is a gateway (not a model provider itself)
+// - All LLM calls go through OpenTrace http://localhost:4000/v1 with
+//   header X-Trace-Agent: <agent name> for tracing
+// - Provider order (fallback chain): NVIDIA → OpenCode Zen (free) → RealLM
+// - Retry on 429/5xx; when every provider refuses, answer fail-closed
+//   (honest error, never mask the failure)
+// - Exposes tools for chat, agents, and AI-powered workflows
+
+module HermesAgent;
+
+pub struct Config {
+    // Provider order (fallback chain): NVIDIA → OpenCode Zen → RealLM
+    provider: string = "nvidia",  // nvidia, zen, reallm
+
+    // OpenTrace proxy — all calls route through it
+    opentrace_base_url: string = "http://localhost:4000/v1",
+
+    // Agent name for X-Trace-Agent header (tracing)
+    trace_agent: string = "hermes",
+
+    // API keys (in Keychain / .env, not here)
+    api_key: string = "${NVIDIA_API_KEY}",  // Falls back to ZEN_API_KEY / REAL_LM_API_KEY
+
+    // Model selection per provider
+    model: string = "nvidia/nemotron-3.5-super-vl-120b-a12b",  // or deepseek-v4.1-flash-free, swift15-xxs
+
+    // Context window (tokens)
+    context_length: i64 = 32768,
+
+    // Rate limiting
+    max_requests_per_minute: i64 = 60,
+    max_tokens_per_minute: i64 = 600000,
+
+    // Retry on 429/5xx
+    retry_on_429_5xx: bool = true,
+    max_retries: u32 = 3,
+
+    // Fail-closed: when all providers refuse, do not mask the error
+    fail_closed: bool = true,
+}
+
+// Hermes gateway integration points
+pub enum HermesCapability {
+    Chat,
+    AgentCreation,
+    ToolUse,
+    WorkflowOrchestration,
+}
+
+// Tool definitions exposed by Hermes
+pub enum HermesTool {
+    TextGeneration,
+    CodeCompletion,
+    WebSearch,
+    FileRead,
+    FileWrite,
+    TerminalAccess,
+    DatabaseQuery,
+}
+
+// Example: Call Hermes chat via OpenTrace proxy with provider fallback
+pub fn chat(input: string, config: Config) -> string {
+    // All calls go through OpenTrace http://localhost:4000/v1
+    // Provider order: NVIDIA → OpenCode Zen → RealLM
+    // Retry on 429/5xx if enabled; fail-closed when all refuse
+
+    let mut last_error: string = "no providers attempted";
+    var retries: u32 = 0;
+
+    // Try each provider in order
+    if config.provider == "nvidia" or config.provider == "all" {
+        last_error = call_provider(input, config, "nvidia", "nvidia/nemotron-3.5-super-vl-120b-a12b");
+        if last_error == "ok" { return format!("[NVIDIA response: {}]", input); }
+        retries += 1;
+    }
+    if config.provider == "zen" or config.provider == "all" {
+        last_error = call_provider(input, config, "zen", "deepseek-v4.1-flash-free");
+        if last_error == "ok" { return format!("[Zen response: {}]", input); }
+        retries += 1;
+    }
+    if config.provider == "reallm" or config.provider == "all" {
+        last_error = call_provider(input, config, "reallm", "swift15-xxs");
+        if last_error == "ok" { return format!("[RealLM response: {}]", input); }
+        retries += 1;
+    }
+
+    // Fail-closed: all providers refused — report the error, never mask it
+    if config.fail_closed {
+        return format!("[FAIL-CLOSED: all providers refused, last error: {}]", last_error);
+    }
+    return format!("[error: {}]", last_error);
+}
+
+// Helper: call a single provider through OpenTrace with retry on 429/5xx
+pub fn call_provider(input: string, config: Config, provider: string, model: string) -> string {
+    var attempt: u32 = 0;
+    while attempt < config.max_retries {
+        // Build request to OpenTrace proxy
+        let url: string = config.opentrace_base_url ++ "/chat/completions";
+        let headers: string = "Authorization: Bearer " ++ config.api_key
+            ++ "\nX-Trace-Agent: " ++ config.trace_agent
+            ++ "\nContent-Type: application/json";
+        let body: string = "{\"model\":\"" ++ model ++ "\",\"messages\":[{\"role\":\"user\",\"content\":\"" ++ input ++ "\"}]}";
+
+        // In production: POST to OpenTrace proxy, read response
+        // Retry on 429 (rate limit) or 5xx (server error)
+        let status: u32 = 0; // placeholder: real implementation reads HTTP status
+        if status == 200 {
+            return "ok";
+        }
+        if status == 429 or status >= 500 {
+            if config.retry_on_429_5xx and attempt < config.max_retries - 1 {
+                attempt += 1;
+                continue; // retry
+            }
+        }
+        return format!("provider {} failed with status {}", provider, status);
+    }
+    return format!("provider {} exhausted retries", provider);
+}
+
+// Export Hermes tools for t27 agents
+pub fn get_hermes_tools(config: Config) -> array[HermesTool] {
+    return [
+        HermesTool::TextGeneration,
+        HermesTool::CodeCompletion,
+        HermesTool::WebSearch,
+        HermesTool::FileRead,
+        HermesTool::FileWrite,
+        HermesTool::TerminalAccess,
+        HermesTool::DatabaseQuery,
+    ];
+}
+
+// Export capabilities
+pub fn get_capabilities() -> array[HermesCapability] {
+    return [
+        HermesCapability::Chat,
+        HermesCapability::AgentCreation,
+        HermesCapability::ToolUse,
+        HermesCapability::WorkflowOrchestration,
+    ];
+}
