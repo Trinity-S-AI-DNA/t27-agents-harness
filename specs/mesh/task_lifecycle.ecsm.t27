@@ -1,0 +1,45 @@
+// SPDX-License-Identifier: Apache-2.0
+// Mesh task lifecycle — ECSM layer for mesh/tasks/<id>.t27.
+// States: Pending → Assigned → Working → Blocked → Done/Failed.
+// Events: claim, start, reclaim, block, resume, finish, fail.
+// Guards: unassigned, agent_live, stale_claim, blocked, unblocked,
+//         evidence_ready, failed.
+// Physical work sets requires_owner_go and waits for explicit owner GO.
+//
+// Compiler note: t27c 0.5.2 BLOCKS on the `machine` keyword (measured
+// 2026-12-14); the gate is a t27c build with the ECSM machine base
+// (t27 PR #14341). The spec is kept as the source of truth meanwhile.
+
+module MeshTaskLifecycle;
+
+machine task_lifecycle {
+  initial Pending;
+
+  state Pending {
+    on claim when unassigned do assign_agent within 1000 goto Assigned;
+  }
+
+  state Assigned {
+    on start when agent_live do begin_work within 1000 goto Working;
+    on reclaim when stale_claim do reset_claim within 1000 goto Pending;
+  }
+
+  state Working {
+    on block when blocked do mark_blocked within 1000 goto Blocked;
+    on finish when evidence_ready do mark_done within 1000 goto Done;
+    on fail when failed do mark_failed within 1000 goto Failed;
+  }
+
+  state Blocked {
+    on resume when unblocked do resume_work within 1000 goto Working;
+    on fail when failed do mark_failed within 1000 goto Failed;
+  }
+
+  state Done {
+    terminal;
+  }
+
+  state Failed {
+    terminal;
+  }
+}

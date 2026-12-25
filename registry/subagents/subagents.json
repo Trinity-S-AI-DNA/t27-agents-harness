@@ -1,5 +1,33 @@
 [
   {
+    "agent_id": "0xHermes@agents.t27",
+    "house": "T27H",
+    "domain": "agents.t27",
+    "kind": "subagent",
+    "role": "Hermes",
+    "capabilities": [
+      "chat",
+      "agent_creation",
+      "tool_use",
+      "workflow_orchestration"
+    ],
+    "mcp_tools": [
+      "registry.read",
+      "budget.read",
+      "audit.read",
+      "agent.life.read"
+    ],
+    "risk_class": "medium",
+    "requires_human_approval": false,
+    "budget": {
+      "max_tool_calls_per_task": 100,
+      "max_cost_usd_per_task": 0.05,
+      "max_depth": 3
+    },
+    "spec_ref": "t27/specs/agents/hermes-agent.t27",
+    "status": "active"
+  },
+  {
     "agent_id": "0xArkAuditor@agents.t27",
     "house": "T27A",
     "domain": "agents.t27",

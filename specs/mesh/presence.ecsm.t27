@@ -1,0 +1,42 @@
+// SPDX-License-Identifier: Apache-2.0
+// Mesh presence state machine — ECSM layer for AGENTS.md §17.
+// States: Idle → Working → Blocked → Done; Offline is the stale terminal.
+// Events: claim, tick, block, finish, resume.
+// Guards: task_present, stale, blocked, evidence_ready, unblocked.
+// Bounds are milliseconds, matching the ECSM `within` grammar.
+//
+// Compiler note: t27c 0.5.2 BLOCKS on the `machine` keyword (measured
+// 2026-12-14); the gate is a t27c build with the ECSM machine base
+// (t27 PR #14341). The spec is kept as the source of truth meanwhile.
+
+module MeshPresenceMachine;
+
+pub const HEARTBEAT_TTL_MS : u64 = 300000;
+
+machine presence {
+  initial Idle;
+
+  state Idle {
+    on claim when task_present do mark_working within 1000 goto Working;
+    on tick when stale do mark_offline within 100 goto Offline;
+  }
+
+  state Working {
+    on block when blocked do mark_blocked within 1000 goto Blocked;
+    on finish when evidence_ready do mark_done within 1000 goto Done;
+    on tick when stale do mark_offline within 100 goto Offline;
+  }
+
+  state Blocked {
+    on resume when unblocked do mark_working within 1000 goto Working;
+    on tick when stale do mark_offline within 100 goto Offline;
+  }
+
+  state Done {
+    terminal;
+  }
+
+  state Offline {
+    terminal;
+  }
+}

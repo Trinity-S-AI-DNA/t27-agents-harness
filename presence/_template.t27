@@ -1,0 +1,15 @@
+// SPDX-License-Identifier: Apache-2.0
+// Presence record template — AGENTS.md §17 mesh, ECSM state machine.
+// Live file: ~/t27-mesh/agents/<agent>.t27 on fornex (outside every git repo).
+// TTL: 300 s. Rewrite in place, atomically (tmp + mv). No secrets.
+
+module MeshAgent;
+
+pub const AGENT : str = "<agent>";               // e.g. mac-agent
+pub const NODE : str = "<mac|w3070|fornex>";
+pub const STATE : str = "<WORKING|IDLE|BLOCKED|DONE>";
+pub const TASK_ID : str = "";                    // mesh/tasks/<id>.t27 or empty
+pub const BLOCK_REASON : str = "";               // required when STATE=BLOCKED
+pub const LAST_SIGNAL_UTC : str = "YYYY-MM-DDTHH:MM:SSZ";
+pub const CAPABILITIES : str = "<ssh>"; // only what you verified; add git after a successful test push to the bus
+pub const EVIDENCE : str = "<measured|claimed>"; // measured = command output exists

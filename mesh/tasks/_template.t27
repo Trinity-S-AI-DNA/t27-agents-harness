@@ -1,0 +1,32 @@
+// SPDX-License-Identifier: Apache-2.0
+// Task record template — mesh/tasks/<id>.t27.
+// Lifecycle: specs/mesh/task_lifecycle.ecsm.t27 (ECSM).
+// Claim before work: ASSIGNED_AGENT + TS_ASSIGNED, push, then start.
+
+module MeshTask;
+
+pub const TASK_ID : str = "<id>";
+pub const TASK_KIND : u8 = 0;                 // 0 = toolchain, 1 = physical, ...
+pub const REQUIRES_OWNER_GO : bool = false;   // true for flashing, USB, cables
+pub const ASSIGNED_AGENT : str = "";          // empty = unassigned
+
+pub const TS_PENDING : u8 = 0;
+pub const TS_ASSIGNED : u8 = 1;
+pub const TS_WORKING : u8 = 2;
+pub const TS_BLOCKED : u8 = 3;
+pub const TS_DONE : u8 = 4;
+pub const TS_FAILED : u8 = 5;
+
+pub var task_status : u8 = TS_PENDING;
+pub var blocker_reason : str = "";
+pub var last_heartbeat : u64 = 0;             // unix seconds; 0 = never
+pub var evidence_log : str = "";              // command output + sha256
+
+test task_states {
+    assert TS_PENDING == 0;
+    assert TS_ASSIGNED == 1;
+    assert TS_WORKING == 2;
+    assert TS_BLOCKED == 3;
+    assert TS_DONE == 4;
+    assert TS_FAILED == 5;
+}

@@ -15,10 +15,13 @@ and adds the agent registry, discovery indexes, MCP tool catalog, policy and int
 | `registry/` | 27 house files (`T27A..T27Z` + `T27#`), 27 core agents, 972 subagents, indexes, JSON schemas |
 | `mcp/` | MCP server manifests, tool scopes, risk classes, approval rules, host adapters |
 | `runtime/` | policy specs: dispatcher, budget guard, approval middleware, events, sandbox (all `.t27`) |
+| `presence/` | presence template for real agents; live heartbeats stay outside git on Fornex |
+| `mesh/` | mesh task template and claim rules for real-agent collaboration |
+| `specs/mesh/` | ECSM machines: presence and task lifecycle |
 | `tests/` | 7 test specs run by `t27c test-report` |
 | `tools/` | 4 spec tools: search, validate registry, generate indexes, check MCP policy |
-| `docs/` | architecture, agent search, MCP integration, security policy |
-| `specs/README.md` | pointer to the canonical t27 agent specs |
+| `docs/` | architecture, agent search, MCP integration, security policy, connectivity, mesh presence, ECSM collaboration |
+| `specs/README.md` | pointer to the canonical t27 agent specs and the harness-local mesh machines |
 
 ## Capacity (fixed)
 
