@@ -59,3 +59,9 @@ CAPACITY_POLICY: registry capacity, not concurrent runtime processes
 - **No `.py` files.** The source language is `.t27` (Compiler-as-SSOT; see the t27 repo).
 - Everything generated from the registry is regenerated, never hand-edited.
 - The generator lives in `~/.hermes/cache/scratch` (scratch, not the repo).
+
+## Used by `t27-apps-factory`
+
+The `t27c 0.5.2` toolchain pin and the `27 + (27 * 36) == 999` capacity invariant are enforced inside [`Trinity-S-AI-DNA/t27-apps-factory`](https://github.com/Trinity-S-AI-DNA/t27-apps-factory) (`specs/factory_core.t27`).
+
+Related repos: [`t27`](https://github.com/Trinity-S-AI-DNA/t27) · [`t27-ecsm-core`](https://github.com/Trinity-S-AI-DNA/t27-ecsm-core) · [`t27-ui-kit`](https://github.com/Trinity-S-AI-DNA/t27-ui-kit) · [`t27-particle-emitter`](https://github.com/Trinity-S-AI-DNA/t27-particle-emitter) · [`t27os-ladder`](https://github.com/Trinity-S-AI-DNA/t27os-ladder)
